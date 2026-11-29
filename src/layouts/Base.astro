@@ -32,12 +32,6 @@ const ld = jsonld && JSON.stringify(jsonld).replace(/</g, "\\u003c");
     <link rel="icon" href={url("favicon.svg")} type="image/svg+xml" />
     <link rel="icon" href={url("favicon.ico")} sizes="48x48" />
     <link rel="apple-touch-icon" href={url("apple-touch-icon.png")} />
-    <script is:inline>
-      try {
-        const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t;
-        const f = Number(localStorage.getItem("font-scale")); if (f) document.documentElement.style.fontSize = Math.round(f * 100) + "%";
-      } catch (e) {}
-    </script>
     <script is:inline src={url("theme/chrome.js")} defer></script>
   </head>
   <body>
@@ -53,14 +47,6 @@ const ld = jsonld && JSON.stringify(jsonld).replace(/</g, "\\u003c");
           <a href={url("/")}>Texts</a>
           <a href={url("method/")}>Method</a>
           <a href={`${site.notes}/`} lang="zh-Hant">講經筆記</a>
-          <span class="nav-settings">
-            <span class="nav-label" aria-hidden="true">Text</span>
-            <span class="font-size" role="group" aria-label="Text size">
-              <button type="button" data-font="-1" aria-label="Smaller text" title="Smaller text">A<small>−</small></button>
-              <button type="button" data-font="1" aria-label="Larger text" title="Larger text">A<small>+</small></button>
-            </span>
-            <button class="theme-toggle" type="button" aria-label="Light or dark" title="Light or dark">◐<span class="nav-label" aria-hidden="true">Light / dark</span></button>
-          </span>
         </nav>
       </div>
     </header>

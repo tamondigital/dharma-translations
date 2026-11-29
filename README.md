@@ -40,6 +40,6 @@ Links to dharma-notes are by URL only (`dharma_notes` in `site.config.json`); no
 ## Look and layout
 
 The site follows the shared **tiedy theme** (`../tamondigital.github.io/theme/`, see its README): the same header,
-phone menu, text size and light/dark controls as 講經筆記. On a wide screen a text page has the 目次 rail on the left;
+phone menu and system light/dark as 講經筆記. On a wide screen a text page has the 目次 rail on the left;
 on a phone the same list opens from the 目次 button in the toolbar above the text, and a term's note opens as a
 bottom sheet. After the theme changes: `npm run theme`, then rebuild.
