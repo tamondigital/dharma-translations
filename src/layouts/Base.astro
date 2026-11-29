@@ -45,7 +45,7 @@ const ld = jsonld && JSON.stringify(jsonld).replace(/</g, "\\u003c");
     {preview && <div class="preview-bar" role="status">Local preview: includes lines not yet checked (marked ⚠ Attention). This build is never deployed.</div>}
     <header class="site-head">
       <div class="site-head-inner">
-        <a class="brand" href={url("/")}>{site.title}</a>
+        <a class="brand" href={url("/")}><img src={url("/theme/logo.svg")} alt="" width="32" height="32" /><span class="brand-name">{site.title}</span></a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
           <span class="menu-icon" aria-hidden="true"></span>Menu
         </button>
