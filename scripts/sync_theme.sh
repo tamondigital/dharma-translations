@@ -5,5 +5,5 @@ set -e
 SRC="$(dirname "$0")/../../tamondigital.github.io/theme"
 DIR="$(dirname "$0")/.."
 cp "$SRC/tokens.css" "$SRC/chrome.css" "$DIR/src/styles/theme/"
-cp "$SRC/chrome.js" "$SRC/logo.svg" "$DIR/public/theme/"
+cp "$SRC/chrome.js" "$DIR/public/theme/"
 echo "theme synced from $SRC"
