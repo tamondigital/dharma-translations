@@ -8,7 +8,7 @@ measured error rate, and the known limits.
 
 | Text | File | Status |
 |---|---|---|
-| 最上乘論 *Treatise on the Supreme Vehicle*, attributed to 弘忍 Hongren (602–675), CBETA T2011 | [T2011.tsv](../T2011-zui-shang-sheng-lun/) | Complete: opening, fourteen questions and the edition's colophon (157 segments). Cross-checked against Cleary; independently reviewed; line-by-line AI review done — two lines await the owner |
+| 最上乘論 *Treatise on the Supreme Vehicle*, attributed to 弘忍 Hongren (602–675), CBETA T2011 | [T2011.tsv](../T2011-zui-shang-sheng-lun/) | Complete: opening, fourteen questions and the edition's colophon (157 segments). Cross-checked against Cleary; independently reviewed; every line cleared (2 by the owner, 155 by the AI reviewers) |
 | 修華嚴奧旨妄盡還源觀 *Contemplation of the Profound Meaning of Huayan: Ending Delusion and Returning to the Source*, 法藏 Fazang (643–712), CBETA T1876 | [T1876.tsv](../T1876-wang-jin-huan-yuan-guan/) | Complete: preface, six gates, closing verse, and 淨源's Song-dynasty postscript (185 segments). Independently reviewed; line-by-line AI review in progress |
 
 ## 1. Who and what does the work
