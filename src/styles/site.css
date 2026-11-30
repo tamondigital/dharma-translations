@@ -132,3 +132,6 @@ a.term:hover { color: var(--accent); }
 .pop .alt-h { font-size: .85rem; }
 .pop .alt-res { display: none; }
 @media (max-width: 720px) { .alt { grid-column: 1; } }
+
+/* links inside running prose (glossary definitions, reasons) are underlined: colour alone does not mark them */
+.g-def a, .g-sense a, .g-teacher a, .why dd a, .alt-note a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
