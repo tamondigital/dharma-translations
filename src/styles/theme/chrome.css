@@ -120,4 +120,5 @@ a.card:hover { border-color: var(--accent); text-decoration: none; transform: tr
   border: 0; background: none; color: var(--ink-2); cursor: pointer; white-space: nowrap; }
 .seg-switch a:hover, .seg-switch button:hover { text-decoration: none; color: var(--accent); }
 .seg-switch [aria-current="true"], .seg-switch [aria-pressed="true"] { background: var(--accent); color: var(--on-accent); }
+.seg-switch [aria-current="true"]:hover, .seg-switch [aria-pressed="true"]:hover { background: var(--accent); color: var(--on-accent); }
 @media (pointer: coarse) { .seg-switch a, .seg-switch button { min-height: 44px; } }
