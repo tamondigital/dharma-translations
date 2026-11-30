@@ -26,7 +26,11 @@ const ld = jsonld && JSON.stringify(jsonld).replace(/</g, "\\u003c");
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content="en_US" />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content={new URL(url("og.png"), Astro.site)} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={`${site.title}: provisional English of Chinese Buddhist texts`} />
+    <meta name="twitter:card" content="summary_large_image" />
     {ld && <script type="application/ld+json" set:html={ld} />}
     <link rel="sitemap" href={url("sitemap-index.xml")} />
     <link rel="icon" href={url("favicon.svg")} type="image/svg+xml" />
