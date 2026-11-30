@@ -37,7 +37,7 @@ const VIEWS = [["read", "Read", "Read"], ["bilingual", "Side by side", "Bilingua
       </ol>
     </nav>
   </div>
-  <div class="reader-main" id="text" data-view="read">
+  <div class="reader-main" id="text" data-view="read" data-words={url(`words/${t.id}.json`)}>
   <header class="text-head">
     <p class="zh" lang="zh-Hant">{t.title_zh}</p>
     <h1>{t.title_en}</h1>
@@ -107,7 +107,7 @@ const VIEWS = [["read", "Read", "Read"], ["bilingual", "Side by side", "Bilingua
               {g.basis && <><dt>Teacher's reading</dt><dd><Parts parts={g.basis_parts} /></dd></>}
               {g.words.length > 0 && <><dt lang="zh-Hant">法師原話</dt><dd>
                 <p class="ev-lbl">His own words where he gives this reading (lecture transcript)</p>
-                {g.words.map((w) => <Words w={w} />)}</dd></>}
+                {g.words.map((w) => <Words w={w} lazy />)}</dd></>}
               {g.notes.length > 0 && <><dt lang="zh-Hant">筆記整理</dt><dd>
                 <p class="ev-lbl">The study notes on this passage</p>
                 {g.notes.map((n) => (
@@ -116,7 +116,7 @@ const VIEWS = [["read", "Read", "Read"], ["bilingual", "Side by side", "Bilingua
                     <p class="note-x">{n.explanation}</p>
                     {n.words.length > 0 && n.href && (
                       <details class="note-w"><summary>法師原話</summary>
-                        <Words w={{ lesson: n.lesson, a: n.a, b: n.b, lines: n.words, href: n.href }} />
+                        <Words w={{ lesson: n.lesson, a: n.a, b: n.b, lines: n.words, href: n.href }} lazy />
                       </details>
                     )}
                   </div>
@@ -171,6 +171,25 @@ const VIEWS = [["read", "Read", "Read"], ["bilingual", "Side by side", "Bilingua
       set(new URLSearchParams(location.search).get("view") || saved || "read", false);
       document.querySelectorAll("[data-view-btn]").forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); set(a.dataset.viewBtn, true); }));
       document.querySelectorAll(".toc-menu a").forEach((a) => a.addEventListener("click", () => a.closest("details").removeAttribute("open")));
+
+      // The teacher's quoted lines are not in the page; each panel fills its quotes from words/<id>.json on first open.
+      let words = null;
+      const load = () => words ??= fetch(box.dataset.words).then((r) => r.json()).catch(() => { words = null; return {}; });
+      document.addEventListener("toggle", async (e) => {
+        const d = e.target;
+        if (!d.open || !d.matches || !d.matches("details")) return;
+        const todo = [...d.querySelectorAll(".words[data-n]")].filter((q) => q.closest("details") === d);
+        if (!todo.length) return;
+        const data = await load();
+        for (const q of todo) {
+          const lines = data[q.dataset.l] || {}, src = q.querySelector(".words-src");
+          for (const n of q.dataset.n.split(",")) {
+            if (lines[n] === undefined) continue;
+            const p = document.createElement("p"); p.textContent = lines[n]; q.insertBefore(p, src);
+          }
+          q.removeAttribute("data-n");
+        }
+      }, true);
 
       // A term opens its glossary entry as a note; without the popover API the link goes to the glossary.
       const pop = document.getElementById("pop");

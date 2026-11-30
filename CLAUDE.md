@@ -15,3 +15,7 @@ No job in this repo calls a model; the build is deterministic. Do not add a mode
 - Links to dharma-notes are URLs only; never import code or data from that repo.
 - The look and page chrome (tokens, header and phone menu, text size, light/dark, 目次 rail, cards) come from the shared tiedy theme in `../tamondigital.github.io/theme/` (its README is the contract). `src/styles/theme/` and `public/theme/` are synced copies: change the theme there, then `npm run theme`; never edit the copies. App styles in `src/styles/site.css` use the tokens only.
 - The page names the AI reviewers by model only; never name the gateway that served a model.
+
+## Quoted transcript lines load on demand
+
+The line-by-line panels do not carry the teacher's quoted transcript lines in the page. `src/pages/words/[id].json.ts` writes each quoted line once per text (`{lesson: {lineNo: text}}`); a `lazy` `Words` renders a stub (`data-l`, `data-n`, source link) and the script in `[slug].astro` fills it when its `<details>` opens. Glossary and guide quotes stay inline (the term popover copies their HTML).
