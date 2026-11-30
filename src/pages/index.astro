@@ -5,9 +5,9 @@ const jsonld = { "@context": "https://schema.org", "@type": "WebSite", name: sit
 ---
 <Base title={site.title} jsonld={jsonld}>
   <h1>{site.title}</h1>
-  <p class="lede">English translations of Chinese Buddhist texts that have no translation from an approved source. Each line is read through the lectures of an approved teacher, and the page shows why it reads the way it does.</p>
+  <p class="lede">Study translations of Chinese Buddhist texts into English. Each text is read line by line with a teacher's lectures on it, and every line shows how its English was reached.</p>
   <div class="notice">
-    <p><strong>AI translations, following an approved teacher's lectures.</strong> The English is made by AI under human direction, choosing between the readings the Chinese allows as the teacher reads them, then checked line by line by a second AI review against the Chinese and the teacher's own words; the project owner reviews what that check flags. Not an official translation. <a href={url("method/")}>Read the method and its measured error rate</a>.</p>
+    <p><strong>AI translations, following a teacher's lectures.</strong> The English is made by AI under human direction, choosing between the readings the Chinese allows as the teacher reads them, then checked line by line by a second AI review against the Chinese and the teacher's own words; the project owner reviews what that check flags. Not an official translation. <a href={url("method/")}>Read the method and its measured error rate</a>.</p>
   </div>
   <h2 class="section-title">Texts</h2>
   {index.texts.length === 0 ? (

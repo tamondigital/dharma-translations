@@ -15,7 +15,7 @@ git push
 gh workflow run deploy.yml  # a manual redeploy; every push to main deploys on its own
 ```
 
-Publishing is the owner's decision, and every push to `main` deploys, so push only what the owner has approved.
+Publishing is the owner's decision, and every push to `main` deploys, so push only what the owner has decided to publish.
 A text reaches `content/` only once every line is cleared in mani: certified by the owner in the webui 譯經 tab
 (`review/<T-id>/certification.json`), passed by the AI reviewers (both, once a text has a second review), or its
 flags answered in writing (`review/<T-id>/resolutions.json`) — and unchanged since. A text also needs an entry in

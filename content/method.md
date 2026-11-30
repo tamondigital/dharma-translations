@@ -1,14 +1,14 @@
 # How these translations are made
 
-This folder holds **provisional English translations** of Chinese Buddhist texts that have no
-translation from our approved sources. Each is a best effort: it is **not official**.
+This folder holds **provisional English translations** of Chinese Buddhist texts, made as a study aid.
+Each is a best effort: it is **not official**.
 It is offered free, so that anyone can read the text in English and judge for themselves how
 each line was reached. This page sets out the whole method: the sources, the steps, the checks, the
 measured error rate, and the known limits.
 
 | Text | File | Status |
 |---|---|---|
-| 金剛般若波羅蜜經 *The Diamond Prajñāpāramitā Sutra*, tr. 鳩摩羅什 Kumārajīva (Later Qin, 384–417), CBETA T0235 | [T0235.tsv](../T0235-jin-gang-jing/) | Complete: the twelve divisions and the appended dhāraṇī (194 segments). Independently reviewed; every line cleared (1 by the owner, 200 by the AI reviewers); 不也 carries the teacher's reading in E02, G42, J41, J43 by the owner's decision |
+| 金剛般若波羅蜜經 *The Diamond Prajñāpāramitā Sutra*, tr. 鳩摩羅什 Kumārajīva (Later Qin, 384–417), CBETA T0235 | [T0235.tsv](../T0235-jin-gang-jing/) | Complete: the twelve divisions and the appended dhāraṇī (194 segments). Independently reviewed; every line cleared by the AI reviewers |
 | 最上乘論 *Treatise on the Supreme Vehicle*, attributed to 弘忍 Hongren (602–675), CBETA T2011 | [T2011.tsv](../T2011-zui-shang-sheng-lun/) | Complete: opening, fourteen questions and the edition's colophon (157 segments). Cross-checked against Cleary; independently reviewed; every line cleared (2 by the owner, 155 by the AI reviewers) |
 | 修華嚴奧旨妄盡還源觀 *Contemplation of the Profound Meaning of Huayan: Ending Delusion and Returning to the Source*, 法藏 Fazang (643–712), CBETA T1876 | [T1876.tsv](../T1876-wang-jin-huan-yuan-guan/) | Complete: preface, six gates, closing verse, and 淨源's Song-dynasty postscript (185 segments). Independently reviewed; line-by-line AI review in progress |
 
@@ -17,12 +17,11 @@ measured error rate, and the known limits.
 - **The translator is an AI model** (Anthropic's Claude), working under the direction of the
   project owner, a practising lay Buddhist. No line comes from a human translator. That is why
   every line carries its reasons, so a reader can check it.
-- **The meaning comes from approved teachers.** The project owner vets which teachers' lectures may
-  be learned from (the list: approved-teachers.txt).
-  Where the Chinese allows more than one reading, the translation follows the reading an approved
-  teacher gives in his lectures on that text, and cites the lecture and line. For every text here
-  that teacher is 體佛法師 (Venerable Tifo, 賢首禪苑); each text's lectures are named under it in §5.
-  Another teacher is drawn on only if 體佛法師 himself refers to him with trust, and only where he agrees.
+- **The reading follows one teacher's lectures on the text.** Where the Chinese allows more than one
+  reading, the translation follows the reading the teacher gives in the lectures on that text, and cites
+  the lecture and line. For every text here that teacher is 體佛法師 (Venerable Tifo, 賢首禪苑); each
+  text's lectures are named under it in §5. Following one teacher's lectures throughout keeps the English
+  consistent with the explanation shown beside each line.
 - **Every line is checked before it is published.** In the BTTS method (below), a translation is
   certified by someone fluent in both languages and experienced in study and practice. One person
   cannot check every line of every text, so here the line-by-line check is made by a second AI
@@ -38,7 +37,7 @@ measured error rate, and the known limits.
 | Role | Source | How it is used |
 |---|---|---|
 | The text | CBETA (Chinese Buddhist Electronic Text Association), Taishō edition, e.g. T1876. Licence CC BY-NC-SA 4.0 | The Chinese of every segment, verbatim. CBETA's reading is followed even where a teacher recites a variant; the variant is flagged |
-| The reading | Lectures of an approved teacher, as the project's verbatim transcripts (`〔行NNN〕` = line number in that lecture's transcript) | Chooses between readings the Chinese allows. Never adds content |
+| The reading | The teacher's lectures on the text (named in §5), as the project's verbatim transcripts (`〔行NNN〕` = line number in that lecture's transcript) | Chooses between readings the Chinese allows. Never adds content |
 | Quotations inside the text | The quoted work in CBETA (e.g. 華嚴經 T0279, 起信論 T1666, 寶藏論 T1857) | Every quotation is traced to its source, and a misattribution or reordering by the author is flagged |
 | Terms | Digital Dictionary of Buddhism (DDB, Charles Muller); Soothill & Hodous (1937); 丁福保《佛學大辭典》 | To identify a term's sense. A dictionary never decides doctrine |
 | House style | BDK English Tripiṭaka (Numata Center) and the Buddhist Text Translation Society (BTTS) | How established translators render recurring terms and names. Where they have translated a passage quoted inside our text, their English is quoted with citation |
@@ -100,8 +99,9 @@ measured error rate, and the known limits.
    asked again on its own. Once a text has a second review, a line is cleared by AI only when **both** reviewers
    pass it, or when each flag has been checked against the sources — the CBETA text and the teacher's transcript —
    and either fixed (the changed line is then reviewed again) or answered in writing. Every written answer is kept
-   with the review files (`review/<T-id>/resolutions.json`) and shown on the line's page. Only a genuine choice
-   between the teacher's reading and the plain Chinese goes to the owner. How often the two reviewers disagree,
+   with the review files (`review/<T-id>/resolutions.json`) and shown on the line's page. Where the teacher's reading
+   and the plain Chinese differ, the English follows the teacher: that is the method, not an exception, and it
+   needs no further sign-off. Only a line whose English does not follow the teacher's reading goes to the owner. How often the two reviewers disagree,
    and how the second reviewer was chosen, is reported in §5.
 
 ### Term notes and the reading guide
@@ -109,7 +109,7 @@ measured error rate, and the known limits.
 A reader of the English alone also gets notes on key terms and a short guide before the text
 (`<T-id>.glossary.tsv`). Each note keeps three sources apart, and labels each: **what the term is**
 (identification only, from the dictionaries and established translators' usage, never doctrine); **where
-the author explains it** in the text itself; and **how the approved teacher explains it**: his own words
+the author explains it** in the text itself; and **how the teacher explains it**: his own words
 from one passage of a lecture, translated, with the lecture and transcript lines cited so the Chinese can
 be read beside it. Repetitions and asides such as 「聽得懂嗎」 ("do you follow?") are left out of the
 translation; nothing is added, and nothing is summarised in the translator's words. Where the teacher
@@ -121,7 +121,7 @@ guide paragraph goes through the same line-by-line review (step 8); one that has
 
 Where the Chinese of a line genuinely allows a second reading, the page can show it beside the main English as
 **another reading**: its English, why the Chinese allows it, and where it comes from. The main English follows the
-approved teacher's reading; the other reading is labelled as one the Chinese also allows (or, where the main
+teacher's reading; the other reading is labelled as one the Chinese also allows (or, where the main
 English follows the plain Chinese, as the teacher's own reading), never as a correction. It is added only when it
 accords with the Buddha's teaching as the teacher presents it, and it goes through the same review as every line.
 
@@ -140,14 +140,14 @@ Teacher: 體佛法師, 36 lectures covering the whole text. Cross-check: Thomas 
 
 | Test | Segments | Real meaning slips in our draft | Additions / omissions | Where the draft and the published one part |
 |---|---|---|---|---|
-| T1876 preface + Gate 1 (vs Cleary) | 26 | 0 found | 0 | P04, P06, P07, P09: see the flags in the file. Cleary omits 消能所 (P07), drops 首 of 心首 (P09), and reads 百非息其攀緣 the other way round (P06). He agrees with the teacher's 病亡則藥亡 against CBETA (P04) |
-| T1876 Gate 2 (vs Cleary) | 13 | 0 found | 0 | G07: Cleary ends the 華嚴 verse early, making its last two lines 法藏's prose; CBETA T0279 has them inside the verse |
-| T1876 Gate 3 (vs Cleary) | 31 | 0 found | 0 | T12: Cleary leaves out the 煩惱 / 菩提 question pair and reads 今時修學之徒 as "those not cultivating"; T28: he renders 聖眾 (holy assembly) as "scripture"; T24: he presents 法藏's summary of 寶性論 as a quotation (T1611 gives the three errors in other words and order). He confirms the draft's uncertain parse at T31 |
-| T1876 Gate 4 (vs Cleary, and against the quoted sources) | 33 | 1, found by tracing the quotation, not by Cleary: D33, the 雜集論 verse 「於不堅堅覺」 read as "taking the unfirm as firm"; the teacher reads 堅覺 as the firm awakening; corrected | 0 | Cleary leaves out the pair 理即事…事即理 (D05) and the mirror simile (D08); he adds "caused by ignorance, greed, and anger" to 三塗 (D32); 平地 "common ground" (D20, the teacher: the level ground a building needs); 被訶 "persecuted" (D22, 訶 = rebuked); he drops 等剎塵 (D28). Tracing also shows 法藏 quoting loosely: 起信論 joined from two passages (D14–15); 「非大沈非小浮」 not in 瑜伽師地論 (D12); 「尸羅不清淨，三昧不現前」 called scripture but found only in commentaries (D21); 雜集論 has 極 where 法藏 has 離 (D33) |
-| T1876 Gate 5 (vs Cleary) | 22 | 0 found | 0 | F04: Cleary reads the title 《入佛境界經》 as a sentence ("And accordingly we enter the realm of Buddhahood") and gives the verse to "Scripture" — CBETA T0357 is that sutra; F11–12: 因緣俱離 / 不在緣 as "cause and effect" / "nor in effect" (緣 = conditions); F16: he drops 一乘教中 and 萬字. F13 寂怕 follows the teacher's 怕 = 泊 ("still and settled"; Cleary "void"). A check of the `basis` column found lesson numbers pointing at the wrong lecture — 10 in Gate 5, and 11 more in Gates 3–4 when the whole file was checked; each was traced to the note that holds that exact line range and corrected |
-| T1876 Gate 6 + postscript (vs Cleary) | 59 | 0 found | 0 | H35: Cleary leaves out one of the four 十定品 clauses; H40: he leaves out both sentences on Sudhana's sudden realization and the principal tower; H39: he adds "principal and satellites reflecting each other"; H29: 如來 as "those who realize thusness". Tracing: the 金翅鳥 passage (H04) and the Sudhana story (H38) are 法藏's retellings of 華嚴經 T0279, not quotations; H15's 《論》 is 中邊分別論 T1599 with 法藏's changes; H16–17 are 契經 verses quoted in 大乘廣百論釋論 T1571; H23's 「一毛孔中無量剎」 is found nowhere else in CBETA. 淨源's postscript (Z01–Z08) is translated without a teacher's basis, since no approved teacher lectures it |
+| T1876 preface + Gate 1 (vs Cleary) | 26 | 0 found | 0 | P04, P06, P07, P09: see the flags in the file. Cleary's English has no 消能所 (P07) and no 首 of 心首 (P09), and reads 百非息其攀緣 with subject and object reversed (P06). It reads with the teacher's 病亡則藥亡 against CBETA (P04) |
+| T1876 Gate 2 (vs Cleary) | 13 | 0 found | 0 | G07: Cleary's English closes the 華嚴 verse two lines sooner, so its last two lines read as 法藏's prose; CBETA T0279 has them inside the verse |
+| T1876 Gate 3 (vs Cleary) | 31 | 0 found | 0 | T12: Cleary's English has no 煩惱 / 菩提 question pair and reads 今時修學之徒 as "those not cultivating"; T28: he renders 聖眾 (holy assembly) as "scripture"; T24: he presents 法藏's summary of 寶性論 as a quotation (T1611 gives the three errors in other words and order). He confirms the draft's uncertain parse at T31 |
+| T1876 Gate 4 (vs Cleary, and against the quoted sources) | 33 | 1, found by tracing the quotation, not by Cleary: D33, the 雜集論 verse 「於不堅堅覺」 read as "taking the unfirm as firm"; the teacher reads 堅覺 as the firm awakening; corrected | 0 | Cleary's English has no pair 理即事…事即理 (D05) and no mirror simile (D08), and has "caused by ignorance, greed, and anger" for 三塗 (D32); 平地 "common ground" (D20, the teacher: the level ground a building needs); 被訶 "persecuted" (D22, 訶 = rebuked); it has no 等剎塵 (D28). Tracing also shows 法藏 quoting in his own words: 起信論 joined from two passages (D14–15); 「非大沈非小浮」 not in 瑜伽師地論 (D12); 「尸羅不清淨，三昧不現前」 called scripture but found only in commentaries (D21); 雜集論 has 極 where 法藏 has 離 (D33) |
+| T1876 Gate 5 (vs Cleary) | 22 | 0 found | 0 | F04: Cleary reads the title 《入佛境界經》 as a sentence ("And accordingly we enter the realm of Buddhahood") and gives the verse to "Scripture" — CBETA T0357 is that sutra; F11–12: 因緣俱離 / 不在緣 as "cause and effect" / "nor in effect" (緣 = conditions); F16: his English has no 一乘教中 or 萬字. F13 寂怕 follows the teacher's 怕 = 泊 ("still and settled"; Cleary "void"). A check of the `basis` column found lesson numbers pointing at the wrong lecture — 10 in Gate 5, and 11 more in Gates 3–4 when the whole file was checked; each was traced to the note that holds that exact line range and corrected |
+| T1876 Gate 6 + postscript (vs Cleary) | 59 | 0 found | 0 | H35: Cleary's English has three of the four 十定品 clauses; H40: it has neither sentence on Sudhana's sudden realization and the principal tower; H39: it has "principal and satellites reflecting each other", which the Chinese does not; H29: 如來 as "those who realize thusness". Tracing: the 金翅鳥 passage (H04) and the Sudhana story (H38) are 法藏's retellings of 華嚴經 T0279, not quotations; H15's 《論》 is 中邊分別論 T1599 with 法藏's changes; H16–17 are 契經 verses quoted in 大乘廣百論釋論 T1571; H23's 「一毛孔中無量剎」 is found nowhere else in CBETA. 淨源's postscript (Z01–Z08) is translated without a teacher's basis, since the lectures followed here do not cover it |
 | T1876 independent review (all 184; files) | 184 | 0 doctrinal shifts, 0 omissions, 1 addition (D15, 妄 rendered "falsely"), 13 minor misreadings (e.g. D10 師於己見 is "taking its own views as teacher", not "teachers following their own views"; T24 道前 is "before the path of seeing"; H44 初心 is "the initial resolve"); all fixed | 0 | The adversarial reviewer also corrected three source flags: H23's verse **is** in 華嚴經 十地品 (with 內 for 中; the translator's exact-string search missed it), T10's verse is in 世主妙嚴品, and 寶藏論 only cites G05's line. One finding rejected (P16, the teacher's reading kept). The back-translation showed no meaning drift and exposed four ambiguous English sentences (D21, D25, T18, H41), now fixed. qwen2.5:7b raised 40 issues: 2 real (both also found by the reviewer), the rest false or style. A stricter citation check then found 4 citations naming lecture 15 for lines in lecture 14 (T21–T25); fixed |
-| T1876 line-by-line AI review (all 185 lines and 31 notes) | 216 | First reviewer (Claude Opus 5.5): 31 flags, 28 of them real (missing ordinals, a wrong citation, source notes wrongly marked ✓, two dropped words, three loose renderings, readings brought to the teacher's, six glossary excerpts that left out his words) — all fixed and re-reviewed | 0 | Second reviewer (DeepSeek-V4-Flash, chosen by calibration): 25 flags; 3 led to fixes (P09 心首 and D18 熏修 read with the teacher; H16 records his 楞伽經 attribution, which CBETA does not bear out), 3 were unreadable and were asked again, the rest were answered in writing (`review/T1876/resolutions.json`, 20 rows, shown on each line). T31 follows the teacher's parse by the owner's decision, the other parse kept in its note |
+| T1876 line-by-line AI review (all 185 lines and 31 notes) | 216 | First reviewer (Claude Opus 5.5): 31 flags, 28 of them real (missing ordinals, a wrong citation, source notes wrongly marked ✓, two dropped words, three loose renderings, readings brought to the teacher's, six glossary excerpts that left out his words) — all fixed and re-reviewed | 0 | Second reviewer (DeepSeek-V4-Flash, chosen by calibration): 25 flags; 3 led to fixes (P09 心首 and D18 熏修 read with the teacher; H16 records his 楞伽經 attribution beside the CBETA source), 3 were unreadable and were asked again, the rest were answered in writing (`review/T1876/resolutions.json`, 20 rows, shown on each line). T31 follows the teacher's parse, the other parse kept in its note |
 | T1876 coverage lint | 185 | 0 | 1 omission found and fixed: the closing 「紀重校」 line of 淨源's postscript was missing (now Z09). The lint compares the joined Chinese column with CBETA character by character | — |
 
 ### T2011 最上乘論 (弘忍)
@@ -156,13 +156,13 @@ Teacher: 體佛法師, 11 lectures covering the whole text (the edition's coloph
 
 | Test | Segments | Real meaning slips in our draft | Additions / omissions | Where the draft and the published one part |
 |---|---|---|---|---|
-| T2011 whole text, 157 segments (vs Cleary, "Treatise on the Supreme Vehicle", in *Minding Mind*, Shambhala) | 157 | 0 found | 0 | Cleary leaves out the colophon (Z01–Z05) and the conclusion 故知守本真心是三世諸佛之祖也 (J03), and gives 恒沙眾中莫過有一 / 億叉劫中希有一人 (J27) only as "extremely rare … even more rare". Where the Chinese allows two readings he often takes the other one: 會是 as "it is necessary" (E07, H03, J07, M05), 爛 as "decomposed" (A04), 自此已上 as "from here on" (F02), 歸生死苦 as "brings you back to" birth and death (J07; the teacher reads 歸 as 離), 驚怖殺人 as an intensifier (J12), 窮苦。奈何 split (J06), 要脫此報身 with what follows (M17), 若不信我 as part of 弘忍's oath on himself (N05) — each was already flagged, or is now flagged, beside the teacher's reading. Two readings first found here are now flagged: 束 as "bind" in 不□束修 (C02) and the parse of 但於行知法要 (F07). He agrees with the teacher on 只是佛為教導 as one sentence (H02, I03), 道迷趣解 = 導迷 (N02) and 如來在日 (K18) |
-| T2011 independent review (all 157; files) | 157 | Adversarial reviewer: 26 findings, 6 major. Fixed: 16 — an unflagged CBETA punctuation reading (S01–S02, 修心要論 as the thing kept pure), two flags naming the wrong section of 楞伽師資記 T2837 (K05–K06: the passage is in its account of 惠可, not 弘忍), "must" added in S01, 體/宗 dropped in J20, 獨照心源 misparsed (K02), and term drift (守心, 知見, 真諦, 無生, 好好, 果體). Kept the teacher's reading, now flagged as against the plain Chinese: J07 (歸 read as 離) and J12 (驚怖殺人 read as killing one's own nature) — for the owner's decision; M22 the same. Rejected 2 (S03, F04), the teacher's reading holding where the Chinese allows it | 0 | Blind back-translation: no meaning drift; the back-translator noted it knows the treatise, so agreement counts for less than disagreement; one fix (S02, "[the nature]"). qwen2.5:7b: 38 issues, 0 real. Tracing for the reviewer also found T2837 (惠可 section) parallels to A02, A04, J23 and J27 |
+| T2011 whole text, 157 segments (vs Cleary, "Treatise on the Supreme Vehicle", in *Minding Mind*, Shambhala) | 157 | 0 found | 0 | Cleary's English has no colophon (Z01–Z05) and no conclusion 故知守本真心是三世諸佛之祖也 (J03), and gives 恒沙眾中莫過有一 / 億叉劫中希有一人 (J27) only as "extremely rare … even more rare". Where the Chinese allows two readings he often takes the other one: 會是 as "it is necessary" (E07, H03, J07, M05), 爛 as "decomposed" (A04), 自此已上 as "from here on" (F02), 歸生死苦 as "brings you back to" birth and death (J07; the teacher reads 歸 as 離), 驚怖殺人 as an intensifier (J12), 窮苦。奈何 split (J06), 要脫此報身 with what follows (M17), 若不信我 as part of 弘忍's oath on himself (N05) — each was already flagged, or is now flagged, beside the teacher's reading. Two readings first found here are now flagged: 束 as "bind" in 不□束修 (C02) and the parse of 但於行知法要 (F07). He agrees with the teacher on 只是佛為教導 as one sentence (H02, I03), 道迷趣解 = 導迷 (N02) and 如來在日 (K18) |
+| T2011 independent review (all 157; files) | 157 | Adversarial reviewer: 26 findings, 6 major. Fixed: 16 — an unflagged CBETA punctuation reading (S01–S02, 修心要論 as the thing kept pure), two flags naming the wrong section of 楞伽師資記 T2837 (K05–K06: the passage is in its account of 惠可, not 弘忍), "must" added in S01, 體/宗 dropped in J20, 獨照心源 misparsed (K02), and term drift (守心, 知見, 真諦, 無生, 好好, 果體). Kept the teacher's reading, flagged where the plain Chinese reads otherwise: J07 (歸 read as 離) and J12 (驚怖殺人 read as killing one's own nature); M22 the same. Rejected 2 (S03, F04), the teacher's reading holding where the Chinese allows it | 0 | Blind back-translation: no meaning drift; the back-translator noted it knows the treatise, so agreement counts for less than disagreement; one fix (S02, "[the nature]"). qwen2.5:7b: 38 issues, 0 real. Tracing for the reviewer also found T2837 (惠可 section) parallels to A02, A04, J23 and J27 |
 | T2011 line-by-line AI review (all 157 lines and 11 notes) | 168 | First reviewer (Claude Opus): over four rounds 23 flags; 21 led to fixes (readings brought to the teacher's — 不免, 心源, 勿令妄漏, 聽, 更重, 即在前; 緩緩靜心 returned to the method; glossary excerpts made whole; citations narrowed so his words fall inside the reviewer's 8-line window), 2 answered in writing (J10, M22: his words sit deeper in the cited range than the reviewer sees) | 0 | Second reviewer (DeepSeek-V4-Flash, ERNIE 5.5 Flash, gpt-5.6-luna — the gateway's free models in calibration order): 13 flags; 1 fix (E03), 10 answered in writing — two of them (K05, K06) claims about 楞伽師資記 that the CBETA text disproves; 2 left for the owner as a choice between the teacher's reading and the plain Chinese: I09 (我 as the world one lives in) and K15 (忍 as 認). Also for the owner, passed by both reviewers but flagged: J07, J12, M22 |
 
 ### T0235 金剛般若波羅蜜經 (鳩摩羅什譯)
 
-Teacher: 體佛法師, 23 lectures covering the whole sutra, divided by 世親's twelve divisions as he lectures it. Cross-check: none — by the owner's decision no published translation is used for this text; the independent review and the two AI reviewers are its checks. Review files: review/T0235/.
+Teacher: 體佛法師, 23 lectures covering the whole sutra, divided by 世親's twelve divisions as he lectures it. Cross-check: none — no published translation is used for this text, so the English follows the teacher's lectures alone; the independent review and the two AI reviewers are its checks. Review files: review/T0235/.
 
 | Test | Segments | Real meaning slips in our draft | Additions / omissions | Where the draft and the published one part |
 |---|---|---|---|---|

@@ -17,6 +17,7 @@ Reads (never writes) <mani>/reference/translation/provisional/:
 A line or glossary row is cleared for the site by mani's shared rule (provisional_evidence.row_state): the owner
 certified it, or the AI reviewers passed it (both, once a text has a second review) or a flag was resolved in
 writing against the sources; every mark must hold the hash of the current text (a changed line is not cleared).
+Refuses (writes nothing) when mani's provisional_evidence.PRIVATE_VOICE matches the exported text.
 Writes content/ (committed, deployed): a text only when every line is cleared, and only its cleared glossary rows.
 Each exported row carries `review`: "owner" | "ai" | "draft" (draft only under --preview).
 The teacher's evidence per line (his transcript lines and study-note rows) comes from mani's
@@ -149,8 +150,30 @@ def method_md(published: dict[str, str]) -> str:
     return re.sub(r"\[([^\]]+)\]\(([^)]+)\)", link, md)
 
 
+def _without_words(j):
+    if isinstance(j, dict):
+        return {k: _without_words(v) for k, v in j.items() if k != "words"}
+    return [_without_words(v) for v in j] if isinstance(j, list) else j
+
+
+def private_voice(out: Path) -> list[str]:
+    """Every hit of mani's PRIVATE_VOICE (who is approved, owner rulings, verdicts on a person, local paths) in the
+    exported files, outside the teacher's own transcript lines, which are quoted as spoken."""
+    hits = []
+    for f in sorted(out.rglob("*")):
+        if f.suffix not in (".json", ".md"):
+            continue
+        data = f.read_text(encoding="utf-8")
+        if f.suffix == ".json":
+            data = json.dumps(_without_words(json.loads(data)), ensure_ascii=False)
+        hits += [f"{f.relative_to(out)}: …{data[max(0, m.start() - 40):m.end() + 40]}…"
+                 for m in pe.PRIVATE_VOICE.finditer(data)]
+    return hits
+
+
 def export(preview: bool) -> int:
-    out = ROOT / ("content-preview" if preview else "content")
+    final = ROOT / ("content-preview" if preview else "content")
+    out = final.with_name(final.name + ".new")
     if out.exists():
         shutil.rmtree(out)
     (out / "texts").mkdir(parents=True)
@@ -237,7 +260,15 @@ def export(preview: bool) -> int:
     (out / "index.json").write_text(json.dumps({"preview": preview, "texts": index}, ensure_ascii=False, indent=1),
                                     encoding="utf-8")
     (out / "method.md").write_text(method_md(published), encoding="utf-8")
-    print(f"wrote {out.relative_to(ROOT)}/: {len(index)} text(s)")
+    hits = private_voice(out)
+    if hits:
+        shutil.rmtree(out)
+        print("refused: internal wording would be published (fix it in mani):", *hits, sep="\n  ")
+        return 1
+    if final.exists():
+        shutil.rmtree(final)
+    out.rename(final)
+    print(f"wrote {final.relative_to(ROOT)}/: {len(index)} text(s)")
     return 0
 
 
