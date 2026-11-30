@@ -14,6 +14,20 @@
    "n_segs": 185,
    "n_certified": 185,
    "n_owner": 0
+  },
+  {
+   "id": "T2011",
+   "slug": "T2011-zui-shang-sheng-lun",
+   "title_en": "Treatise on the Supreme Vehicle",
+   "title_zh": "最上乘論",
+   "title_pinyin": "Zui shangsheng lun",
+   "author_en": "attributed to Hongren (602–675)",
+   "teacher_en": "Venerable Tifo (體佛法師), 賢首禪苑",
+   "certified": true,
+   "certified_at": "2026-11-30",
+   "n_segs": 157,
+   "n_certified": 157,
+   "n_owner": 2
   }
  ]
 }
