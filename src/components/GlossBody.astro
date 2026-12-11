@@ -8,7 +8,7 @@ import ReviewChip from "./ReviewChip.astro";
 const { g, teacher } = Astro.props as { g: Gloss; teacher: string };
 ---
 {g.sense && <p class="g-sense">{g.sense}</p>}
-{g.defined && g.defined_first && <p class="g-def">Fazang explains it himself at <a href={`#${g.defined_first}`} data-close>{g.defined}</a>.</p>}
+{g.defined && g.defined_first && <p class="g-def">The text itself explains it at <a href={`#${g.defined_first}`} data-close>{g.defined}</a>.</p>}
 {g.teacher.length > 0 && (
   <div class="g-teacher">
     <p class="g-lbl">{g.kind === "guide" ? "The teacher introduces it" : "How the teacher explains it"}<span class="muted">{" — "}{teacher}'s words, translated by AI</span></p>
