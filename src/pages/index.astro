@@ -1,31 +1,114 @@
 ---
 import Base from "../layouts/Base.astro";
-import { site, index, url } from "../lib/data";
+import { site, index, texts, url } from "../lib/data";
 const jsonld = { "@context": "https://schema.org", "@type": "WebSite", name: site.title, url: new URL(url("/"), Astro.site).href, inLanguage: "en" };
+
+// One real line on the first screen: its Chinese, its English and the note on how that English was reached, which is
+// what this site shows for every line. Pool: short lines with a note, from every published text; the page shows one
+// (the first without scripting, a random one with it) and "Another line" deals the next. No ranking or picking words.
+const byId = new Map(texts.map((t) => [t.id, t]));
+const refText = (r: string) => r.replace(/(\d{2}(?:–\d{2})?) 行/g, "lecture $1, lines ");
+const pool = texts.flatMap((t) => t.sections.flatMap((s) => s.segs
+  .filter((g) => g.review !== "draft" && g.basis && g.zh.length >= 6 && g.zh.length <= 48 && g.en.length <= 220)
+  .map((g) => {
+    const m = g.basis.match(/^([^:]{1,60}):\s*/);
+    return {
+      zh: g.zh, en: g.en, why: m ? g.basis.slice(m[0].length) : g.basis, ref: m ? refText(m[1]) : null,
+      seg: g.id, text: t.title_en, zhTitle: t.title_zh, href: url(`${t.slug}/#${g.id}`),
+    };
+  })
+  // a note that is only a lecture reference says nothing about the English: leave that line out
+  .filter((l) => l.why.length >= 20 && !/^[\d\s行–,;、]+$/.test(l.why))));
+const first = pool[0];
+const listed = index.texts.map((t) => ({ ...t, full: byId.get(t.id) }));
 ---
-<Base title={site.title} jsonld={jsonld}>
-  <h1>{site.title}</h1>
-  <p class="lede">Study translations of Chinese Buddhist texts into English. Each text is read line by line with a teacher's lectures on it, and every line shows how its English was reached.</p>
-  <div class="notice">
-    <p><strong>AI translations, following a teacher's lectures.</strong> The English is made by AI under human direction, choosing between the readings the Chinese allows as the teacher reads them, then checked line by line by a second AI review against the Chinese and the teacher's own words; the project owner reviews what that check flags. Not an official translation. <a href={url("method/")}>Read the method and its measured error rate</a>.</p>
+<Base title={site.title} jsonld={jsonld} wide>
+  <div class="tr-top">
+    <section class="tr-intro">
+      <h1>{site.title}</h1>
+      <p class="lede">Study translations of Chinese Buddhist texts into English. Each text is read line by line with a teacher's lectures on it, and every line shows how its English was reached.</p>
+      <div class="notice">
+        <p><strong>AI translations, following a teacher's lectures.</strong> The English is made by AI under human direction, choosing between the readings the Chinese allows as the teacher reads them, then checked line by line by a second AI review against the Chinese and the teacher's own words; the project owner reviews what that check flags. Not an official translation. <a href={url("method/")}>Read the method and its measured error rate</a>.</p>
+      </div>
+    </section>
+
+    {first && (
+      <section class="line" aria-labelledby="line-h">
+        <div class="line-head">
+          <h2 id="line-h">One line, and how its English was reached</h2>
+          <button class="btn line-next" type="button" hidden>Another line</button>
+        </div>
+        <figure class="line-fig" id="line">
+          <p class="line-zh" lang="zh-Hant">{first.zh}</p>
+          <p class="line-en">{first.en}</p>
+          <figcaption class="line-why">
+            <span class="line-why-h">Why this English</span>
+            <span class="line-why-t">{first.why}</span>
+            <span class="line-ref" hidden={!first.ref}>{first.ref ? `From the teacher's ${first.ref}` : ""}</span>
+          </figcaption>
+        </figure>
+        <p class="line-src"><a class="line-link" href={first.href}><span class="line-text">{first.text}</span> <span class="line-zh-t" lang="zh-Hant">{first.zhTitle}</span>, line <span class="line-seg">{first.seg}</span></a></p>
+        <script type="application/json" id="line-pool" set:html={JSON.stringify(pool).replace(/</g, "\\u003c")} />
+      </section>
+    )}
   </div>
-  <h2 class="section-title">Texts</h2>
-  {index.texts.length === 0 ? (
+
+  <h2 class="section-title tr-h">Texts</h2>
+  {listed.length === 0 ? (
     <p class="muted">The first translation is under review. It appears here once every line has been checked.</p>
   ) : (
-    <ul class="cards">
-      {index.texts.map((t) => (
-        <li><a class="card" href={url(`${t.slug}/`)}>
-          <h3>{t.title_en}</h3>
-          <p class="zh" lang="zh-Hant">{t.title_zh}</p>
-          <p>{t.author_en} · CBETA {t.id} · {t.n_segs} lines · read with {t.teacher_en}</p>
-          <p style="margin-top:8px">{t.certified
-            ? <span class="pill accent">AI-checked{t.n_owner > 0 ? ` · ${t.n_owner} lines owner-reviewed` : ""}</span>
-            : <span class="pill warn">draft: {t.n_certified}/{t.n_segs} lines checked</span>}</p>
-        </a></li>
+    <ol class="tr-texts">
+      {listed.map((t) => (
+        <li class="tr-text">
+          <p class="tr-zh" lang="zh-Hant"><a href={url(`${t.slug}/`)}>{t.title_zh}</a></p>
+          <div class="tr-main">
+            <h3><a href={url(`${t.slug}/`)}>{t.title_en}</a></h3>
+            <p class="meta">{t.author_en}</p>
+            <p class="meta">CBETA {t.id}　{t.n_segs} lines　read with {t.teacher_en}</p>
+            <p class="tr-status">{t.certified
+              ? <span class="pill accent">AI-checked{t.n_owner > 0 ? `, ${t.n_owner} ${t.n_owner === 1 ? "line" : "lines"} owner-reviewed` : ""}</span>
+              : <span class="pill warn">draft: {t.n_certified}/{t.n_segs} lines checked</span>}</p>
+            <a class="btn tr-open" href={url(`${t.slug}/`)}>Read the text</a>
+          </div>
+          {t.full && (
+            <ol class="tr-parts" aria-label={`Parts of ${t.title_en}`}>
+              {t.full.sections.map((s) => (
+                <li><a href={url(`${t.slug}/#${s.start}`)}><span>{s.en}</span><span class="tr-parts-zh" lang="zh-Hant">{s.zh}</span></a></li>
+              ))}
+            </ol>
+          )}
+        </li>
       ))}
-    </ul>
+    </ol>
   )}
-  <h2 class="section-title">Related</h2>
+
+  <h2 class="section-title tr-h">Related</h2>
   <p>The teachers' lectures these readings come from, as Chinese study notes and full transcripts: <a href={`${site.notes}/`} lang="zh-Hant">講經筆記</a>.</p>
+
+  <script is:inline>
+    (function () {
+      var el = document.getElementById("line-pool"), fig = document.getElementById("line");
+      if (!el || !fig) return;
+      var pool; try { pool = JSON.parse(el.textContent); } catch (e) { return; }
+      if (!pool.length) return;
+      var box = fig.parentNode, last = -1;
+      function q(s) { return box.querySelector(s); }
+      function show() {
+        var i = Math.floor(Math.random() * pool.length);
+        if (pool.length > 1 && i === last) i = (i + 1) % pool.length;
+        last = i; var l = pool[i];
+        q(".line-zh").textContent = l.zh;
+        q(".line-en").textContent = l.en;
+        q(".line-why-t").textContent = l.why;
+        var r = q(".line-ref");
+        if (r) { r.textContent = l.ref ? "From the teacher's " + l.ref : ""; r.hidden = !l.ref; }
+        q(".line-link").href = l.href;
+        q(".line-text").textContent = l.text;
+        q(".line-zh-t").textContent = l.zhTitle;
+        q(".line-seg").textContent = l.seg;
+      }
+      show();
+      var b = q(".line-next"); b.hidden = false; b.addEventListener("click", show);
+    })();
+  </script>
 </Base>
