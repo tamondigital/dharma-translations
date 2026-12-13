@@ -5,6 +5,7 @@ import GlossBody from "../components/GlossBody.astro";
 import Words from "../components/Words.astro";
 import ReviewChip from "../components/ReviewChip.astro";
 import { texts, site, url, type Text } from "../lib/data";
+import { ROOT_WEBSITE, workPeople } from "../lib/seo";
 
 export function getStaticPaths() {
   return texts.map((t) => ({ params: { slug: t.slug }, props: { t } }));
@@ -17,7 +18,8 @@ const pageUrl = new URL(url(`${t.slug}/`), Astro.site).href;
 const jsonld = {
   "@context": "https://schema.org", "@type": "CreativeWork", name: t.title_en, alternateName: [t.title_zh, t.title_pinyin],
   inLanguage: "en", url: pageUrl, isAccessibleForFree: true, license: "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-  translationOfWork: { "@type": "CreativeWork", name: t.title_zh, inLanguage: "zh-Hant", author: { "@type": "Person", name: t.author_en }, identifier: `CBETA ${t.id}` },
+  translationOfWork: { "@type": "CreativeWork", name: t.title_zh, inLanguage: "zh-Hant", ...workPeople(t.author_en), identifier: `CBETA ${t.id}` },
+  isPartOf: ROOT_WEBSITE,
   translator: { "@type": "Organization", name: "Claude (Anthropic), AI-generated under human direction" },
   creativeWorkStatus: "Provisional",
 };

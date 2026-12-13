@@ -82,6 +82,9 @@
 .section-head .zh { color: var(--ink-3); font-weight: 400; margin-left: .4em; font-family: var(--serif); }
 .seg { display: grid; grid-template-columns: 3.2rem 1fr 1fr; gap: 4px 22px; padding: 14px 0; border-bottom: 1px solid var(--line); }
 .seg:target { background: var(--accent-soft); }
+/* off-screen lines skip layout and paint until scrolled near; "auto" keeps each line's real height once seen.
+   Paint containment clips overflow, so nothing inside a line may draw outside it: notes open in the top-layer #pop. */
+.seg, .gl-entry { content-visibility: auto; contain-intrinsic-size: auto 140px; }
 .seg p { margin: 0; }
 .seg-id { color: var(--ink-3); font-size: .85rem; padding-top: .3em; font-variant-numeric: tabular-nums; }
 .seg-id a { color: inherit; }
@@ -103,6 +106,7 @@
 #text[data-view="read"] .seg-id, #text[data-view="read"] .seg .zh, #text[data-view="read"] .why { display: none; }
 #text[data-view="read"] .segs { max-width: 40rem; font-size: 1.15rem; line-height: 1.8; }
 #text[data-view="read"] .seg { display: block; padding: 0; border: 0; margin: 0 0 .7em; }
+#text[data-view="read"] .seg { contain-intrinsic-size: auto 60px; }
 #text[data-view="read"] .seg .en { font-size: inherit; }
 #text[data-view="read"] .section-head { max-width: 40rem; }
 #text[data-view="bilingual"] .why { display: none; }

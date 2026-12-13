@@ -1,7 +1,9 @@
 ---
 import Base from "../layouts/Base.astro";
 import { site, index, texts, url } from "../lib/data";
-const jsonld = { "@context": "https://schema.org", "@type": "WebSite", name: site.title, url: new URL(url("/"), Astro.site).href, inLanguage: "en" };
+import { ROOT_WEBSITE } from "../lib/seo";
+const home = new URL(url("/"), Astro.site).href;
+const jsonld = { "@context": "https://schema.org", "@type": "CollectionPage", "@id": home + "#section", name: site.title, url: home, inLanguage: "en", isPartOf: ROOT_WEBSITE };
 
 // One real line on the first screen: its Chinese, its English and the note on how that English was reached, which is
 // what this site shows for every line. Pool: short lines with a note, from every published text; the page shows one
