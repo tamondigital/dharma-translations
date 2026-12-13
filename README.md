@@ -32,3 +32,7 @@ The site follows the shared **tiedy theme** (`../tamondigital.github.io/theme/`,
 phone menu and system light/dark as 講經筆記. On a wide screen a text page has the 目次 rail on the left;
 on a phone the same list opens from the 目次 button in the toolbar above the text, and a term's note opens as a
 bottom sheet. After the theme changes: `npm run theme`, then rebuild.
+
+## Link-preview images
+
+A text's page and its method page use `public/og/<slug>.png`; every other page, and a text without one, uses `public/og.png`. `python3 scripts/og_texts.py` draws the missing text cards from `scripts/og-image.html` with headless Chrome (`--all` redraws every one); run it after a snapshot that adds or renames a text and commit `public/og/` with the snapshot.

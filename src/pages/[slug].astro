@@ -5,7 +5,7 @@ import GlossBody from "../components/GlossBody.astro";
 import Words from "../components/Words.astro";
 import ReviewChip from "../components/ReviewChip.astro";
 import { texts, site, url, type Text } from "../lib/data";
-import { ROOT_WEBSITE, workPeople } from "../lib/seo";
+import { ROOT_WEBSITE, workPeople, textImage } from "../lib/seo";
 
 export function getStaticPaths() {
   return texts.map((t) => ({ params: { slug: t.slug }, props: { t } }));
@@ -22,11 +22,12 @@ const jsonld = {
   isPartOf: ROOT_WEBSITE,
   translator: { "@type": "Organization", name: "Claude (Anthropic), AI-generated under human direction" },
   creativeWorkStatus: "Provisional",
+  image: new URL(textImage(t).path, Astro.site).href,
 };
 const description = `${t.title_en} (${t.title_zh}, ${t.author_en}, CBETA ${t.id}): an AI translation following ${t.teacher_en}'s lectures, to read on its own or line by line beside the Chinese with the teacher's own words.`;
 const VIEWS = [["read", "Read", "Read"], ["bilingual", "Side by side", "Bilingual"], ["how", "How it was made", "How"]];
 ---
-<Base title={`${t.title_en} — English translation`} description={description} jsonld={jsonld} type="article" wide>
+<Base title={`${t.title_en} — English translation`} description={description} jsonld={jsonld} image={textImage(t)} type="article" wide>
   <div class="reader">
   {/* 目次 rail (wide screens); on a narrow screen the same list folds out of the toolbar */}
   <div class="side">

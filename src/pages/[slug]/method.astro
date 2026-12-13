@@ -2,6 +2,7 @@
 import Base from "../../layouts/Base.astro";
 import { marked } from "marked";
 import { texts, url, type Text } from "../../lib/data";
+import { textImage } from "../../lib/seo";
 
 export function getStaticPaths() {
   return texts.filter((t) => t.method).map((t) => ({ params: { slug: t.slug }, props: { t } }));
@@ -9,7 +10,7 @@ export function getStaticPaths() {
 const { t } = Astro.props as { t: Text };
 const html = marked.parse((t.method ?? "").replace(/^# .*\n/, ""));
 ---
-<Base title={`${t.title_en} — how this text was translated`} description={`How the provisional English of ${t.title_en} (${t.title_zh}, CBETA ${t.id}) was made: the teacher's lectures it follows, what it was checked against, and what each check found.`}>
+<Base title={`${t.title_en} — how this text was translated`} description={`How the provisional English of ${t.title_en} (${t.title_zh}, CBETA ${t.id}) was made: the teacher's lectures it follows, what it was checked against, and what each check found.`} image={textImage(t)}>
   <article class="prose">
     <p class="meta"><a href={url(`${t.slug}/`)}>← {t.title_en}</a> · <a href={url("method/")}>How these translations are made</a></p>
     <h1>{t.title_en}: how this text was translated</h1>
