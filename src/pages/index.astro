@@ -24,7 +24,7 @@ const pool = texts.flatMap((t) => t.sections.flatMap((s) => s.segs
 const first = pool[0];
 const listed = index.texts.map((t) => ({ ...t, full: byId.get(t.id) }));
 ---
-<Base title={site.title} jsonld={jsonld} wide>
+<Base title="Chinese Buddhist Texts in English, Line by Line" jsonld={jsonld} wide>
   <div class="tr-top">
     <section class="tr-intro">
       <h1>{site.title}</h1>
