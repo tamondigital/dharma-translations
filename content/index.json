@@ -16,6 +16,20 @@
    "n_owner": 1
   },
   {
+   "id": "T0842",
+   "slug": "T0842-yuan-jue-jing",
+   "title_en": "The Sutra of Perfect Awakening",
+   "title_zh": "大方廣圓覺修多羅了義經",
+   "title_pinyin": "Da fangguang yuanjue xiuduoluo liaoyi jing",
+   "author_en": "translated by Buddhatrāta (Tang, 618–907)",
+   "teacher_en": "Venerable Tifo (體佛法師), 賢首禪苑",
+   "certified": true,
+   "certified_at": "2026-12-17",
+   "n_segs": 376,
+   "n_certified": 376,
+   "n_owner": 0
+  },
+  {
    "id": "T1876",
    "slug": "T1876-wang-jin-huan-yuan-guan",
    "title_en": "Contemplation of the Profound Meaning of Huayan: Ending Delusion and Returning to the Source",
