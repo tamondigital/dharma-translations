@@ -11,6 +11,8 @@ Each text has its own page, which names the teacher's lectures it follows, the p
 - [金剛般若波羅蜜經 *The Diamond Prajñāpāramitā Sutra* (T0235)](../T0235-jin-gang-jing/method/)
 - [最上乘論 *Treatise on the Supreme Vehicle* (T2011)](../T2011-zui-shang-sheng-lun/method/)
 - [修華嚴奧旨妄盡還源觀 *Contemplation of the Profound Meaning of Huayan* (T1876)](../T1876-wang-jin-huan-yuan-guan/method/)
+- [大方廣圓覺修多羅了義經 *The Sutra of Perfect Awakening* (T0842)](../T0842-yuan-jue-jing/method/)
+- [達磨大師血脉論 *Bodhidharma's Treatise on the Bloodline* (X1218)](../X1218-xue-mai-lun/method/)
 
 ## 1. Who and what does the work
 
@@ -36,7 +38,7 @@ Each text has its own page, which names the teacher's lectures it follows, the p
 
 | Role | Source | How it is used |
 |---|---|---|
-| The text | CBETA (Chinese Buddhist Electronic Text Association), Taishō edition, e.g. T1876. Licence CC BY-NC-SA 4.0 | The Chinese of every line, word for word. CBETA's reading is followed even where a teacher recites a variant; the variant is noted |
+| The text | CBETA (Chinese Buddhist Electronic Text Association): the Taishō canon (e.g. T1876) or the Xuzangjing (Supplement to the Canon, e.g. X1218). Licence CC BY-NC-SA 4.0 | The Chinese of every line, word for word. CBETA's reading is followed even where a teacher recites a variant; the variant is noted |
 | The reading | The teacher's lectures on the text (named on the text's page), written down word for word from the recordings. 行 followed by a number marks a line of that lecture's transcript | Chooses between readings the Chinese allows. Never adds content |
 | Quotations inside the text | The quoted work in CBETA (e.g. 華嚴經 T0279, 起信論 T1666, 寶藏論 T1857) | Every quotation is traced to its source, and a misattribution or reordering by the author is noted |
 | Terms | Digital Dictionary of Buddhism (DDB, Charles Muller); Soothill & Hodous (1937); 丁福保《佛學大辭典》 | To identify a term's sense. A dictionary never decides doctrine |
