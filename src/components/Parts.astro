@@ -1,8 +1,9 @@
 ---
 import type { Part } from "../lib/data";
-// A text with its citations linked to the teacher's transcript and its glossary terms marked.
+// A text with its citations linked to the teacher's transcript and its glossary terms marked: the first occurrence
+// strongly, every later one lightly; both open the same note.
 const { parts } = Astro.props as { parts: Part[] };
 ---
 {parts.map((p) => p.term
-  ? <a class="term" href={`#gl-${p.term}`} data-term={p.term}>{p.t}</a>
+  ? <a class={p.first ? "term term-first" : "term"} href={`#gl-${p.term}`} data-term={p.term}>{p.t}</a>
   : p.href ? <a href={p.href}>{p.t}</a> : p.t)}

@@ -111,7 +111,8 @@
 #text[data-view="read"] .section-head { max-width: 40rem; }
 #text[data-view="bilingual"] .why { display: none; }
 #text:not([data-view="read"]) a.term { text-decoration: none; color: inherit; pointer-events: none; }
-a.term { color: inherit; text-decoration: underline dotted var(--accent); text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
+a.term { color: inherit; text-decoration: underline dotted color-mix(in srgb, var(--accent) 45%, transparent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a.term.term-first { text-decoration: underline solid var(--accent); text-decoration-thickness: 1.5px; }
 a.term:hover { color: var(--accent); }
 
 /* evidence in "How it was made" */

@@ -9,7 +9,7 @@ export const site = { title: cfg.title as string, tagline: cfg.tagline as string
 export const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 export const url = (p: string) => `${base}/${p.replace(/^\//, "")}`;
 
-export interface Part { t: string; href?: string; term?: string }
+export interface Part { t: string; href?: string; term?: string; first?: boolean }
 export type Review = "owner" | "ai" | "ai-resolved" | "draft";
 export interface Words { lesson: string; a: number; b: number; lines: { n: number; text: string }[]; href: string }
 export interface NoteRow { lesson: string; quote: string; explanation: string; a: number; b: number; words: { n: number; text: string }[]; href: string | null }
