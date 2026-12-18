@@ -119,6 +119,20 @@ departs from the usual account, the note says so (⚠). Every term is checked to
 every cited transcript line to exist. Every note and guide paragraph goes through the same line-by-line
 review (step 8); one that has not passed is not published.
 
+**Which terms get a note.** Buddhist Chinese names its teachings with technical terms (名相) that ordinary
+English words cannot hold. 生死 is "birth and death" and 布施 "giving", and read alone each sounds like
+everyday speech; 善知識, word for word "good friend", would read as a companion, not one who knows the Dharma
+and guides others on the Way. So a technical term the text uses more than once gets a note when its English
+is an everyday word or a word an English reader cannot place. A term whose English already marks it as technical
+(bodhisattva, tathāgatagarbha) needs none. Each text's Chinese is checked against the Buddhist dictionaries for
+technical terms that have no note. In the Read view a term is underlined wherever it appears: a solid line at its
+first appearance and a dotted line after that, and each opens the same note.
+
+A note gives the term's Sanskrit wherever there is a standard equivalent (善知識 kalyāṇamitra, 煩惱 kleśa), so
+a reader can find the term in other translations and dictionaries; a term coined in Chinese has none. Where an
+established translation's English carries the meaning better than the word-for-word one, it is used and named:
+善知識 is "good knowing advisor", the Buddhist Text Translation Society's rendering.
+
 ### Other readings
 
 Where the Chinese of a line genuinely allows a second reading, the page can show it beside the main English as

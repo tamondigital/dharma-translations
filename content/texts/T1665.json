@@ -484,7 +484,15 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "The Ācārya of Great Vast Wisdom says: If there are people of the highest faculties and the highest wisdom, who take no delight in the teachings of outside paths or of the two vehicles, who have great capacity and are bold, keen and free of doubt, they should cultivate the buddha vehicle."
+       "t": "The Ācārya of Great Vast Wisdom says: If there are people of the highest faculties and the highest wisdom, who take no delight in the teachings of outside paths or of the "
+      },
+      {
+       "t": "two vehicles",
+       "term": "t11",
+       "first": true
+      },
+      {
+       "t": ", who have great capacity and are bold, keen and free of doubt, they should cultivate the buddha vehicle."
       }
      ]
     },
@@ -946,7 +954,8 @@
       },
       {
        "t": "mind of awakening",
-       "term": "t01"
+       "term": "t01",
+       "first": true
       },
       {
        "t": "."
@@ -1419,7 +1428,14 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "So one who seeks awakening arouses the mind of awakening and cultivates the practice of awakening."
+       "t": "So one who seeks awakening arouses the "
+      },
+      {
+       "t": "mind of awakening",
+       "term": "t01"
+      },
+      {
+       "t": " and cultivates the practice of awakening."
       }
      ]
     },
@@ -1493,7 +1509,14 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "Once one has aroused this mind, one must know the working aspects of the mind of awakening."
+       "t": "Once one has aroused this mind, one must know the working aspects of the "
+      },
+      {
+       "t": "mind of awakening",
+       "term": "t01"
+      },
+      {
+       "t": "."
       }
      ]
     },
@@ -1743,21 +1766,24 @@
       },
       {
        "t": "ultimate meaning",
-       "term": "t03"
+       "term": "t03",
+       "first": true
       },
       {
        "t": ", "
       },
       {
        "t": "practice and vows",
-       "term": "t02"
+       "term": "t02",
+       "first": true
       },
       {
        "t": ", and "
       },
       {
        "t": "samādhi",
-       "term": "t04"
+       "term": "t04",
+       "first": true
       },
       {
        "t": " as their precepts, and until they became buddhas never forgot them for a moment."
@@ -1880,17 +1906,26 @@
       },
       {
        "t": "mantra",
-       "term": "t05"
+       "term": "t05",
+       "first": true
       },
       {
        "t": " does one become "
       },
       {
        "t": "a buddha in this very body",
-       "term": "t06"
+       "term": "t06",
+       "first": true
       },
       {
-       "t": "; therefore samādhi is spoken of here, which the other teachings lack and leave unsaid."
+       "t": "; therefore "
+      },
+      {
+       "t": "samādhi",
+       "term": "t04"
+      },
+      {
+       "t": " is spoken of here, which the other teachings lack and leave unsaid."
       }
      ]
     },
@@ -1992,7 +2027,28 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "The first is practice and vows; the second, ultimate meaning; the third, samādhi."
+       "t": "The first is "
+      },
+      {
+       "t": "practice and vows",
+       "term": "t02"
+      },
+      {
+       "t": "; the second, "
+      },
+      {
+       "t": "ultimate meaning",
+       "term": "t03"
+      },
+      {
+       "t": "; the third, "
+      },
+      {
+       "t": "samādhi",
+       "term": "t04"
+      },
+      {
+       "t": "."
       }
      ]
     }
@@ -2193,7 +2249,14 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "First, practice and vows: one who cultivates always holds this mind: \"I shall benefit and bring ease to the whole realm of sentient beings without remainder,\" and regards all conscious beings of the ten directions as one's own body."
+       "t": "First, "
+      },
+      {
+       "t": "practice and vows",
+       "term": "t02"
+      },
+      {
+       "t": ": one who cultivates always holds this mind: \"I shall benefit and bring ease to the whole realm of sentient beings without remainder,\" and regards all conscious beings of the ten directions as one's own body."
       }
      ]
     },
@@ -2356,7 +2419,14 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "To benefit them means to exhort and inspire all sentient beings so that every one of them abides in unsurpassed awakening, never bringing them across by the teachings of the two vehicles."
+       "t": "To benefit them means to exhort and inspire all sentient beings so that every one of them abides in unsurpassed awakening, never bringing them across by the teachings of the "
+      },
+      {
+       "t": "two vehicles",
+       "term": "t11"
+      },
+      {
+       "t": "."
       }
      ]
     },
@@ -2519,7 +2589,21 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "The practitioner of mantra knows that all sentient beings contain the nature of the tathāgatagarbha and are all able to abide in unsurpassed awakening; therefore one does not bring them across by the teachings of the two vehicles."
+       "t": "The practitioner of "
+      },
+      {
+       "t": "mantra",
+       "term": "t05"
+      },
+      {
+       "t": " knows that all sentient beings contain the nature of the tathāgatagarbha and are all able to abide in unsurpassed awakening; therefore one does not bring them across by the teachings of the "
+      },
+      {
+       "t": "two vehicles",
+       "term": "t11"
+      },
+      {
+       "t": "."
       }
      ]
     },
@@ -2656,7 +2740,15 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "So the Flower Adornment Sutra says: \"There is not a single being that does not fully possess the wisdom of the Tathāgata; only because of deluded thinking, inversion and clinging they do not realize it."
+       "t": "So the Flower Adornment Sutra says: \"There is not a single being that does not fully possess the wisdom of the Tathāgata; only because of "
+      },
+      {
+       "t": "deluded thinking",
+       "term": "t12",
+       "first": true
+      },
+      {
+       "t": ", inversion and clinging they do not realize it."
       }
      ]
     },
@@ -2788,7 +2880,14 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "If they leave deluded thinking, all-knowing wisdom, spontaneous wisdom and unobstructed wisdom will appear before them.\""
+       "t": "If they leave "
+      },
+      {
+       "t": "deluded thinking",
+       "term": "t12"
+      },
+      {
+       "t": ", all-knowing wisdom, spontaneous wisdom and unobstructed wisdom will appear before them.\""
       }
      ]
     },
@@ -3316,7 +3415,14 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "Beings are foolish and benighted and cannot be forced across; the practitioner of mantra leads them in by skilful means."
+       "t": "Beings are foolish and benighted and cannot be forced across; the practitioner of "
+      },
+      {
+       "t": "mantra",
+       "term": "t05"
+      },
+      {
+       "t": " leads them in by skilful means."
       }
      ]
     }
@@ -3501,7 +3607,14 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "Second, ultimate meaning: to contemplate that all dharmas are without self-nature."
+       "t": "Second, "
+      },
+      {
+       "t": "ultimate meaning",
+       "term": "t03"
+      },
+      {
+       "t": ": to contemplate that all dharmas are without self-nature."
       }
      ]
     },
@@ -3765,7 +3878,14 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "For the practitioner of mantra, these are truly to be wearied of, truly to be cast away."
+       "t": "For the practitioner of "
+      },
+      {
+       "t": "mantra",
+       "term": "t05"
+      },
+      {
+       "t": ", these are truly to be wearied of, truly to be cast away."
       }
      ]
     },
@@ -3989,7 +4109,22 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "The practitioner of mantra should contemplate that when the force of their karma is spent, they have not left the three realms and their afflictions remain; old calamities are not yet wiped out, and evil thoughts soon rise again."
+       "t": "The practitioner of "
+      },
+      {
+       "t": "mantra",
+       "term": "t05"
+      },
+      {
+       "t": " should contemplate that when the force of their karma is spent, they have not left the three realms and their "
+      },
+      {
+       "t": "afflictions",
+       "term": "t13",
+       "first": true
+      },
+      {
+       "t": " remain; old calamities are not yet wiped out, and evil thoughts soon rise again."
       }
      ]
     },
@@ -4325,7 +4460,14 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "Again, those of the two vehicles: śrāvakas cling to the teaching of the four truths, pratyekabuddhas cling to the twelve links of conditioned arising."
+       "t": "Again, those of the "
+      },
+      {
+       "t": "two vehicles",
+       "term": "t11"
+      },
+      {
+       "t": ": śrāvakas cling to the teaching of the four truths, pratyekabuddhas cling to the twelve links of conditioned arising."
       }
      ]
     },
@@ -4500,7 +4642,21 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "The practitioner of mantra should contemplate that those of the two vehicles, though they have broken the clinging to self, still have clinging to dharmas; they only still the mind-consciousness and know nothing beyond."
+       "t": "The practitioner of "
+      },
+      {
+       "t": "mantra",
+       "term": "t05"
+      },
+      {
+       "t": " should contemplate that those of the "
+      },
+      {
+       "t": "two vehicles",
+       "term": "t11"
+      },
+      {
+       "t": ", though they have broken the clinging to self, still have clinging to dharmas; they only still the mind-consciousness and know nothing beyond."
       }
      ]
     },
@@ -5270,7 +5426,21 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "Now the practitioner of mantra, having contemplated as above, further arouses the mind to benefit and bring ease to every being in the whole realm of beings without remainder; and, being resolute in great compassion, passes forever beyond the realms of outside paths and the two vehicles;"
+       "t": "Now the practitioner of "
+      },
+      {
+       "t": "mantra",
+       "term": "t05"
+      },
+      {
+       "t": ", having contemplated as above, further arouses the mind to benefit and bring ease to every being in the whole realm of beings without remainder; and, being resolute in great compassion, passes forever beyond the realms of outside paths and the "
+      },
+      {
+       "t": "two vehicles",
+       "term": "t11"
+      },
+      {
+       "t": ";"
       }
      ]
     },
@@ -5728,7 +5898,21 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "The dharmas of the deluded way are born from deluded thinking, and in turn grow into afflictions without measure and without bound, wheeling through the six destinies."
+       "t": "The dharmas of the deluded way are born from "
+      },
+      {
+       "t": "deluded thinking",
+       "term": "t12"
+      },
+      {
+       "t": ", and in turn grow into "
+      },
+      {
+       "t": "afflictions",
+       "term": "t13"
+      },
+      {
+       "t": " without measure and without bound, wheeling through the six destinies."
       }
      ]
     },
@@ -5828,7 +6012,14 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "Once one has awakened, deluded thinking stops and is removed, and the many dharmas cease; therefore they are without self-nature."
+       "t": "Once one has awakened, "
+      },
+      {
+       "t": "deluded thinking",
+       "term": "t12"
+      },
+      {
+       "t": " stops and is removed, and the many dharmas cease; therefore they are without self-nature."
       }
      ]
     },
@@ -5994,7 +6185,14 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "Further, the buddhas, in their kindness and compassion, raise function from the true to rescue and gather in beings: they give medicine to suit the illness, bestowing the Dharma gates, a remedy for each affliction;"
+       "t": "Further, the buddhas, in their kindness and compassion, raise function from the true to rescue and gather in beings: they give medicine to suit the illness, bestowing the Dharma gates, a remedy for each "
+      },
+      {
+       "t": "affliction",
+       "term": "t13"
+      },
+      {
+       "t": ";"
       }
      ]
     },
@@ -6297,7 +6495,21 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "As the Mahāvairocana Sutra says: \"All dharmas are without characteristics; this is called the characteristic of empty space.\" Having contemplated thus, it is called the mind of awakening of ultimate meaning."
+       "t": "As the Mahāvairocana Sutra says: \"All dharmas are without characteristics; this is called the characteristic of empty space.\" Having contemplated thus, it is called the "
+      },
+      {
+       "t": "mind of awakening",
+       "term": "t01"
+      },
+      {
+       "t": " of "
+      },
+      {
+       "t": "ultimate meaning",
+       "term": "t03"
+      },
+      {
+       "t": "."
       }
      ]
     },
@@ -6983,7 +7195,21 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "So the buddhas of the ten directions take ultimate meaning and practice and vows as their precepts."
+       "t": "So the buddhas of the ten directions take "
+      },
+      {
+       "t": "ultimate meaning",
+       "term": "t03"
+      },
+      {
+       "t": " and "
+      },
+      {
+       "t": "practice and vows",
+       "term": "t02"
+      },
+      {
+       "t": " as their precepts."
       }
      ]
     },
@@ -8527,7 +8753,21 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "Third, samādhi. When the practitioner of mantra has contemplated in this way, how can one realize unsurpassed awakening?"
+       "t": "Third, "
+      },
+      {
+       "t": "samādhi",
+       "term": "t04"
+      },
+      {
+       "t": ". When the practitioner of "
+      },
+      {
+       "t": "mantra",
+       "term": "t05"
+      },
+      {
+       "t": " has contemplated in this way, how can one realize unsurpassed awakening?"
       }
      ]
     },
@@ -8663,7 +8903,14 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "Know that, as the nature of things is, one should abide in the great mind of awakening of Samantabhadra."
+       "t": "Know that, as the nature of things is, one should abide in the great "
+      },
+      {
+       "t": "mind of awakening",
+       "term": "t01"
+      },
+      {
+       "t": " of Samantabhadra."
       }
      ]
     },
@@ -8833,7 +9080,14 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "All beings originally have sattva; because they are bound by the afflictions of greed, hatred and delusion,"
+       "t": "All beings originally have sattva; because they are bound by the "
+      },
+      {
+       "t": "afflictions",
+       "term": "t13"
+      },
+      {
+       "t": " of greed, hatred and delusion,"
       }
      ]
     },
@@ -9035,7 +9289,8 @@
       },
       {
        "t": "moon disc",
-       "term": "t07"
+       "term": "t07",
+       "first": true
       },
       {
        "t": " within the mind."
@@ -9257,7 +9512,14 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "it is also called full awakening, also called the pure dharma realm, also called the ocean of the prajñāpāramitā of true reality; it can hold treasures of every kind without measure; its samādhi is like the full moon, pure white and clear."
+       "t": "it is also called full awakening, also called the pure dharma realm, also called the ocean of the prajñāpāramitā of true reality; it can hold treasures of every kind without measure; its "
+      },
+      {
+       "t": "samādhi",
+       "term": "t04"
+      },
+      {
+       "t": " is like the full moon, pure white and clear."
       }
      ]
     },
@@ -9428,7 +9690,14 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "Why? Because all sentient beings contain the mind of Samantabhadra; I see my own mind shaped like a moon disc."
+       "t": "Why? Because all sentient beings contain the mind of Samantabhadra; I see my own mind shaped like a "
+      },
+      {
+       "t": "moon disc",
+       "term": "t07"
+      },
+      {
+       "t": "."
       }
      ]
     },
@@ -9581,7 +9850,21 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "Why take the moon disc as the simile? Because the full moon's round, bright body is like the mind of awakening."
+       "t": "Why take the "
+      },
+      {
+       "t": "moon disc",
+       "term": "t07"
+      },
+      {
+       "t": " as the simile? Because the full moon's round, bright body is like the "
+      },
+      {
+       "t": "mind of awakening",
+       "term": "t01"
+      },
+      {
+       "t": "."
       }
      ]
     },
@@ -9748,7 +10031,14 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "The moon disc has sixteen parts in all, likening the sixteen great bodhisattvas in the yoga, from Vajrasattva to Vajramuṣṭi."
+       "t": "The "
+      },
+      {
+       "t": "moon disc",
+       "term": "t07"
+      },
+      {
+       "t": " has sixteen parts in all, likening the sixteen great bodhisattvas in the yoga, from Vajrasattva to Vajramuṣṭi."
       }
      ]
     },
@@ -12540,7 +12830,8 @@
       },
       {
        "t": "syllable A",
-       "term": "t08"
+       "term": "t08",
+       "first": true
       },
       {
        "t": ", awakens the clarity within the original mind, and lets it grow gradually pure white and clear, realizing the wisdom of the unborn."
@@ -12706,7 +12997,14 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "The syllable A means that all dharmas are originally unborn."
+       "t": "The "
+      },
+      {
+       "t": "syllable A",
+       "term": "t08"
+      },
+      {
+       "t": " means that all dharmas are originally unborn."
       }
      ]
     }
@@ -12846,7 +13144,14 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "According to the commentary on the Mahāvairocana Sutra, which explains the syllable A, it has five meanings:"
+       "t": "According to the commentary on the Mahāvairocana Sutra, which explains the "
+      },
+      {
+       "t": "syllable A",
+       "term": "t08"
+      },
+      {
+       "t": ", it has five meanings:"
       }
      ]
     },
@@ -13028,7 +13333,21 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "first, the syllable A is the mind of awakening; second, the syllable Ā is the practice of awakening; third, the syllable Aṃ means realizing awakening; fourth, the syllable Aḥ means parinirvāṇa; fifth, the syllable Āṃḥ means being complete in the wisdom of skilful means."
+       "t": "first, the "
+      },
+      {
+       "t": "syllable A",
+       "term": "t08"
+      },
+      {
+       "t": " is the "
+      },
+      {
+       "t": "mind of awakening",
+       "term": "t01"
+      },
+      {
+       "t": "; second, the syllable Ā is the practice of awakening; third, the syllable Aṃ means realizing awakening; fourth, the syllable Aḥ means parinirvāṇa; fifth, the syllable Āṃḥ means being complete in the wisdom of skilful means."
       }
      ]
     },
@@ -13172,7 +13491,14 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "It also matches the syllable A with the four words of the Lotus Sutra: opening, showing, awakening, entering."
+       "t": "It also matches the "
+      },
+      {
+       "t": "syllable A",
+       "term": "t08"
+      },
+      {
+       "t": " with the four words of the Lotus Sutra: opening, showing, awakening, entering."
       }
      ]
     },
@@ -13318,7 +13644,14 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "Opening the knowing and seeing of a buddha opens awakening and nirvāṇa together: like the first syllable, A, it means the mind of awakening."
+       "t": "Opening the knowing and seeing of a buddha opens awakening and nirvāṇa together: like the first syllable, A, it means the "
+      },
+      {
+       "t": "mind of awakening",
+       "term": "t01"
+      },
+      {
+       "t": "."
       }
      ]
     },
@@ -13901,7 +14234,21 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "This praises the syllable A as meaning the mind of awakening. The verse says:"
+       "t": "This praises the "
+      },
+      {
+       "t": "syllable A",
+       "term": "t08"
+      },
+      {
+       "t": " as meaning the "
+      },
+      {
+       "t": "mind of awakening",
+       "term": "t01"
+      },
+      {
+       "t": ". The verse says:"
       }
      ]
     },
@@ -14095,7 +14442,14 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "\"A white lotus of eight petals, a gate a forearm's span across; on it the syllable A shines forth, its light pure white;"
+       "t": "\"A white lotus of eight petals, a gate a forearm's span across; on it the "
+      },
+      {
+       "t": "syllable A",
+       "term": "t08"
+      },
+      {
+       "t": " shines forth, its light pure white;"
       }
      ]
     },
@@ -14377,7 +14731,14 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "To grasp the syllable A, one contemplates it truly and with certainty; one should contemplate the round, bright, pure consciousness."
+       "t": "To grasp the "
+      },
+      {
+       "t": "syllable A",
+       "term": "t08"
+      },
+      {
+       "t": ", one contemplates it truly and with certainty; one should contemplate the round, bright, pure consciousness."
       }
      ]
     },
@@ -14898,14 +15259,16 @@
       },
       {
        "t": "three secrets",
-       "term": "t09"
+       "term": "t09",
+       "first": true
       },
       {
        "t": " in full, and realize the meaning of the "
       },
       {
        "t": "five-aspect embodiment",
-       "term": "t10"
+       "term": "t10",
+       "first": true
       },
       {
        "t": "."
@@ -15026,7 +15389,14 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "As for the three secrets: first, the secret of body is like forming the mudrā and summoning the holy assembly."
+       "t": "As for the "
+      },
+      {
+       "t": "three secrets",
+       "term": "t09"
+      },
+      {
+       "t": ": first, the secret of body is like forming the mudrā and summoning the holy assembly."
       }
      ]
     },
@@ -15140,7 +15510,14 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "Second, the secret of speech is like reciting the mantra in secret, its words and phrases perfectly clear, without error."
+       "t": "Second, the secret of speech is like reciting the "
+      },
+      {
+       "t": "mantra",
+       "term": "t05"
+      },
+      {
+       "t": " in secret, its words and phrases perfectly clear, without error."
       }
      ]
     },
@@ -15254,7 +15631,14 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "Third, the secret of mind is like abiding in yogic union and contemplating the mind of awakening as the white, pure, full moon."
+       "t": "Third, the secret of mind is like abiding in yogic union and contemplating the "
+      },
+      {
+       "t": "mind of awakening",
+       "term": "t01"
+      },
+      {
+       "t": " as the white, pure, full moon."
       }
      ]
     },
@@ -15395,7 +15779,21 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "Next, the five-aspect embodiment: first, the penetrating mind; second, the mind of awakening; third, the vajra mind; fourth, the vajra body; fifth, realizing unsurpassed awakening and gaining the vajra body that is firm and enduring."
+       "t": "Next, the "
+      },
+      {
+       "t": "five-aspect embodiment",
+       "term": "t10"
+      },
+      {
+       "t": ": first, the penetrating mind; second, the "
+      },
+      {
+       "t": "mind of awakening",
+       "term": "t01"
+      },
+      {
+       "t": "; third, the vajra mind; fourth, the vajra body; fifth, realizing unsurpassed awakening and gaining the vajra body that is firm and enduring."
       }
      ]
     },
@@ -15946,7 +16344,28 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "Question: It was said before that those of the two vehicles, because they cling to dharmas, cannot become buddhas. Now you would have them cultivate the samādhi of the mind of awakening — what is the difference?"
+       "t": "Question: It was said before that those of the "
+      },
+      {
+       "t": "two vehicles",
+       "term": "t11"
+      },
+      {
+       "t": ", because they cling to dharmas, cannot become buddhas. Now you would have them cultivate the "
+      },
+      {
+       "t": "samādhi",
+       "term": "t04"
+      },
+      {
+       "t": " of the "
+      },
+      {
+       "t": "mind of awakening",
+       "term": "t01"
+      },
+      {
+       "t": " — what is the difference?"
       }
      ]
     },
@@ -16028,7 +16447,14 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "Answer: Those of the two vehicles, because they cling to dharmas, after a long, long time realize the principle and sink into emptiness and stick in stillness; only after a fixed number of kalpas do they arouse the great mind."
+       "t": "Answer: Those of the "
+      },
+      {
+       "t": "two vehicles",
+       "term": "t11"
+      },
+      {
+       "t": ", because they cling to dharmas, after a long, long time realize the principle and sink into emptiness and stick in stillness; only after a fixed number of kalpas do they arouse the great mind."
       }
      ]
     },
@@ -16192,7 +16618,14 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "Now the practitioner of mantra has broken both clingings, to self and to dharmas; yet though able to see rightly the wisdom of truth, perhaps being cut off by what is beginningless, one has not yet realized the Tathāgata's wisdom of all wisdoms."
+       "t": "Now the practitioner of "
+      },
+      {
+       "t": "mantra",
+       "term": "t05"
+      },
+      {
+       "t": " has broken both clingings, to self and to dharmas; yet though able to see rightly the wisdom of truth, perhaps being cut off by what is beginningless, one has not yet realized the Tathāgata's wisdom of all wisdoms."
       }
      ]
     },
@@ -16274,7 +16707,14 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "For one who seeks the wondrous way and, practising in order, goes from the ordinary into the stage of buddhahood, this samādhi can reach the self-nature of the buddhas, awaken to the Dharma body of the buddhas, realize the wisdom of the nature of the dharma realm, and accomplish the self-nature body, the enjoyment body, the transformation body and the outflowing body of the Buddha Mahāvairocana."
+       "t": "For one who seeks the wondrous way and, practising in order, goes from the ordinary into the stage of buddhahood, this "
+      },
+      {
+       "t": "samādhi",
+       "term": "t04"
+      },
+      {
+       "t": " can reach the self-nature of the buddhas, awaken to the Dharma body of the buddhas, realize the wisdom of the nature of the dharma realm, and accomplish the self-nature body, the enjoyment body, the transformation body and the outflowing body of the Buddha Mahāvairocana."
       }
      ]
     },
@@ -16628,7 +17068,14 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "Any person today, if the mind is resolute and one practises as taught, will without rising from one's seat find samādhi appear, and should thereby accomplish the body of the principal deity."
+       "t": "Any person today, if the mind is resolute and one practises as taught, will without rising from one's seat find "
+      },
+      {
+       "t": "samādhi",
+       "term": "t04"
+      },
+      {
+       "t": " appear, and should thereby accomplish the body of the principal deity."
       }
      ]
     },
@@ -16737,7 +17184,14 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "So the Mahāvairocana Sutra, in its Procedure of Offering, says: \"If one has not the strength to increase and benefit widely, abiding in the Dharma, only contemplate the mind of awakening. The Buddha says that in this the myriad practices are complete, fulfilling the Dharma, pure white and unmixed.\""
+       "t": "So the Mahāvairocana Sutra, in its Procedure of Offering, says: \"If one has not the strength to increase and benefit widely, abiding in the Dharma, only contemplate the "
+      },
+      {
+       "t": "mind of awakening",
+       "term": "t01"
+      },
+      {
+       "t": ". The Buddha says that in this the myriad practices are complete, fulfilling the Dharma, pure white and unmixed.\""
       }
      ]
     },
@@ -16807,7 +17261,14 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "For this mind of awakening can hold within it the Dharma of all the buddhas' virtues."
+       "t": "For this "
+      },
+      {
+       "t": "mind of awakening",
+       "term": "t01"
+      },
+      {
+       "t": " can hold within it the Dharma of all the buddhas' virtues."
       }
      ]
     },
@@ -16979,7 +17440,14 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "In praise of the mind of awakening:"
+       "t": "In praise of the "
+      },
+      {
+       "t": "mind of awakening",
+       "term": "t01"
+      },
+      {
+       "t": ":"
       }
      ]
     },
@@ -17111,7 +17579,14 @@
      "alts": [],
      "en_parts": [
       {
-       "t": "Whoever seeks the wisdom of the Buddha and penetrates the mind of awakening, with the body born of father and mother swiftly realizes the stage of great awakening."
+       "t": "Whoever seeks the wisdom of the Buddha and penetrates the "
+      },
+      {
+       "t": "mind of awakening",
+       "term": "t01"
+      },
+      {
+       "t": ", with the body born of father and mother swiftly realizes the stage of great awakening."
       }
      ]
     },
@@ -17318,18 +17793,18 @@
    "kind": "term",
    "zh": "行願",
    "term": "practice and vows",
-   "sense": "行願, practice (行) and vows (願): here the first of the three gates of the mind of awakening.",
+   "sense": "行願, practice (行, Skt. caryā) and vows (願, Skt. praṇidhāna): here the first of the three gates of the mind of awakening.",
    "defined": "A14 B01 B02 B06",
    "teacher": [
     "The Vajra Peak tells us that this person has entered what is called the mind of awakening of ultimate meaning, has awakened to it fully, a hundred per cent. So by today, the ninth lecture, both great minds of awakening have in fact been taught. The first, the mind of awakening of practice and vows, has only one point: regard beings as your own body, regard the buddhas as your own body — mind, buddha and beings, the three without difference: that is called the mind of awakening of practice and vows."
    ],
    "cite": "09 行983",
    "flags": "",
-   "h": "eba6a44bb3",
+   "h": "033b01d2e4",
    "review": "ai",
    "reviewers": [
     "Claude Opus 5.5",
-    "gemini-3.1-flash-lite"
+    "DeepSeek-V4-Flash"
    ],
    "resolution": null,
    "words": [
@@ -17626,18 +18101,18 @@
    "kind": "term",
    "zh": "阿字",
    "term": "syllable A",
-   "sense": "阿字, the letter A, first of the Sanskrit letters; in the mantra teaching, the seed syllable of the unborn.",
+   "sense": "阿字, Skt. a-kāra, the letter A, first of the Sanskrit letters; in the mantra teaching, the seed syllable of the unborn.",
    "defined": "D30 D31 E01 E02 F01",
    "teacher": [
     "So A is the first of the letters; it is the Buddha's mind, it is the Buddha's sound, it is the most original sound of the universe, as the Mahāvairocana Sutra says. And you know, this A is called originally unborn; it is called empty. What is empty? Originally not a thing. Emptiness is called unborn, called not two; emptiness is called unborn, called without self-nature. So why must the foundation in the exoteric teaching be enough? The Laṅkāvatāra Sutra says all the buddhas are summed up in just four phrases. Which four? Not two, unborn, without self-nature. These meanings, used in the mantra school, are one letter: A. A is called empty, called unborn, not two, without self-nature: these four are the origin. What is the origin? It is so from the start. If you don't believe it, look at the sound of the universe: the first sound uttered is A, Ah, and no one needs to teach it; a child, never taught by anyone —"
    ],
    "cite": "16 行821–823",
    "flags": "",
-   "h": "490cd81de4",
+   "h": "4f8d80d7e1",
    "review": "ai",
    "reviewers": [
     "Claude Opus 5.5",
-    "gemini-3.1-flash-lite"
+    "DeepSeek-V4-Flash"
    ],
    "resolution": null,
    "words": [
@@ -17730,18 +18205,18 @@
    "kind": "term",
    "zh": "五相成身",
    "term": "five-aspect embodiment",
-   "sense": "五相成身, the five-aspect embodiment: the five stages of the Vajraśekhara contemplation by which the practitioner becomes the body of the deity.",
+   "sense": "五相成身, Skt. pañcākārābhisaṃbodhi, the five-aspect embodiment: the five stages of the Vajraśekhara contemplation by which the practitioner becomes the body of the deity.",
    "defined": "F05 F09 F10",
    "teacher": [
     "Bodhisattvas, this scripture in the end explains it in words, but it cannot be explained — why? What is explained is not your original mind. You can only experience it. Experience what? In the moment you contemplate the moon disc, the moment you contemplate the lotus, the moment you contemplate the syllable A, the seed syllable, and are also in the accord of the three secrets — then you can reach the five-aspect embodiment. The five-aspect embodiment is the conclusion, and the conclusion is all your own working. Now the Vajra Peak tells you: only do this, and first you can reach the penetrating mind. What is the penetrating mind? It is understanding the original meaning of the mind of awakening: you have penetrated it, and this is called the penetrating mind. To enter the penetrating mind — the mind of awakening of ultimate meaning, the mind of awakening of practice and vows, the mind of awakening of samādhi — you awaken to this, and it is called what? The mind of awakening is only your own mind showing itself. You have passed the first gate; this is called the penetrating mind. When the penetrating mind appears, what has penetrated is at once called the mind of awakening — no need to look for it."
    ],
    "cite": "18 行611–615",
    "flags": "⚠ The excerpt begins after the treatise's words the teacher reads at the start of line 611, and ends before his quotation of the Song of Realizing the Way in line 615.",
-   "h": "6f1de7761c",
+   "h": "ae145733e3",
    "review": "ai",
    "reviewers": [
     "Claude Opus 5.5",
-    "gemini-3.1-flash-lite"
+    "DeepSeek-V4-Flash"
    ],
    "resolution": null,
    "words": [
@@ -17782,8 +18257,166 @@
    ],
    "defined_first": "F05",
    "first_seg": "F05"
+  },
+  {
+   "id": "t11",
+   "kind": "term",
+   "zh": "二乘",
+   "term": "two vehicles",
+   "sense": "二乘, Skt. dviyāna, \"the two vehicles\": the paths of the śrāvakas (hearers, who awaken by hearing the four noble truths) and the pratyekabuddhas (solitary awakened ones, who awaken through the twelve links), as distinct from the Great Vehicle of the bodhisattva.",
+   "defined": "A01 B02",
+   "teacher": [
+    "See what the Dharma of the two vehicles is — you already know: the two vehicles cultivate from existence, and this existence is an existence of illusory marks, an existence of deluded thought, not the existence of the buddhas and tathāgatas. The union of the three secrets is also an illusory mark, but the existence of the buddhas and tathāgatas — with this existence, samāpatti enters the original mind. Those outside the Way are an illusory existence; but why are the śrāvakas and pratyekabuddhas said to be outside the Way? Because the śrāvakas and pratyekabuddhas use illusory suffering to cultivate illusory suffering: they cultivate existence from existence, and at the end of cultivating there is still existence — suffering, its arising, its ending and the path. What do the pratyekabuddhas cultivate with? Cutting off ignorance, leaving ignorance. Leaving ignorance, of course — \"because this exists, that exists\": with no ignorance, formations, then the six entrances, old age and death will be gone too. But this is not the root. Why is it not the root? Because in your mind you have only covered ignorance; you do not know ignorance is an illusory mark. Taking ignorance as a real mark and cutting it off: this is called the two vehicles, the pratyekabuddhas."
+   ],
+   "cite": "03 行294–298",
+   "flags": "",
+   "h": "afcc533aae",
+   "review": "ai",
+   "reviewers": [
+    "Claude Opus 5.5",
+    "DeepSeek-V4-Flash"
+   ],
+   "resolution": null,
+   "words": [
+    {
+     "lesson": "03",
+     "a": 294,
+     "b": 298,
+     "lines": [
+      {
+       "n": 294,
+       "text": "来看什麼叫二乘法你已經清楚了二乘法是從有來修這個有是幻相的有是妄想的有不是諸佛如來的有三密相應也是幻相可是諸佛如來的有這個有 三摩鉢提来進入到本心可是所謂的外道是虛幻的有可是人家聲聞 緣覺為什麼說他是外道"
+      },
+      {
+       "n": 296,
+       "text": "因為聲聞緣覺用虛幻的苦 来修虛幻的苦他從有修有修 修到最後還是有啊苦集滅道聽得懂嗎緣覺用什麼來修斷無明 離無明你離開無明当然 此有故彼有無明沒有了嘛然後行再來六入老死 也會沒有啊可是各位 這個不是根本"
+      },
+      {
+       "n": 298,
+       "text": "為什麼不是根本因為你的心中只是把無明蓋住而已你不知道無明是虛幻相你把無明是真實相來斷除這叫二乘缘覺 這叫二乘各位 你再回想《心經》你一直點頭真是如此.《心經》你唸下去它告訴你什麼《無苦集滅道》無無明 亦無無明盡乃至無老死 亦無老死盡"
+      }
+     ],
+     "href": "https://tiedy.com/dharma-notes/賢首禪苑/金剛頂瑜伽中發阿耨多羅三藐三菩提心論/03/transcript/#L294"
+    }
+   ],
+   "cite_parts": [
+    {
+     "t": "lecture 03, lines "
+    },
+    {
+     "t": "294–298",
+     "href": "https://tiedy.com/dharma-notes/賢首禪苑/金剛頂瑜伽中發阿耨多羅三藐三菩提心論/03/transcript/#L294"
+    }
+   ],
+   "flags_parts": [],
+   "defined_first": "A01",
+   "first_seg": "A01"
+  },
+  {
+   "id": "t12",
+   "kind": "term",
+   "zh": "妄想",
+   "term": "deluded thinking",
+   "sense": "妄想 (Sanskrit vikalpa), \"deluded thinking\": false discrimination, the mind taking what is unreal as real.",
+   "defined": "B04",
+   "teacher": [
+    "What the Buddha most wants to tell us is that beings are originally buddhas. So the first words of the Flower Adornment Sutra: all beings originally possess the wisdom and virtuous marks of the Tathāgata. What is \"originally\"? Mind, buddha and beings, the three, are without difference: all fully possess the complete wisdom and virtuous marks of the Tathāgata. Only because they are disturbed by the objects of thought do you have deluded thinking. What is deluded thinking? Misunderstanding. Deluded thought is not that I think about things. If you could not think about things, you would not be human. Someone told me: Master, I want to cultivate until I have no deluded thinking. I said: how will you cultivate? I will have no thoughts at all; when I sit in meditation, all will be clear and empty. I said: that is the emptiness of annihilation; do not sit like that, it will cause trouble. Suchness has thought; thought is the wondrous function of suchness. If you had no thought, how could you come to class here today?"
+   ],
+   "cite": "05 行426–428",
+   "flags": "⚠ The teacher reads 妄想 as misunderstanding, not as thinking itself: thought is the function of suchness.",
+   "h": "4fe0f141a8",
+   "review": "ai",
+   "reviewers": [
+    "Claude Opus 5.5",
+    "gemini-3.1-flash-lite"
+   ],
+   "resolution": null,
+   "words": [
+    {
+     "lesson": "05",
+     "a": 426,
+     "b": 428,
+     "lines": [
+      {
+       "n": 426,
+       "text": "沒有辦法進入核心最重要的佛是要告訴我們眾生本成佛所以《華嚴經》的第一句話原來所有的眾生都具如来智慧德相什麼叫原來眾生心佛眾生三無差別都具有圓滿的如來智慧德相只因為被法塵干擾所以你妄想什麼叫妄想 誤會妄想 不是我在想事情"
+      },
+      {
+       "n": 428,
+       "text": "你不會想事情你不是人啊我聽有人跟我講說 師父我要修到我都没有妄想我說你怎麼修我要把我的想法都沒有打坐的时候一片清空我說斷滅空你不要這樣打坐會出問題真如有念念是真如的妙用你没有念你怎麼今天可以來這邊上課"
+      }
+     ],
+     "href": "https://tiedy.com/dharma-notes/賢首禪苑/金剛頂瑜伽中發阿耨多羅三藐三菩提心論/05/transcript/#L426"
+    }
+   ],
+   "cite_parts": [
+    {
+     "t": "lecture 05, lines "
+    },
+    {
+     "t": "426–428",
+     "href": "https://tiedy.com/dharma-notes/賢首禪苑/金剛頂瑜伽中發阿耨多羅三藐三菩提心論/05/transcript/#L426"
+    }
+   ],
+   "flags_parts": [
+    {
+     "t": "⚠ The teacher reads 妄想 as misunderstanding, not as thinking itself: thought is the function of suchness."
+    }
+   ],
+   "defined_first": "B04",
+   "first_seg": "B04"
+  },
+  {
+   "id": "t13",
+   "kind": "term",
+   "zh": "煩惱",
+   "term": "affliction",
+   "sense": "煩惱 (Sanskrit kleśa), \"affliction\": the defilements, such as greed, anger and delusion, that disturb the mind and bind it to birth and death.",
+   "defined": "C05",
+   "teacher": [
+    "I understand now; I must repent: how foolish I was before, still taken in by the illusory marks of greed, anger and delusion — they are false things. False things come to disturb me; the false covers the true. It is a thing that arises and ceases; affliction is by nature a thing that arises and ceases. It is formless, not something with a concrete mark: it is the imputation that arises from your own mind, disturbing you, nothing more. Imputation is all false, because what is imputed is the nature that depends on others: it arises from causes and conditions. Then you can use Nāgārjuna's line: \"The dharmas produced by causes and conditions, the Buddha says, are empty.\" They are false. When you know they are false, they cannot disturb you."
+   ],
+   "cite": "03 行222–224",
+   "flags": "",
+   "h": "e4806da508",
+   "review": "ai",
+   "reviewers": [
+    "Claude Opus 5.5",
+    "gemini-3.1-flash-lite"
+   ],
+   "resolution": null,
+   "words": [
+    {
+     "lesson": "03",
+     "a": 222,
+     "b": 224,
+     "lines": [
+      {
+       "n": 222,
+       "text": "懂了 瞭解了我要懺悔我以前怎麼那麼笨那麼愚癡還被貪瞋癡的幻相那是假的東西各位 假的東西來干擾我假的來把真的蓋住它是個生滅的東西煩惱本來就是生滅的東西它是無形的不是具相上的东西是你自心產生的遍計所執在干擾你而已"
+      },
+      {
+       "n": 224,
+       "text": "遍計所執一切都是假的因為遍計所執是依他起性是因為因緣而產生的**龍樹菩薩**那句話你就可以用了因緣產生叫因緣所生法佛說即是空假的你懂得這是假的干擾不了你你跟我講說 你都知道你跟我講說你不知道因為你是很粗淺的知道"
+      }
+     ],
+     "href": "https://tiedy.com/dharma-notes/賢首禪苑/金剛頂瑜伽中發阿耨多羅三藐三菩提心論/03/transcript/#L222"
+    }
+   ],
+   "cite_parts": [
+    {
+     "t": "lecture 03, lines "
+    },
+    {
+     "t": "222–224",
+     "href": "https://tiedy.com/dharma-notes/賢首禪苑/金剛頂瑜伽中發阿耨多羅三藐三菩提心論/03/transcript/#L222"
+    }
+   ],
+   "flags_parts": [],
+   "defined_first": "C05",
+   "first_seg": "C05"
   }
  ],
  "tsv": "# T1665 金剛頂瑜伽中發阿耨多羅三藐三菩提心論 (唐 不空譯) — PROVISIONAL English, best effort, AI-generated. Not an official translation.\n# CBETA T1665 (CC BY-NC-SA 4.0); the Chinese word for word from CBETA.\n# basis: the teacher's reading that chose between readings the Chinese allows — 體佛法師, 賢首禪苑 《金剛頂瑜伽中發阿耨多羅三藐三菩提心論》 lecture NN 行NNN (line numbers of that lecture's transcript).\n# flags: ⚠ = doubt kept visible; [Tr.] = term note only, never doctrine.\nseg\tzh\ten\tbasis\tflags\nH01\t金剛頂瑜伽中發阿耨多羅三藐三菩提心論\tTreatise on Arousing the Mind of Anuttarā Samyaksaṃbodhi within the Yoga of the Vajra Peak\t01 行412–414, 416–420, 474–478, 579–581: a treatise drawn out of the Vajra Peak scripture by Amoghavajra, setting out the mind of awakening more completely than any other; vajra is the original mind that nothing can destroy and the prajñā that destroys every affliction; the peak is the first arousing of the mind; yoga is to accord with and enter it; 發 here is not making something new but revealing what is already complete; to arouse the mind of anuttarā samyaksaṃbodhi is to arouse the buddha-mind\t[Tr.] 金剛頂, Vajra Peak (Skt. Vajraśekhara), names the scripture the treatise draws on; 阿耨多羅三藐三菩提, Skt. anuttarā samyaksaṃbodhi, unsurpassed, perfect and full awakening. Often called 菩提心論, the Bodhicitta Treatise.\nH02\t開府儀同三司特進試鴻臚卿肅國公食邑三千戶賜紫贈司空諡大鑑正號大廣智大興善寺三藏沙門不空奉　詔譯\tTranslated by imperial command by the śramaṇa Amoghavajra, Tripiṭaka master of the Great Xingshan Monastery — Commander Unequalled in Honour, Specially Advanced, Acting Chief Minister of State Ceremonial, Duke of Su with a fief of three thousand households, granted the purple robe, posthumously made Minister of Works, posthumously named Dajianzheng, titled Daguangzhi.\t01 行775–777: Amoghavajra was honoured by the emperor as Minister of Works and Duke of Su\t⚠ The teacher names the posthumous title 大辯正, as the Song biographies of eminent monks have it; CBETA's T1665 reads 大鑑正. [Tr.] 開府儀同三司, 特進, 鴻臚卿, 司空 are Tang court ranks and offices; 賜紫: the purple robe granted by the emperor; 大廣智, Daguangzhi, \"Great Vast Wisdom\", is Amoghavajra's honorific title (705–774).\nA01\t大廣智阿闍梨云：若有上根上智之人，不樂外道二乘法，有大度量、勇銳無惑者，宜修佛乘。\tThe Ācārya of Great Vast Wisdom says: If there are people of the highest faculties and the highest wisdom, who take no delight in the teachings of outside paths or of the two vehicles, who have great capacity and are bold, keen and free of doubt, they should cultivate the buddha vehicle.\t02 行826, 836–840: taken literally, Amoghavajra says, for 大廣智 is his title, yet he would not claim it of himself; the ācārya could be Vairocana, Mañjuśrī, Nāgārjuna or Vajrasattva, and following Amoghavajra's own explanation this ācārya is Vajrasattva, who passed the Vajra and Womb realms to Nāgārjuna in the iron stupa; 03 行288–298, 332–334: outside paths are both the worldly and those already inside who have Dharma joy but have not seen the original mind; the two vehicles cultivate from what is illusory and only cover ignorance over; great, 大, is mahā, the original mind; bold, keen and free of doubt is the highest of faculties; the buddha vehicle is the vajra vehicle, becoming a buddha in this very body\t⚠ 大廣智 is Amoghavajra's honorific title (see the translator's line), so the words can be read \"Master Daguangzhi (Amoghavajra) says\"; the teacher, following Amoghavajra's own explanation, takes this ācārya to be Vajrasattva. [Tr.] 阿闍梨, Skt. ācārya, a master who confers initiation; 二乘, the two vehicles: śrāvakas and pratyekabuddhas.\nA02\t當發如是心：我今志求阿耨多羅三藐三菩提，不求餘果。\tThey should arouse this mind: \"I now resolve to seek anuttarā samyaksaṃbodhi and seek no other fruit.\"\t03 行341–349: the vow is no oath but a reminder to oneself; in truth it is not sought, for it is there from the beginning; from arousing it to abiding in it is the title's 中發; no other fruit: neither the joys of humans and gods nor the fruits of śrāvakas and pratyekabuddhas, but straight into the great-vehicle fruit of the original mind\t\nA03\t誓心決定故，魔宮震動，十方諸佛皆悉證知，常在人天受勝快樂，所生之處憶持不忘。\tBecause the vowing mind is resolute, the palaces of Māra quake and the buddhas of the ten directions all witness and know it; one is always among humans and gods receiving supreme happiness, and wherever one is born one remembers and holds to it without forgetting.\t03 行375–381, 395–404, 408–417, 477–481: each phrase read two ways — outwardly, the heavenly Māra comes to disturb and cannot, the buddhas protect one who arouses the one mind with them, and one does not fall into the evil paths; inwardly, the Māra of one's own ignorance retreats, one's own merit accords with the Tathāgata's secret names, and the seed of the mind of awakening in the store consciousness is never lost, so one always meets a good teacher\t\nA04\t若願成瑜伽中諸菩薩身者，亦名發菩提心。\tOne who vows to become the bodies of the bodhisattvas within the yoga is also said to arouse the mind of awakening.\t03 行533–535, 855–859: the yoga is the Vajra and Womb realms; to contemplate the bodies of the bodhisattvas there is also arousing the mind of awakening, for the bodhisattvas show its wondrous function, standing between the buddhas and beings\t[Tr.] 菩提心, Skt. bodhicitta, the mind of awakening.\nA05\t何者？謂此諸尊皆同大毘盧遮那佛身。\tWhy? Because all these honoured ones are one with the body of the Buddha Mahāvairocana.\t03 行862–866: the honoured ones include the wisdom kings beyond the bodhisattvas; in all three wheel-bodies, none is not the body of Mahāvairocana\t[Tr.] 尊, honoured one, a deity of the maṇḍala; 大毘盧遮那, Mahāvairocana.\nA06\t如人貪名官者，發求名官心，修理名官行。\tIt is like this: a person who covets rank and office arouses a mind that seeks rank and office, and works at the conduct that wins rank and office.\t03 行878–882: even in the world, one who wants office first has the mind for it, and then goes out to do it — elections, buying votes, currying favour\t\nA07\t若貪財寶者，發求財寶心，作經營財物行。\tOne who covets wealth arouses a mind that seeks wealth, and takes up the conduct of trading in goods.\t03 行884–886: one must first have the mind that covets wealth, then go and do it — trade, buy shares\t\nA08\t凡人欲求善之與惡，皆先標其心，而後成其志。\tWhenever people want to pursue good or evil, they first set their minds on it and then accomplish their aim.\t03 行886–888: whether doing good or evil, there is first a motive, and only by then doing it is it accomplished\t\nA09\t所以求菩提者，發菩提心，修菩提行。\tSo one who seeks awakening arouses the mind of awakening and cultivates the practice of awakening.\t03 行888–892: by the same principle, one who seeks awakening must first arouse the mind of awakening and then cultivate the practice; without arousing it one cannot become a buddha\t\nA10\t既發如是心已，須知菩提心之行相。\tOnce one has aroused this mind, one must know the working aspects of the mind of awakening.\t03 行906–908: once the mind is aroused, one must know its real working — how it comes out as activity and aspect\t[Tr.] 行相: the mode in which something operates and the form it shows.\nA11\t其行相者，三門分別。\tIts working aspects are distinguished as three gates.\t03 行908–910: three gates — the great compassion of Avalokiteśvara, the great wisdom of Mañjuśrī, the fruition-virtue of Samantabhadra; entering by any gate is the same, but all three must be complete\t\nA12\t諸佛菩薩昔在因地發是心已，勝義、行願、三摩地為戒，乃至成佛無時暫忘。\tThe buddhas and bodhisattvas, on the causal ground long ago, having aroused this mind, took ultimate meaning, practice and vows, and samādhi as their precepts, and until they became buddhas never forgot them for a moment.\t03 行910–914, 922–932: on the causal ground they aroused these three minds, as we must now; holding the three minds as precepts is the samaya precept, the unconditioned precept of the original mind, which does not end with one life; even if forgotten through the veil of rebirth, buddhas and bodhisattvas come to renew it\t⚠ The teacher recites 暫 as its variant form 蹔, same meaning (03 行926, 932). [Tr.] 因地, the causal ground: the stage of practice before buddhahood; 三摩地, Skt. samādhi.\nA13\t唯真言法中即身成佛，是故說三摩地，於諸教中闕而不言。\tOnly in the Dharma of mantra does one become a buddha in this very body; therefore samādhi is spoken of here, which the other teachings lack and leave unsaid.\t03 行934–938: in the very moment the three secrets accord with the Tathāgata's three secrets, one is buddha — reciting his mantra, forming his mudrā, contemplating as he contemplates; the exoteric scriptures have the principle but lack the method of the three secrets in accord\t⚠ The teacher reads 唯真言法中可以即身成佛 (03 行934), \"only in the Dharma of mantra can one become a buddha in this very body\"; 可以 is not in CBETA. [Tr.] 真言, Skt. mantra; 即身成佛, becoming a buddha in this very body.\nA14\t一者行願、二者勝義、三者三摩地。\tThe first is practice and vows; the second, ultimate meaning; the third, samādhi.\t03 行944–946: the three gates named; what each is like is set out next\t\nB01\t初行願者，謂修習之人常懷如是心：我當利益安樂無餘有情界，觀十方含識猶如己身。\tFirst, practice and vows: one who cultivates always holds this mind: \"I shall benefit and bring ease to the whole realm of sentient beings without remainder,\" and regards all conscious beings of the ten directions as one's own body.\t04 行650–660, 732–734, 746–748: one who has already aroused the mind of awakening is now taught the method; always holding this mind is not words but every thought; without remainder is beyond count, those with affinity and those without, none passed over; the conscious beings of the ten directions are all beings of the ten dharma realms — not like one's parents but oneself, illusions shown by one's own five aggregates, not two; 05 行925–929: not one corner of beings but all, as the Diamond Sutra lists them — this is compassion of one body\t[Tr.] 有情 and 含識, \"sentient beings\" and \"conscious beings\": both are words for living beings.\nB02\t所言利益者，謂勸發一切有情，悉令安住無上菩提，終不以二乘之法而令得度。\tTo benefit them means to exhort and inspire all sentient beings so that every one of them abides in unsurpassed awakening, never bringing them across by the teachings of the two vehicles.\t04 行760–766, 770–774: to exhort and inspire every being with whom one has affinity, teaching each to abide in the mind of unsurpassed awakening is to practise Avalokiteśvara's samādhi of great compassion — not raising money to help beings, which is a worldly matter; the two vehicles take another road from the original mind: no question of right or wrong, all are praised, only it is not the swift way to buddhahood; 05 行975–977: the two vehicles seek nirvāṇa, not the mind of awakening\t\nB03\t真言行人，知一切有情皆含如來藏性，皆堪安住無上菩提，是故不以二乘之法而令得度。\tThe practitioner of mantra knows that all sentient beings contain the nature of the tathāgatagarbha and are all able to abide in unsurpassed awakening; therefore one does not bring them across by the teachings of the two vehicles.\t04 行774–784, 792–794: a practitioner of mantra is not just one who practises esoteric rites but one who has awakened to the Buddha's true words; mind, buddha and beings are not different, the animals and the three evil paths too; doubt no being — each is buddha already; one who will not listen has not met the conditions, and is not to be forced; 05 行977–979: given the conditions, each can abide, because it is already there\t⚠ The teacher recites 皆堪任安住, \"are all capable of abiding\", same meaning. [Tr.] 真言行人, the practitioner of mantra; 如來藏, Skt. tathāgatagarbha, the matrix of the Tathāgata.\nB04\t故《華嚴經》云：無一眾生而不具有如來智慧，但以妄想顛倒執著而不證得。\tSo the Flower Adornment Sutra says: \"There is not a single being that does not fully possess the wisdom of the Tathāgata; only because of deluded thinking, inversion and clinging they do not realize it.\t04 行802–806: deluded thinking arises from the eighth, the store consciousness, where true and false are joined; inversion is the seventh's clinging to a self where there is none; clinging is the sixth consciousness's discrimination; the trouble lies in the sixth and seventh; 05 行983–985\t[Tr.] Quoted from the Flower Adornment Sutra (CBETA T0279), word for word.\nB05\t若離妄想，一切智、自然智、無礙智則得現前。\tIf they leave deluded thinking, all-knowing wisdom, spontaneous wisdom and unobstructed wisdom will appear before them.\"\t04 行813–817: all-knowing, spontaneous and unobstructed wisdom are one thing with three names — the measureless virtues of the original mind present at once; 05 行985: in a single moment they appear, not gained little by little\t\nB06\t所言安樂者，謂行人即知一切眾生畢竟成佛，故不敢輕慢。\tTo bring ease means that the practitioner knows that all beings will in the end become buddhas, and so dares not slight them.\t04 行825–833: as the Sutra of Perfect Awakening says to Universal Eye, beings are originally buddhas; 畢竟成佛: nothing lacking, each already buddha, only not yet recognized and covered by the deluded thinking of the sixth and seventh consciousnesses; dares not slight: to slight one being who breaks the precepts is to slight the Tathāgata — the Buddha tells us not to choose whom to respect; 05 行1001–1007\t⚠ 畢竟成佛 can be read \"will in the end become buddhas\" or \"are ultimately buddhas\"; the teacher holds both: each is already buddha and so will surely become buddha.\nB07\t又於大悲門中尤宜拯救，眾生所求皆與而給付之，乃至身命而不悋惜其命安存，使令悅樂。\tFurther, within the gate of great compassion one should above all rescue them: whatever beings seek, give it and hand it over to them, even body and life, without grudging; keep their lives secure and make them glad.\t04 行839–851: practising mantra, the first is the mind of practice and vows; since all are buddhas, rescuing them is not talk but what one has to do; beings come seeking the Dharma, and the least chance of one being crossing over must not be missed, for that being is one with you; even giving one's life to give them this chance; make them glad to learn; 05 行1007–1011, 1021–1025: no price asked — teaching the Dharma is never sold; what is given is the Dharma, not goods; one's life is lived for the Dharma body\t⚠ The teacher's text reads 令其安存, \"let them be secure\", for CBETA's 其命安存, \"their lives kept secure\". [Tr.] 悋惜, to grudge, begrudge.\nB08\t既親近已，信任師言，因其相親亦可教導。\tOnce they have drawn near, they trust the teacher's words; because they are close, they can also be taught.\t04 行849–857: beings must come close — saving beings is hard and troublesome, and without closeness they cannot learn the Dharma; do not mind the trouble; gain their trust, and because they are close they come to learn and can be taught; 05 行1025–1027: knowing you seek nothing, people draw near\t\nB09\t眾生愚矇不可強度，真言行者方便引進。\tBeings are foolish and benighted and cannot be forced across; the practitioner of mantra leads them in by skilful means.\t04 行865–867: foolish is to be clouded and not know the truth; this scripture of the three secrets and becoming a buddha in this very body is not to be forced on anyone — follow conditions; what is exoteric may be told, what is esoteric is not to be pressed; 05 行1035–1047: do not tell one new to the Dharma of becoming a buddha in this very body; praise those practising the four truths and do not argue\t[Tr.] 方便, skilful means (Skt. upāya).\nC01\t二勝義者，觀一切法無自性。\tSecond, ultimate meaning: to contemplate that all dharmas are without self-nature.\t06 行460–465, 567, 582: 勝 is good, good is right, right is the dharma realm, the dharma realm is the mind — the mind of ultimate meaning speaks of the mind, and the mind is empty; to contemplate all dharmas as without self-nature is the dhāraṇī of the Laṅkāvatāra: all dharmas empty, not two, unborn; 08 行163–167: without self-nature is not illusion and void, but that no dharma has a permanent, real nature\t[Tr.] 勝義, Skt. paramārtha, the ultimate meaning; 無自性, Skt. niḥsvabhāva, without self-nature.\nC02\t云何無自性？謂凡夫執著名聞利養資生之具務以安身，恣行三毒五欲。\tHow are they without self-nature? Ordinary people cling to fame and gain as the means of livelihood, striving to secure themselves, and give free rein to the three poisons and the five desires.\t06 行598–602, 608–614: ordinary people are known by the mind, not the outward form — whoever clings to fame and gain as the means to live; their aim is to secure themselves, for they have no sense of safety; 恣行 is to give free rein; the three poisons poison oneself and are the cause of the three evil paths; the five desires are the eye, ear, nose, tongue and body toward form, sound, smell, taste and touch; 09 行641–649: wealth, fame and life are all conditions — take away one condition and they are gone\t⚠ 名聞利養資生之具 can also be read as three things clung to: \"fame, gain and the means of livelihood\"; the teacher reads fame and gain as the means of livelihood. [Tr.] 三毒, the three poisons: greed, hatred, delusion.\nC03\t真言行人，誠可厭患、誠可棄捨。\tFor the practitioner of mantra, these are truly to be wearied of, truly to be cast away.\t06 行675–677, 683–685: what is wearied of is fame and gain, not beings — remove the clinging, not the dharma; fame and gain are themselves without self-nature, unborn and not two, and one who awakens to this, even an ordinary person, can become a buddha\t\nC04\t又諸外道等戀其身命，或助以藥物得仙宮住壽，或復生天以為究竟。\tAgain, those of outside paths cling fondly to body and life: some, aided by drugs, gain long life in the palaces of immortals; some are reborn in the heavens and take that as the ultimate.\t06 行750–754, 762–774: still within body and life; the drugs are not today's but the elixirs of alchemy — true Daoism speaks of the mind, the charms and elixirs came later; to reach heaven as an immortal and live long in a celestial palace; to be reborn in heaven and take it as the ultimate — it cannot be called wrong, only not ultimate\t[Tr.] 仙, an immortal of the Daoist tradition.\nC05\t真言行人，應觀彼等業力若盡，未離三界煩惱尚存，宿殃未殄惡念旋起。\tThe practitioner of mantra should contemplate that when the force of their karma is spent, they have not left the three realms and their afflictions remain; old calamities are not yet wiped out, and evil thoughts soon rise again.\t06 行776–780, 794–796: when the blessing of heaven is used up and the afflictions remain, one cannot leave the three realms — like an arrow shot at the sky; within the six paths cause and effect come forth\t[Tr.] 三界, the three realms: of desire, of form, of the formless.\nC06\t當後之時，沈淪苦海難可出離。\tIn time to come they sink into the sea of suffering, hard to escape.\t06 行796–800: without buddhas, bodhisattvas and good teachers as conditions, to cut off afflictions by oneself is impossible, as the Awakening of Faith says\t\nC07\t當知外道之法，亦同幻夢陽焰也。\tKnow that the teachings of outside paths are like an illusion, a dream, a mirage.\t06 行826–832, 844–848: the treatise gives principle and method both: contemplate the ten similes of conditioned arising in the Mahāvairocana Sutra and the six similes of the Diamond Sutra\t[Tr.] 陽焰, a mirage, heat-haze.\nC08\t又二乘之人，聲聞執四諦法，緣覺執十二因緣。\tAgain, those of the two vehicles: śrāvakas cling to the teaching of the four truths, pratyekabuddhas cling to the twelve links of conditioned arising.\t06 行880–886, 910–914: for the śrāvaka, accumulation is the cause and suffering the effect, the path the cause and cessation the effect — the weight is on accumulation; the pratyekabuddha sees ignorance as the cause and spends a whole life cutting it off; 09 行647–651: the śrāvaka affirms suffering as existing, the pratyekabuddha takes ignorance as a real thing — so these too are without self-nature\t[Tr.] 聲聞, Skt. śrāvaka, hearer; 緣覺, Skt. pratyekabuddha, solitary realizer.\nC09\t知四大五䕃畢竟磨滅，深起厭離，破眾生執，勤修本法剋證其果，趣大涅槃以為究竟。\tKnowing that the four elements and the five aggregates must in the end be worn away, they give rise to deep weariness and renunciation, break the clinging to a being, diligently cultivate their own teaching, attain its fruit, and go on to great nirvāṇa, taking it as the ultimate.\t06 行983–997: the four elements are the body and the five aggregates the concepts — the carriers of suffering and ignorance, so they must be worn away; deep weariness: apart from the alms round, they go back into retreat; breaking the clinging to a being is breaking the clinging to self, but not completely; their own teaching is the four truths and the twelve links — suffering and ignorance ended, they attain the fruit and return to nirvāṇa\t⚠ The teacher's text reads 五陰 for 五䕃 (the same word, the five aggregates) and 趣本涅槃 for 趣大涅槃. [Tr.] 四大, the four great elements: earth, water, fire, wind.\nC10\t真言行者，當觀二乘之人，雖破人執猶有法執，但靜意識不知其他。\tThe practitioner of mantra should contemplate that those of the two vehicles, though they have broken the clinging to self, still have clinging to dharmas; they only still the mind-consciousness and know nothing beyond.\t06 行1001–1005, 1015–1017: the concepts of suffering and ignorance are still taken as real, while the Buddha says they are illusion, a misunderstanding — the Heart Sutra's no suffering, no ignorance and no ending of ignorance; their stillness is made by effort, not the original stillness; they do not know the Buddha's true words\t[Tr.] 人執 / 法執, clinging to self and clinging to dharmas; 意識, the mind-consciousness, the sixth consciousness.\nC11\t又成果位，已灰身滅智趣其涅槃，如大虛空湛然常寂，有定性者難可發生，要待劫限等滿方乃發生。\tFurther, having reached the stage of fruition, they reduce body to ash and extinguish wisdom and go into their nirvāṇa, like great empty space, deep and ever still. Those whose nature is fixed can hardly be stirred to arouse the mind; only when a span of kalpas is fulfilled do they arouse it.\t06 行1019–1023, 1061–1067, 1101–1115: having reached the fruit at last, after a very long time, because the mind still clings to dharmas; reducing body to ash and extinguishing wisdom is a nirvāṇa leaning to emptiness; this stillness is a dead stillness, while the true buddha-nature is clear and bright; those of fixed nature believe only in the four truths and the twelve links and will not listen even to the Buddha — they left the Lotus assembly; who knows how many kalpas before a good teacher turns their minds\t⚠ The teacher's text reads 久久成果位, \"after a long, long time they reach the stage of fruition\", and 太虛空 for 大虛空. 發生 is read here as arousing the mind of awakening, as the next lines say (遂發大心). [Tr.] 灰身滅智, reducing body to ash and extinguishing wisdom: the nirvāṇa without remainder; 定性, of fixed nature.\nC12\t若不定性者，無論劫限，遇緣便迴心向大，從化城起為。\tThose whose nature is not fixed, without regard to any span of kalpas, meet the conditions and at once turn the mind toward the great, rising up from the conjured city.\t06 行1125–1133, 1143–1145: not fixed: they say, I am willing to listen; without regard to the span — it may be in this very moment; the great is mahā, the original mind — they know there is no suffering or ignorance, only their own deluded thought; turning toward the great is knowing beings are one body with oneself; the conjured city is what is unreal, ignorance and suffering — so they surely go beyond the three realms and enter the Buddha way at once\t⚠ CBETA's punctuation closes the sentence after 為; 為 may instead begin the next one: \"…rise up from the conjured city, for they have already gone beyond the three realms.\" The teacher reads 從化城起 and does not construe 為. [Tr.] 化城, the conjured city of the Lotus Sutra: a resting place conjured on the way, not the destination.\nC13\t已超三界，謂宿信佛故，乃蒙諸佛菩薩而以方便遂發大心，乃從初十信下遍歷諸位，經三無數劫難行苦行，然得成佛。\tHaving already gone beyond the three realms — because they believed in the Buddha in past lives — they receive the skilful means of the buddhas and bodhisattvas and so arouse the great mind; then, from the first of the ten faiths onward, they pass through every stage and, after three incalculable kalpas of practice hard to do and austere, they become buddhas.\t07 行754–764: because they already believed in the Buddha; the teachings of buddhas and bodhisattvas are skilful means, and not yet understanding direct entry into the original mind they arouse the great mind, vowing the six perfections and the myriad practices; from the ten faiths to the ten abidings, the ten practices, the ten dedications, the ten grounds, to equal and wondrous awakening; three incalculable kalpas are asaṃkhyeya kalpas beyond counting — and this path too is praised\t[Tr.] 十信, the ten faiths, the first of the stages of the bodhisattva path; 無數劫, incalculable (Skt. asaṃkhyeya) kalpas.\nC14\t既知聲聞緣覺智慧狹劣，亦不可樂。\tKnowing that the wisdom of śrāvakas and pratyekabuddhas is narrow and inferior, it too is not to be delighted in.\t07 行778–788: the scriptures say this many times — the Śūraṅgama, the Perfect Awakening, the Vimalakīrti; it is not criticism but a statement of fact, and those who can practise the śrāvaka vehicle we bow to too; it is only not what we are to learn\t\nC15\t又有眾生發大乘心、行菩薩行，於諸法門無不遍修，復經三阿僧祇劫，修六度萬行皆悉具足，然證佛果久遠而成，斯由所習法散致有次第。\tAgain, there are beings who arouse the great-vehicle mind and walk the bodhisattva path, cultivating every Dharma gate without exception; through three asaṃkhyeya kalpas more they cultivate the six perfections and the myriad practices until all are complete, and then realize the fruit of buddhahood, reached only after long ages. This is because the teachings they practise are scattered, and so there are stages.\t07 行588–598, 786–794: they have turned from the small to the great and take saving beings as their task; they cultivate the six perfections, the four immeasurables, the four vows — Dharma gates beyond number I vow to learn — and the four means of gathering; complete means perfected; the fruit comes, on condition of three great asaṃkhyeya kalpas of diligence; the teachings are spread out and practised one by one to completion — practice by stages is habit, not the original mind; 07 行598–602: middle faculties and middle wisdom\t[Tr.] 阿僧祇, Skt. asaṃkhyeya, incalculable; 六度, the six perfections (pāramitā).\nC16\t今真言行人，如前觀已，復發利益安樂無餘眾生界一切眾生心，以大悲決定，永超外道、二乘境界，\tNow the practitioner of mantra, having contemplated as above, further arouses the mind to benefit and bring ease to every being in the whole realm of beings without remainder; and, being resolute in great compassion, passes forever beyond the realms of outside paths and the two vehicles;\t07 行814–824, 832–836, 844–848: not one who recites mantras but one who carries out the Buddha's true words; having contemplated that ordinary people, outside paths, the two vehicles and bodhisattvas of the provisional teaching are all without self-nature — whatever has conditions is without self-nature; the mind to benefit them is great kindness without conditions and compassion of one body; resolute in great compassion: one body with all beings and the buddhas — not words of encouragement but true words; 08 行364–368: once resolved in great compassion, it does not change again\t[Tr.] 真言, Skt. mantra, \"true words\": the teacher reads 真言行人 not as one who recites mantras but as one who carries out the Buddha's true words.\nC17\t復修瑜伽勝上法，能從凡入佛位者，亦超十地菩薩境界。\tand further cultivates the supreme Dharma of yoga, by which one can go from the ordinary into the stage of buddhahood, passing beyond even the realm of bodhisattvas of the ten grounds.\t07 行848–850, 874–878: with the conditions, to go swiftly, one further cultivates the four maṇḍalas and the three secrets in accord; 08 行382–386: this is the samādhi mind of awakening, hard to meet in a hundred thousand myriad kalpas; you are ordinary now and at once enter the stage of buddhahood\t[Tr.] 十地, the ten grounds (Skt. bhūmi) of the bodhisattva.\nC18\t又深知一切法無自性。云何無自性？前已指陳。\tFurther, one knows deeply that all dharmas are without self-nature. How are they without self-nature? This has been pointed out above.\t09 行635, 641–655: the teacher's text reads 前以相說，今以旨陳: before, the absence of self-nature was told by way of appearances — of ordinary people, outside paths and the two vehicles — which is provisional telling; now it is set out by way of the essential meaning, the true nature, which too is without self-nature\t⚠ The teacher's text reads 前以相說，今以旨陳, \"before, it was told by way of appearances; now it is set out by its essential meaning\"; CBETA reads 前已指陳, \"this has been pointed out above\".\nC19\t夫迷途之法從妄想生，乃至展轉成無量無邊煩惱，輪迴六趣者。\tThe dharmas of the deluded way are born from deluded thinking, and in turn grow into afflictions without measure and without bound, wheeling through the six destinies.\t09 行655–659, 850–854, 909–913: from root ignorance into branch ignorance, and from it the myriad dharmas of the six paths; the true suchness, perfumed by ignorance, becomes the store consciousness; deluded thinking is one thing only — a misunderstanding; the eighth consciousness gives rise to the seventh, which sways the sixth, and so deluded thinking arises, becomes measureless afflictions and wheels through the six destinies\t[Tr.] 六趣, the six destinies of rebirth.\nC20\t若覺悟已，妄想止除、種種法滅，故無自性。\tOnce one has awakened, deluded thinking stops and is removed, and the many dharmas cease; therefore they are without self-nature.\t09 行911–927: the key is 意 — not the sixth consciousness but the seventh; when its clinging stops, the many dharmas cease — the deep pull it out by the root, which only bodhisattvas of the eighth to tenth grounds can do, the lighter keep it from working; were dharmas to have a self-nature, we could never become buddhas\t\nC21\t復次諸佛慈悲，從真起用救攝眾生，應病與藥施諸法門，隨其煩惱對治，\tFurther, the buddhas, in their kindness and compassion, raise function from the true to rescue and gather in beings: they give medicine to suit the illness, bestowing the Dharma gates, a remedy for each affliction;\t09 行925–935, 941–947, 969–975: from the true of the tathāgatagarbha arises the function of the store consciousness — the Buddha shows a store consciousness, untouched by it, for without it he could not take birth to save beings: the scriptures call it keeping afflictions to moisten birth; function not raised from the true is reckless; the one aim is to rescue beings, and to hide fame and gain in it is the work of Māra\t[Tr.] 從真起用: raising function from the true (the essence).\nC22\t迷津遇栰達於彼岸，法亦應捨，無自性故。\tfor one lost at the ford who finds a raft and reaches the other shore, the Dharma too must be let go of, because it is without self-nature.\t09 行975–983: beings who cannot cross are given a boat; on the shore it is not needed — even the Dharma must be let go of, how much more what is not the Dharma; the raft and the medicine are born of conditions; saving is without self-nature, and afflictions too; even returning to the self-nature is without self-nature\t[Tr.] The raft: the Diamond Sutra's simile of the Dharma as a raft (CBETA T0235).\nC23\t如《大毘盧遮那成佛經》云：諸法無相謂虛空相，作是觀已名勝義菩提心。\tAs the Mahāvairocana Sutra says: \"All dharmas are without characteristics; this is called the characteristic of empty space.\" Having contemplated thus, it is called the mind of awakening of ultimate meaning.\t10 行317–319, 323–333, 571–573, 585–589: the Mahāvairocana Sutra; the whole of ultimate meaning summed up in eight characters to be pondered; without characteristics — their characteristic is emptiness; empty space is the best simile, for everyone has seen space: from a characteristic one has seen, one awakens to the emptiness of characteristics; space is utterly pure, never moving, complete in itself, able to give rise to all things, so it does not lead to annihilation; having pondered the eight characters, one has the mind of awakening of ultimate meaning\t⚠ The teacher's text reads 為虛空相, \"are the characteristic of empty space\", for CBETA's 謂. [Tr.] The quotation is from the Mahāvairocana Sutra (CBETA T0848): 諸法無相謂虛空相; what follows is the treatise's own.\nC24\t當知一切法空。\tKnow that all dharmas are empty.\t10 行615–617: \"I know now: all dharmas are like empty space\" — the first line, worth learning by heart\t⚠ The teacher reads 知一切法空已, \"having known that all dharmas are empty\", joining it to the next line.\nC25\t已悟法本無生，心體自如不見身心，住於寂滅平等究竟真實之智，令無退失。\tHaving awakened to dharmas as originally unborn, the essence of mind is as it is, of itself, and sees no body or mind; abiding in the wisdom of quiescence, equal, ultimate and true, one lets it never recede or be lost.\t10 行617–627: unborn is originally without self — originally there is no seventh consciousness: it is a matter of view, not of practice; 10 行627–658: the essence of mind is as it is: 如, suchness — the self-nature, pure from the start; mind and essence are not one and not different; not seeing body and mind is not failing to see them: it is that body and mind are wholly equal; 10 行667–677, 695–699: abiding there is the original mind, which is buddha; never receding: to abide wholly is realization; we never truly recede, only are clouded by clinging for a time\t[Tr.] 心體, the essence of mind; 寂滅, quiescence, a name for nirvāṇa.\nC26\t妄心若起，知而勿隨。\tIf deluded mind arises, know it and do not follow it.\t10 行699–709: deluded mind will surely arise; deluded is a misunderstanding — taking a self to be real; to know it and not follow it is the summit of Consciousness-Only; following it adds delusion on delusion through kalpas of rebirth\t⚠ The teacher also says 知而不隨, the same meaning.\nC27\t妄若息時，心源空寂，萬德斯具，妙用無窮。\tWhen delusion comes to rest, the source of mind is empty and still; the myriad virtues are here complete, and its wondrous function is without end.\t10 行715–717, 723–729, 735–739: pay it no heed and the deluded thought is gone: at once the source of mind is empty and still, the buddha-nature restored; Vairocana is pure from the start, unmoving, unborn and undying; when deluded thought rests, all the virtues of the original nature are complete, nothing lacking, and one can use them without end\t\nC28\t所以十方諸佛以勝義、行願為戒。\tSo the buddhas of the ten directions take ultimate meaning and practice and vows as their precepts.\t10 行737–739: no bodhisattva on the way has not taken ultimate meaning and practice and vows as precepts — practice and vows the samādhi of great compassion, Avalokiteśvara; ultimate meaning the samādhi of Mañjuśrī; held together they are at once the fruition-virtue of Samantabhadra; 11 行246–250: compassion without the wisdom of emptiness breeds harm\t\nC29\t但具此心者，能轉法輪，自他俱利。\tWhoever has but this mind can turn the wheel of the Dharma, benefiting self and others alike.\t10 行739–741: only so can one truly turn the wheel of the Dharma, at once benefiting self and others; 11 行248–252: benefiting self and others is the measure of a buddha — complete in merit and wisdom\t\nC30\t如《華嚴經》云：「悲光慧為主，　方便共相應，信解清淨心，　如來無量力。\tAs the Flower Adornment Sutra says: \"The light of compassion, with wisdom as chief, joined with skilful means; faith and understanding, a pure mind, the measureless power of the Tathāgata;\t11 行252–256, 268–272, 705–717, 735–743: all buddhas put great compassion first — without its water the root cannot grow into a tree — yet everything has wisdom as chief; skilful means: practice and vows and ultimate meaning joined — from the provisional into emptiness or from emptiness into the provisional, both will do, with no order between them; faith first, faith the source of the way, then understanding by wisdom; the Tathāgata's measureless power is our own\t⚠ The Flower Adornment Sutra (CBETA T0279) reads 悲先, \"compassion first\", and the teacher reads it so: \"Compassion first, with wisdom as chief\"; CBETA's T1665 reads 悲光. [Tr.] The verse is quoted from the Flower Adornment Sutra (CBETA T0279).\nC31\t無礙智現前，　自悟不由他，具足同如來，　發此最勝心。\tunobstructed wisdom appears; one awakens by oneself, not through another; complete, the same as the Tathāgata — one arouses this most supreme mind.\t11 行739–745: awakening is your own affair: the buddhas and bodhisattvas teach the method, but you awaken — the good doctor writes the remedy, you take it; you are wholly the same as the Tathāgata, your merits his; this most supreme mind is the first arousing of the mind\t\nC32\t佛子始發生，　如是妙寶心，則超凡夫位，　入佛所行處。\tWhen a child of the Buddha first gives rise to such a wondrous jewel of a mind, one passes beyond the stage of ordinary beings and enters where the buddhas walk.\t11 行745–753: the first arousing of the mind; passing beyond the stages of ordinary beings and of the small vehicle; where the buddhas walk is the four of the Laṅkāvatāra — not two, without self-nature, empty, unborn\t\nC33\t生在如來家，　種族無瑕玷，與佛共平等，　決成無上覺。\tOne is born into the family of the Tathāgata, of a lineage without flaw; equal together with the Buddha, one will surely attain unsurpassed awakening.\t11 行753–761: whatever one's race or path of rebirth, at once one is born into the Tathāgata's family, the same as the Buddha without the least flaw; each is Vairocana, each is Amitābha; you will surely attain unsurpassed awakening — walk this way and it is right\t\nC34\t纔生如是心，　即得入初地，心樂不可動，　譬如大山王。」\tThe moment such a mind is born, one enters the first ground; the mind's joy cannot be shaken, like the great king of mountains.\"\t11 行759–761, 769–775: the moment this mind arises one enters the first ground — as the Flower Adornment says, at the first arousing of the mind one attains right awakening; the Dharma joy and virtue of the mind no one can shake, like the great king of mountains\t⚠ The Flower Adornment Sutra (CBETA T0279) reads 志樂 for 心樂. 樂 may also be read as aspiration, resolve: \"the mind's aspiration cannot be shaken\"; the teacher reads it as the mind's Dharma joy.\nC35\t又准《華嚴經》云：從初地乃至十地，於地地中皆以大悲為主。\tAgain, according to the Flower Adornment Sutra: from the first ground up to the tenth, on every ground great compassion is the chief.\t11 行773–779: 准 means \"according to\" — there is no sutra called the 准華嚴; the grounds are an example: from arousing the mind to buddhahood one must not forget practice and vows and ultimate meaning, with great compassion as chief throughout\t[Tr.] 准, \"according to\"; these words are not found verbatim in the Flower Adornment Sutra (CBETA T0279).\nC36\t如《無量壽觀經》云：佛心者，大慈悲是。\tAs the Contemplation of Amitāyus Sutra says: \"The mind of the Buddha is great kindness and compassion.\"\t11 行781–791: the Sutra of the Contemplation of the Buddha of Immeasurable Life; without entering great kindness and compassion the true mind of awakening, the original mind, is hard to awaken; why save beings? there is no why — it is how things truly are: beings and I are one body\t⚠ The teacher reads 佛心者大慈悲是也, adding 也; the Contemplation Sutra (CBETA T0365) reads 諸佛心者大慈悲是, \"the mind of the buddhas is great kindness and compassion\".\nC37\t又《涅槃經》云：南無純陀，身雖人身，心同佛心。\tAnd the Nirvāṇa Sutra says: \"Homage to Cunda! Though his body is a human body, his mind is the same as the Buddha's mind.\"\t11 行825–833: Cunda, who made the last offering; though in a human body his mind was the same as the Buddha's — learn his mind, that helps the Buddha turn the wheel of the Dharma; his offering was practice and vows, and his request that the Buddha teach emptiness ultimate meaning: having both minds of awakening, his mind was the same as the Buddha's\t⚠ The Nirvāṇa Sutra (CBETA T0374) reads 雖受人身，心如佛心, \"though he has received a human body, his mind is like the Buddha's mind\". [Tr.] 純陀, Cunda, who gave the Buddha his last meal.\nC38\t又云：「憐愍世間大醫王，　身及智慧俱寂靜，無我法中有真我，　是故敬禮無上尊。\tAnd again: \"Great king of physicians who pities the world, in body and wisdom alike quiescent; in the Dharma of no-self there is the true self — therefore I bow to the Unsurpassed Honoured One.\t11 行841–851, 875–883: the world covers over the ultimate meaning; the great king of physicians is the Dharma body entering our bodies; quiescent is emptiness; the great physician does not heal the body — to heal only the body is wasted effort — but wakes the awakened nature; all is without self, nothing real, yet one thing is real: the awakened nature, the self-nature pure, complete and bright; bow to the Buddha, and to the awakened nature in your own mind\t[Tr.] The verses are Kāśyapa's praise of the Buddha in the Nirvāṇa Sutra (CBETA T0374).\nC39\t發心畢竟二無別，　如是二心先心難，自未得度先度他，　是故我禮初發心。\tArousing the mind and its ultimate end are not two; of these two minds the first is the harder: not yet across oneself, one first brings others across — therefore I bow to the first arousing of the mind.\t11 行894–906: from arousing the mind to ultimate buddhahood there is no difference: the cause entered is the fruit, so at the first arousing of the mind one attains right awakening, being buddha from the start; the hard part is knowing the gold is there; do not wait to become a buddha to save others — save them now, for beings and I are one body; all buddhas bow to one who first arouses the mind\t⚠ The Nirvāṇa Sutra (CBETA T0374) reads 二不別; CBETA's T1665 reads 二無別, the same meaning.\nC40\t發心已為人天師，　勝出聲聞及緣覺，如是發心過三界，　是故得名最無上。」\tHaving aroused the mind, one is already a teacher of humans and gods, surpassing śrāvakas and pratyekabuddhas; arousing the mind like this passes beyond the three realms — therefore it is called the most unsurpassed.\"\t11 行906–912: at the instant of arousing the mind you are buddha, teacher of humans and gods; śrāvakas and pratyekabuddhas never tell themselves they can become buddhas; the three realms are greed, hatred and delusion — one who brings others across first has no greed, one who knows beings are one body with oneself has no hatred and no delusion: where then are the three realms?\t⚠ The Nirvāṇa Sutra (CBETA T0374) reads 初發已為, \"once first aroused, one is already\"; CBETA's T1665 reads 發心已為.\nC41\t如《大毘盧遮那經》云：菩提為因，大悲為根，方便為究竟。\tAs the Mahāvairocana Sutra says: \"Awakening is the cause, great compassion the root, skilful means the ultimate.\"\t12 行254–258, 386–388, 405–407, 425–431, 438–440: the most important words of the mantra school and of all scriptures together; with these, ultimate meaning is entered, and skilful means as the ultimate already enters the samādhi mind; awakening as cause: the seed is the wisdom of ultimate meaning, emptiness; great compassion as the root: the root grows from that seed and must be watered with the water of great compassion; skilful means as the ultimate: meeting conditions the tree bears fruit — becoming a buddha in this very body; cause and root are one, with no before and after; 08 行145–151\t⚠ The Mahāvairocana Sutra (CBETA T0848) reads 菩提心為因，悲為根本，方便為究竟, \"the mind of awakening is the cause, compassion the root, skilful means the ultimate\".\nD01\t第三言三摩地者，真言行人如是觀已，云何能證無上菩提？\tThird, samādhi. When the practitioner of mantra has contemplated in this way, how can one realize unsurpassed awakening?\t12 行459–469, 533–539: the mantra school is called esoteric, but 密 is not secret: 密 is the mind; mantra is the Buddha's true words; to contemplate is to think rightly — the original mind seen like a mirror; contemplated in this way is the resolve and vows of ultimate meaning and practice and vows; how can one realize: the two minds of awakening suffice to cross over, and the samādhi of secret adornment adds an engine to the boat\t\nD02\t當知法爾應住普賢大菩提心。\tKnow that, as the nature of things is, one should abide in the great mind of awakening of Samantabhadra.\t12 行543–560: Samantabhadra's great mind of awakening is ultimate meaning and practice and vows not two — compassion with wisdom in it, wisdom with compassion in it, the two together; seen from mantra, it is the thirty-seven honoured ones of the dharma-realm palace of the Vajra realm; 14 行992: the thirty-seven together are called the great mind of awakening of Samantabhadra\t[Tr.] 法爾, as things are by nature, of itself; 普賢, Samantabhadra.\nD03\t一切眾生本有薩埵，為貪瞋癡煩惱之所縛故。\tAll beings originally have sattva; because they are bound by the afflictions of greed, hatred and delusion,\t12 行605–616, 622–638: sattva is the sentient being, bodhisattva the awakened sentient being; its second sense is courage — inwardly, courage to wake and abide in the original mind, outwardly, courage for other beings, holding nothing back; beings are originally bodhisattvas; 12 行630–634, 648–652: bound by greed, hatred and delusion, our courage and awakened nature are lost from view\t[Tr.] 薩埵, Skt. sattva, being; here the sattva of bodhisattva, the awakened being and the courage of awakening.\nD04\t諸佛大悲，以善巧智說此甚深祕密瑜伽，令修行者於內心中觀白月輪。\tthe buddhas in their great compassion, with skilful wisdom, teach this most profound secret yoga, having the practitioner contemplate a white moon disc within the mind.\t12 行652–668, 680–684: their skilful means is the samādhi mind of awakening; secret yoga: not to be told lightly to one without the capacity, who would slander it as impossible; first contemplate the Vajra-realm maṇḍala, Vairocana at the centre; 13 行91–99, 103–105: the buddhas keep telling us to contemplate the moon disc; it is a teaching by sign — the one real teaching is entering the original mind — and since few can look straight into their own minds, the moon disc is the way between\t⚠ In lecture 12 the teacher, and the text on his screen, read 日月輪, \"the sun and moon discs\", the sun being Vairocana and the moon the sixteen bodhisattvas; in lecture 13 he reads 月輪. He also says 以善巧方便 for 以善巧智. CBETA reads 白月輪, the white moon disc. [Tr.] 月輪, Skt. candra-maṇḍala, moon disc.\nD05\t由作此觀，照見本心湛然清淨，猶如滿月光遍虛空無所分別，\tBy this contemplation one sees by its light the original mind, deep and pure, like the light of the full moon filling all of space without discrimination;\t12 行716–722: the Buddha does not tell you how to contemplate, only sums it up: this is your original mind — deep and pure from the start, like the full moon's light filling space without discrimination; sun and moon light show the afflictions of kalpas to be illusion\t[Tr.] 照見, to see by illumination, as in the Heart Sutra's 照見五蘊皆空.\nD06\t亦名覺了，亦名淨法界，亦名實相般若波羅蜜海，能含種種無量珍寶三摩地，猶如滿月潔白分明。\tit is also called full awakening, also called the pure dharma realm, also called the ocean of the prajñāpāramitā of true reality; it can hold treasures of every kind without measure; its samādhi is like the full moon, pure white and clear.\t12 行716–720, 730–738: full awakening is that you have awakened; the dharma realm is your mind, made wholly pure; the ocean of prajñāpāramitā of true reality; the treasures are not cultivated nor got from outside but are there from the start — yet without the root of great compassion and the cause of ultimate meaning, where would treasures come from\t⚠ 能含種種無量珍寶三摩地 can also be read \"can hold every kind of samādhi, treasures without measure\", the samādhis being the treasures; the teacher ends the treasures at 珍寶 and reads 三摩地 with what follows. [Tr.] 般若波羅蜜, Skt. prajñāpāramitā, the perfection of wisdom.\nD07\t何者？為一切有情悉含普賢之心，我見自心形如月輪。\tWhy? Because all sentient beings contain the mind of Samantabhadra; I see my own mind shaped like a moon disc.\t13 行105–113, 288–290: why the moon disc and no other? the Dharma body has no form to find, but the moon is what every being in this world has seen; asking why not another is discrimination and idle debate; through a sign seen outside, one enters the purity within; 12 行664–666: every being has it, equally, without exception\t\nD08\t何故以月輪為喻？謂滿月圓明體，則與菩提心相類。\tWhy take the moon disc as the simile? Because the full moon's round, bright body is like the mind of awakening.\t14 行800–808, 816–824: the vajra vehicle enters the original mind directly, but the mind is abstract, so you are told to contemplate the moon disc, which no one has never seen; the moon has four meanings — light (wisdom), purity (pure of itself), coolness (the precept body) and fullness; contemplate it and at once the mind of awakening in the original mind shows itself\t\nD09\t凡月輪有一十六分，喻瑜伽中金剛薩埵至金剛拳有十六大菩薩者。\tThe moon disc has sixteen parts in all, likening the sixteen great bodhisattvas in the yoga, from Vajrasattva to Vajramuṣṭi.\t12 行688–690, 708–710: the moon disc is the sixteen bodhisattvas gathered by the buddhas of the four directions; these sixteen are called the moon disc; 14 行822–832: the method is to contemplate from the first to the sixteenth; each time one practises, the mind shows itself once more; Vajrasattva is the sixteenth, when the moon is fullest\t[Tr.] 金剛薩埵, Vajrasattva; 金剛拳, Vajramuṣṭi, \"Vajra Fist\".\nD10\t於三十七尊中，五方佛位各表一智。\tAmong the thirty-seven honoured ones, each of the buddhas of the five directions stands for one wisdom.\t14 行838–842: the treatise names sixteen bodhisattvas; why thirty-seven? the dharma-realm palace of the Vajra realm has thirty-seven honoured ones; 12 行563–567: Vairocana is the wisdom of the nature of the dharma realm, from which flow the four buddhas and four wisdoms — five wisdoms in all\t[Tr.] 三十七尊, the thirty-seven honoured ones of the Vajra-realm maṇḍala.\nD11\t東方阿閦佛，因成大圓鏡智，亦名金剛智也。\tAkṣobhya Buddha of the east, — through accomplishing the great perfect mirror wisdom, which is also called vajra wisdom.\t12 行565–567: why is the great perfect mirror wisdom in the east? because the first arousing of the mind is the great perfect mirror wisdom, so at the first arousing one attains right awakening; 14 行850–854: Akṣobhya is the great perfect mirror wisdom, the eighth consciousness; the east stands for arousing the mind\t⚠ 亦名金剛智 is read as a name of the wisdom; it could also be read as a name of the buddha. The same holds for D12–D14. [Tr.] 阿閦, Akṣobhya; 大圓鏡智, the great perfect mirror wisdom.\nD12\t南方寶生佛，由成平等性智，亦名灌頂智也。\tRatnasambhava Buddha of the south, — through accomplishing the wisdom of equality, which is also called the wisdom of consecration.\t13 行490–492: the beings' merit and wisdom are by nature equal; 14 行852–854: Ratnasambhava is the wisdom of equality, the seventh consciousness\t[Tr.] 寶生, Ratnasambhava; 平等性智, the wisdom of equality; 灌頂, Skt. abhiṣeka, consecration.\nD13\t西方阿彌陀佛，由成妙觀察智，亦名蓮華智，亦名轉法輪智也。\tAmitābha Buddha of the west, — through accomplishing the wisdom of wondrous observation, which is also called lotus wisdom, and also called the wisdom that turns the wheel of the Dharma.\t13 行490–492, 161–165: observing beings' habits with wisdom to help them, without clinging, is the wisdom of wondrous observation, the virtue of Amitābha — in discrimination, no thought of discrimination; 14 行852–857: it stands for wisdom, so the west has four lands\t[Tr.] 阿彌陀, Amitābha; 妙觀察智, the wisdom of wondrous observation.\nD14\t北方不空成就佛，由成成所作智，亦名羯磨智也。\tAmoghasiddhi Buddha of the north, — through accomplishing the wisdom that accomplishes what is to be done, which is also called karma wisdom.\t13 行441–447, 492–496: the moment beings return to the awakened nature is the showing of Amoghasiddhi — the buddha's work is the work of saving beings, while there are truly no beings saved; 14 行857–864: the wisdom that accomplishes what is to be done is the first five consciousnesses; karma is activity\t[Tr.] 不空成就, Amoghasiddhi; 成所作智, the wisdom that accomplishes what is to be done; 羯磨, Skt. karma, action, activity.\nD15\t中方毘盧遮那佛，由成法界智為本。\tVairocana Buddha of the centre, through accomplishing the wisdom of the dharma realm, is the root.\t14 行844–852, 857–859: Vairocana at the centre is the wisdom of the nature of the dharma realm, the ninth consciousness, amala; none of the others is apart from it\t[Tr.] 法界智, the wisdom of the dharma realm (法界體性智).\nD16\t已上四佛智，出生四波羅蜜菩薩焉。\tFrom the wisdoms of the four buddhas above are born the four pāramitā bodhisattvas.\t12 行593–595, 599–605: first counting five pāramitā bodhisattvas, he corrects himself: the wisdom of the nature of the dharma realm is not counted, for all the bodhisattvas flow from it — four flow out, five and four making nine; 14 行912–918\t[Tr.] 四波羅蜜菩薩, the four pāramitā bodhisattvas around Vairocana in the Vajra-realm maṇḍala.\nD17\t四菩薩，即金寶法業也，三世一切諸聖賢生成養育之母。\tThe four bodhisattvas are vajra, jewel, Dharma and karma; they are the mothers who give birth to, raise and nurture all the sages and worthies of the three times.\t14 行914–918: the vajra family in the east, the jewel family in the south, the lotus family in the west, the karma family in the north are the four pāramitā bodhisattvas; the four buddhas are transformations of Vairocana\t[Tr.] 金寶法業: the four families vajra (金剛), jewel (寶), Dharma or lotus (法), karma (業).\nD18\t於是印成，法界體性中流出四佛也。\tWith this the seal is complete: from the nature of the dharma realm flow forth the four buddhas.\t14 行916–918: the four buddhas are transformed out of Vairocana\t⚠ 於是印成 is obscure: 印 may be the seal (mudrā) by which the maṇḍala is formed, or \"sealed, confirmed\". [Tr.] 法界體性, the nature of the dharma realm.\nD19\t四方如來各攝四菩薩。\tThe tathāgatas of the four directions each gather four bodhisattvas.\t12 行690–692: they are listed in order, and the order has a purpose\t\nD20\t東方阿閦佛攝四菩薩，金剛薩埵、金剛王、金剛愛、善哉為四菩薩也。\tAkṣobhya Buddha of the east gathers four bodhisattvas: Vajrasattva, Vajrarāja, Vajrarāga and Sādhu are the four.\t12 行690–692: Vajrasattva, Vajrarāja, Vajrarāga (also called Vajrasādhu); 14 行918–920: Vajrasattva the chief, sixteenth\t⚠ The teacher calls the fourth 金剛善哉, Vajrasādhu. [Tr.] 金剛王, Vajrarāja; 金剛愛, Vajrarāga; 善哉, Sādhu, \"well done\".\nD21\t南方寶生佛攝四菩薩，金剛寶、金剛光、金剛幢、金剛笑為四菩薩也。\tRatnasambhava Buddha of the south gathers four bodhisattvas: Vajraratna, Vajrateja, Vajraketu and Vajrahāsa are the four.\t12 行692–696: the jewel family is what beings have from the start; vajra light; vajra laughter — laughing that one has the original mind, and that afflictions are to be removed; one must first enter the vajra family — how can one know the jewels without knowing the original mind?\t[Tr.] 金剛寶, Vajraratna; 金剛光, Vajrateja; 金剛幢, Vajraketu; 金剛笑, Vajrahāsa.\nD22\t西方阿彌陀佛攝四菩薩，金剛法、金剛利、金剛因、金剛語為四菩薩也。\tAmitābha Buddha of the west gathers four bodhisattvas: Vajradharma, Vajratīkṣṇa, Vajrahetu and Vajrabhāṣa are the four.\t12 行694–700: the lotus family is the Dharma family; vajra Dharma — Amitābha's four lands, a teaching for each capacity to return to the self-nature; vajra sharpness — benefiting beings; vajra speech — teaching by the prajñā of words and by speech; vajra cause — the cause of the Dharma and of benefiting beings; 14 行923: because he teaches the Dharma: the wisdom of wondrous observation\t[Tr.] 金剛法, Vajradharma; 金剛利, Vajratīkṣṇa; 金剛因, Vajrahetu; 金剛語, Vajrabhāṣa.\nD23\t北方不空成就佛攝四菩薩，金剛業、金剛護、金剛牙、金剛拳為四菩薩也。\tAmoghasiddhi Buddha of the north gathers four bodhisattvas: Vajrakarma, Vajrarakṣa, Vajrayakṣa and Vajramuṣṭi are the four.\t12 行698–710: vajra karma — beings are born driven by karma, which directs, acts and reaps its own play; the substance of karma is vajra, not apart from the awakened nature, so afflictions are awakening; vajra protection — with the vajra guarding the original mind, karma is no obstacle; vajra fang — biting through every affliction; vajra fist — the vajra mudrā formed, overcoming every trouble of the world\t[Tr.] 金剛業, Vajrakarma; 金剛護, Vajrarakṣa; 金剛牙, Vajrayakṣa, \"Vajra Fang\"; 金剛拳, Vajramuṣṭi.\nD24\t四方佛各四菩薩，為十六大菩薩也。\tThe four bodhisattvas of each of the buddhas of the four directions are the sixteen great bodhisattvas.\t14 行923–927: from the first to the sixteenth; on the sixteenth the moon is fullest — that is our original mind\t\nD25\t於三十七尊中，除五佛四波羅蜜及後四攝八供養，但取十六大菩薩為四方佛所攝也。\tOf the thirty-seven honoured ones, leaving aside the five buddhas, the four pāramitās, and the four of gathering and the eight of offering after them, only the sixteen great bodhisattvas are taken, as those gathered by the buddhas of the four directions.\t12 行603–605, 712–714: five and four make nine, with sixteen twenty-five; the last twelve are the eight offering bodhisattvas, by which Vairocana and the four buddhas make offerings to each other, and the four of gathering, who save beings; twenty-five and twelve are thirty-seven, and these are our own mind showing itself; 14 行925–931\t[Tr.] 四攝, the four bodhisattvas of gathering (hook, rope, chain, bell); 八供養, the eight bodhisattvas of offering.\nD26\t又《摩訶般若經》中，內空至無性自性空，亦有十六義。\tAgain, in the Great Prajñāpāramitā Sutra, from the emptiness of the inner to the emptiness of the self-nature of no-nature, there are also sixteen meanings.\t12 行722–726: why does the moon grow from a sliver to full? the moon is full from the start; seen from the earth it is covered by the sun's light; 14 行607–610: the prajñā sutra's letter A, unborn from the start\t[Tr.] 內空 … 無性自性空, the sixteen emptinesses of the prajñāpāramitā sutras, from \"emptiness of the inner\" to \"emptiness of the self-nature of no-nature\".\nD27\t一切有情於心質中有一分淨性，眾行皆備，其體極微妙皎然明白，乃至輪迴六趣變不變易，如月十六分之一。\tAll sentient beings have within the substance of the mind one part of pure nature, in which every practice is complete; its body is utterly subtle, shining and clear, and even wheeling through the six destinies, through every change, it is not altered — like one sixteenth of the moon.\t13 行345–353, 379–381: the moon does not change; it is only covered and hidden by the light; pure from the start, it is never stained — in hell or in buddhahood, not a day has it been stained; the obstacles of karma cannot touch it; 14 行828–830: your original mind lacks nothing; each practice shows it once more\t⚠ 變不變易 may also be read \"it changes yet is not altered\"; the teacher holds that the pure nature never changes, only its covering does, and 變不變易 may be a fault for 亦不變易, \"is not altered\", as the text read aloud in the lectures has it (12 行252; 16 行390).\nD28\t凡月其一分明相若當合宿之際，但為日光奪其明性，所以不現。\tThat one bright part of the moon, at the time of its conjunction, is only robbed of its brightness by the sun's light, and so does not appear.\t13 行345–349: we cannot see the moon because the earth turns — the moon does not move, we do; on the first of the month or the fifth, the moon has not changed: it is hidden by the light, and is there all along; so too the power of the pure dharma realm\t[Tr.] 合宿, conjunction: the new moon, when moon and sun share a lunar lodging.\nD29\t後起月初，日日漸加，至十五日圓滿無礙。\tThen, from the start of the month, it grows day by day until on the fifteenth it is full and unobstructed.\t12 行726–730: whether you see the first night's moon or the sixteenth's, the moon itself is without flaw — only covered by afflictions; knowing these moons, one enters samādhi like the full moon\t⚠ The teacher says the moon is fullest on the sixteenth; the text says the fifteenth.\nD30\t所以觀行者初以阿字發起本心中分明，即漸令潔白分明，證無生智。\tSo one who practises contemplation first, by the syllable A, awakens the clarity within the original mind, and lets it grow gradually pure white and clear, realizing the wisdom of the unborn.\t08 行450–456: A is a Sanskrit seed syllable, the sign of the Buddha; it is unborn from the start — keep this syllable and you roam the buddha lands at will; contemplating it is contemplating the unborn, the empty tathāgatagarbha\t[Tr.] 阿字, the syllable A; 無生, unborn (Skt. anutpāda).\nD31\t夫阿字者，一切法本不生義。\tThe syllable A means that all dharmas are originally unborn.\t07 行508–512, 518–520: A is unborn, the original mind, Vairocana; from the unborn arise emptiness (oṃ) and existence (hūṃ); 14 行607–610: the first of the forty-two letters of the prajñā sutras is A, called originally unborn\t[Tr.] 本不生, Skt. ādyanutpāda, originally unborn: the meaning of the letter A.\nE01\t准《毘盧遮那經》疏釋阿字，具有五義：\tAccording to the commentary on the Mahāvairocana Sutra, which explains the syllable A, it has five meanings:\t16 行690–692, 819–825: A is a baby's first sound, the first of the letters, the Buddha's mind and the Buddha's sound, the most original sound of the universe; it is called originally unborn, empty, from the start not a thing — the Laṅkāvatāra's unborn, not two, without self-nature in a single letter; the seed syllable of the Womb realm\t[Tr.] The commentary is Yixing's commentary on the Mahāvairocana Sutra (CBETA T1796).\nE02\t一者阿字是菩提心，二阿字是菩提行，三暗字是證菩提義，四惡字是般涅槃義，五惡字是具足方便智義。\tfirst, the syllable A is the mind of awakening; second, the syllable Ā is the practice of awakening; third, the syllable Aṃ means realizing awakening; fourth, the syllable Aḥ means parinirvāṇa; fifth, the syllable Āṃḥ means being complete in the wisdom of skilful means.\t16 行729–731, 839–845, 961–965: set in the centre of the Womb realm — Ratnaketu, a short, the arousing of the mind, sudden awakening in an instant; Saṃkusumitarāja, ā long, for the practice of awakening must be long; Amitābha, aṃ, realizing awakening, as rebirth in the Pure Land is in an instant; Divyadundubhimeghanirghoṣa, aḥ, nirvāṇa and saving beings; Vairocana, āṃḥ, the four in one, skilful means; 16 行863: Vairocana's original mind does whatever skilful means will let each being become a buddha\t⚠ Yixing's commentary (CBETA T1796) names the fifth form 長噁, āḥ; the teacher reads it āṃḥ, the seed syllable of Vairocana. [Tr.] The five forms of the letter A — a, ā, aṃ, aḥ, āṃḥ — are written in the Chinese 阿, 阿, 暗, 惡, 惡; the second and fifth are told apart here only by their numbers.\nE03\t又將阿字配解《法華經》中開示悟入四字也。\tIt also matches the syllable A with the four words of the Lotus Sutra: opening, showing, awakening, entering.\t16 行872–876: the most important opening of the Lotus Sutra: why the Buddha came into the world — to open, show, awaken to and enter the knowing and seeing of a buddha; 17 行313–317: the Buddha's coming to this world is these four words, which are the A-syllable contemplation: a, ā, aṃ, aḥ\t[Tr.] 開示悟入: the Lotus Sutra's \"to open, show, awaken to, and enter\" the knowing and seeing of a buddha (CBETA T0262).\nE04\t開佛知見，雙開菩提涅槃，如初阿字，是菩提心義也。\tOpening the knowing and seeing of a buddha opens awakening and nirvāṇa together: like the first syllable, A, it means the mind of awakening.\t16 行874–876, 975: the short a is opening; Ratnaketu above is called opening, and opening, showing, awakening and entering go round clockwise\t⚠ The text read aloud in lecture 16 (16 行637, 973) reads 開字者，開佛知見，即雙開菩提涅槃, \"As for 'opening': opening the knowing and seeing of a buddha is opening awakening and nirvāṇa together\".\nE05\t示字者，示佛知見，如第二阿字，是菩提行義也。\t\"Showing\" is showing the knowing and seeing of a buddha: like the second syllable, Ā, it means the practice of awakening.\t16 行874–876: the long ā is showing\t\nE06\t悟字者，悟佛知見，如第三暗字，是證菩提義也。\t\"Awakening\" is awakening to the knowing and seeing of a buddha: like the third syllable, Aṃ, it means realizing awakening.\t16 行874–876, 977–979: aṃ is awakening — born in the Pure Land you awaken to the knowing and seeing of a buddha; but to go to the Pure Land after death is too slow: now is the Pure Land; this world of five turbidities is the test the buddhas and bodhisattvas give me\t\nE07\t入字者，入佛知見，如第四惡字，是般涅槃義。\t\"Entering\" is entering the knowing and seeing of a buddha: like the fourth syllable, Aḥ, it means parinirvāṇa.\t16 行981–983: beings and you are one body; this is the meaning of entering nirvāṇa, accomplishing Divyadundubhimeghanirghoṣa\t[Tr.] 般涅槃, Skt. parinirvāṇa, complete nirvāṇa.\nE08\t總而言之具足成就，第五惡字，是方便善巧智圓滿義也。\tTaken all together, it is complete accomplishment: the fifth syllable, Āṃḥ, means the fulfilment of the wisdom of skilful means.\t16 行981–983: then returning to the original mind is called the wisdom of skilful means; 17 行606–610: āṃḥ is Vairocana's seed syllable\t\nE09\t即讚阿字是菩提心義。頌曰：\tThis praises the syllable A as meaning the mind of awakening. The verse says:\t17 行696–698: the syllable A means the mind of awakening — all of this is now the content of practice, and to draw the content out from the words is samādhi; the mind of awakening is empty, not two, unborn and without self-nature, and holds practice and vows, ultimate meaning and samādhi\t\nE10\t「八葉白蓮一肘門，　炳現阿字素光色，\t\"A white lotus of eight petals, a gate a forearm's span across; on it the syllable A shines forth, its light pure white;\t17 行696–714, 728–732: the eight-petalled white lotus is the Womb realm, our mind; in reciting, from form one enters the nature: the lotus in the mind must open; a forearm's span: a forearm's distance away, or a foot and six inches in size, which is to contemplate the sixteen honoured ones; white is pure of itself; the syllable A stands upon the lotus: contemplate its form, then its meaning — that your mind is originally unborn, empty, not two, without self-nature; 18 行243–245, 253–255: 炳現 is at once, swift, brilliant\t⚠ The teacher reads 一肘間, \"a forearm's span\", for 一肘門, \"a gate a forearm's span across\". [Tr.] 肘, a forearm's length, a cubit.\nE11\t禪智俱入金剛縛，　召入如來寂靜智。」\tmeditation and wisdom both enter the vajra bond, summoning in the Tathāgata's wisdom of stillness.\"\t08 行282–286: meditation is what beings have from the start, wisdom the Tathāgata's; left hand the ordinary, right hand the Buddha, clasped together, is the vajra bond; summoning in the stillness of the original mind; 17 行730–738, 756–758: this is a mudrā, the vajra bond, outer and inner — the outer for saving beings, the inner for one's own practice; with the mudrā, the virtues of the buddhas enter your mind — summoning is calling them in: \"the Dharma body of all buddhas enters my nature; my nature is one with the Tathāgata\" — it was one with you from the start, you only did not know it\t[Tr.] 禪智, meditation and wisdom, here the two hands (the left and right thumbs) in the mudrā; 金剛縛, the vajra-bond mudrā, fingers interlaced.\nF01\t扶會阿字者，揩實決定觀之，當觀圓明淨識。\tTo grasp the syllable A, one contemplates it truly and with certainty; one should contemplate the round, bright, pure consciousness.\t17 行790–804: 會 is to understand the syllable A, not how to write it; contemplate it truly; certainty is twofold — first of its form and sound, then of its meaning: unborn, empty, not two, without self-nature, the Dharma body of Vairocana; the round, bright, pure consciousness is your original mind — the great perfect mirror wisdom — that is, contemplate the moon disc\t⚠ The teacher reads 夫會阿字者, \"Now, to understand the syllable A\": 夫 an opening particle, 會 to understand. [Tr.] 扶會 is a rare compound; 會 here is to understand, grasp; 揩實, truly, exactly.\nF02\t若纔見者，則名見真勝義諦。\tWhoever sees it even for an instant is said to see the true ultimate truth.\t18 行216–220, 301–304: three levels; seeing for an instant is understanding in a moment, as if in sudden awakening — that is the true ultimate truth\t[Tr.] 勝義諦, Skt. paramārthasatya, the ultimate truth.\nF03\t若常見者，則入菩薩初地。\tWhoever sees it constantly enters the first ground of the bodhisattva.\t18 行220–222, 319–325: seeing constantly is reviewing and keeping it without break, abiding whether afflicted or not: the first ground, the ground of joy\t\nF04\t若轉漸增長，則廓周法界、量等虛空、卷舒自在，當具一切智。\tWhoever lets it grow little by little expands it through the whole dharma realm, equal in measure to empty space, furling and unfurling at will, and will be complete in all-knowing wisdom.\t18 行220–224, 348–351: widening constant seeing further, through the dharma realm, as wide as space, furled and unfurled at will — already the work of the tenth ground\t\nF05\t凡修習瑜伽觀行人，當須具修三密行，證悟五相成身義也。\tAll who practise the contemplation of yoga must cultivate the practice of the three secrets in full, and realize the meaning of the five-aspect embodiment.\t18 行351–355: at the very end Amoghavajra charges us again; the contemplation just described is already the three-secret practice — the mind furling and unfurling at will, the hands in the vajra bond, the mouth reciting A\t[Tr.] 三密, the three secrets of body, speech and mind; 五相成身, the five-aspect embodiment (of the Vajraśekhara).\nF06\t所言三密者，一身密者，如結契印召請聖眾是也。\tAs for the three secrets: first, the secret of body is like forming the mudrā and summoning the holy assembly.\t18 行577–585: the mudrā formed stands for the buddhas and bodhisattvas, and summons them and all their retinues; its power is of the dharma realm, not of the world; one mudrā formed and the wisdom kings of the five directions come: one is all\t[Tr.] 契印, Skt. mudrā, a sealing gesture of the hands.\nF07\t二語密者，如密誦真言文句了了分明無謬誤也。\tSecond, the secret of speech is like reciting the mantra in secret, its words and phrases perfectly clear, without error.\t18 行585–589: best recited in Sanskrit — a Chinese transcription is less exact — for the three secrets must be tuned true; the Chinese too has power\t⚠ The teacher's text reads 如密誦真言，令文字了了分明, \"reciting the mantra in secret so that its words are perfectly clear\".\nF08\t三意密者，如住瑜伽相應白淨月圓觀菩提心。\tThird, the secret of mind is like abiding in yogic union and contemplating the mind of awakening as the white, pure, full moon.\t18 行587–593: this is the moon-disc contemplation just taught; the simplest and truest is contemplating the seed syllable\t\nF09\t次明五相成身者，一是通達心、二是菩提心、三是金剛心、四是金剛身、五是證無上菩提獲金剛堅固身也。\tNext, the five-aspect embodiment: first, the penetrating mind; second, the mind of awakening; third, the vajra mind; fourth, the vajra body; fifth, realizing unsurpassed awakening and gaining the vajra body that is firm and enduring.\t18 行609–615, 647–653: it cannot be explained — what is explained is not your original mind; the penetrating mind understands the mind of awakening's true meaning: the three minds of awakening are only one's own mind showing itself; from it the mind of awakening grows firm, and firm enough it is the vajra mind; vajra mind becomes vajra body — body and mind as one; last, unsurpassed awakening is realized; the process matters more, and its way is the three secrets in accord\t⚠ The text read aloud in lecture 18 (18 行605) has 二是通達心獲金剛堅固 for 二是菩提心; the teacher explains the five in CBETA's order, which is followed.\nF10\t然此五相具備，方成本尊身也。\tOnly when these five aspects are complete does one become the body of the principal deity.\t18 行651–653, 659–665: only with all five complete is it called seeing the principal deity\t[Tr.] 本尊, the principal deity of one's practice.\nF11\t其圓明則普賢身也，亦是普賢心也，與十方諸佛同之，亦乃三世修行證有前後，及達悟也無去來今。\tIts round brightness is the body of Samantabhadra, and also the mind of Samantabhadra, the same as the buddhas of the ten directions; and though practice through the three times reaches realization earlier or later, once awakening is reached there is no past, present or future.\t18 行668–672: seeing the principal deity is also called Samantabhadra's body and Samantabhadra's mind, for body and mind are one; practice has its before and after, but arriving there is no before and after at all — all in the present\t\nF12\t凡人心如合蓮華，佛心如滿月。\tThe mind of an ordinary person is like a closed lotus; the mind of a buddha is like the full moon.\t18 行670–680: the heart of flesh, not clinging, with the mudrā formed, becomes a lotus; the heart of flesh arises and ceases, has afflictions, comes and goes; the lotus mind is neither stained nor pure, with no coming and going; transform consciousness into wisdom and it becomes the lotus; the ordinary mind is the Womb realm, the buddha mind like the full moon is the Vajra realm\t\nF13\t此觀若成，十方國土若淨若穢、六道含識、三乘行位，及三世國土成壞、眾生業差別、菩薩因地行相、三世諸佛，悉於中現證本尊身，滿足普賢一切行願故。\tWhen this contemplation is accomplished — the lands of the ten directions, pure or defiled; the conscious beings of the six paths; the stages of practice of the three vehicles; the forming and decay of the lands of the three times; the differences in beings' karma; the practice of bodhisattvas on the causal ground; the buddhas of the three times — all appear within it, and one realizes the body of the principal deity; so all the practices and vows of Samantabhadra are fulfilled.\t18 行686–699: pure or defiled, down to the hells and the asuras, the stages of śrāvakas, pratyekabuddhas and bodhisattvas, the forming and decay of lands; in a word, all the buddhas of the three times appear in your mind — the thirty-seven of the Vajra realm, the three families of the Womb realm; only then is it called fulfilling all of Samantabhadra's practices and vows, and the ten great vows flow out of themselves\t⚠ 故 may also give the reason: \"…the body of the principal deity, because all the practices and vows of Samantabhadra are fulfilled\"; the teacher reads the fulfilment as following from it. 悉於中現證本尊身 may also be read \"within it one realizes and makes appear the body of the principal deity\".\nF14\t《大毘盧遮那經》云：如是真實心，故佛所宣說。\tThe Mahāvairocana Sutra says: \"Such is the true mind; therefore the Buddha has proclaimed it.\"\t18 行697–701, 707–715: this is our true mind; your original mind is the mind of awakening, which is three; through the three turnings of the wheel and the ten stages of mind, the Buddha would have us realize the true mind — the mind of Vairocana\t⚠ The Mahāvairocana Sutra (CBETA T0848) reads 如是真實心，古佛所宣說, \"such is the true mind, proclaimed by the buddhas of old\"; CBETA's T1665 reads 故佛.\nG01\t問：前言二乘之人，有法執故，不得成佛。今復令修菩提心三摩地者，云何差別？\tQuestion: It was said before that those of the two vehicles, because they cling to dharmas, cannot become buddhas. Now you would have them cultivate the samādhi of the mind of awakening — what is the difference?\t18 行726–734: the two vehicles have broken the clinging to self but not the clinging to dharmas; asked whether those of the two vehicles taught to cultivate the samādhi mind of awakening can become buddhas — \"they can\"\t⚠ 今復令修菩提心三摩地者 may also be read \"now one is told to cultivate the samādhi of the mind of awakening\" — of the mantra practitioner, without naming whom; the answer speaks of both.\nG02\t答：二乘之人有法執故，久久證理沈空滯寂，限以劫數然發大心。\tAnswer: Those of the two vehicles, because they cling to dharmas, after a long, long time realize the principle and sink into emptiness and stick in stillness; only after a fixed number of kalpas do they arouse the great mind.\t18 行732–738: after long, long they still cannot realize the principle; sinking into emptiness and sticking in stillness is a nirvāṇa leaning to emptiness, a dull emptiness\t⚠ The teacher reads 久久證理 as \"for long, long they cannot realize the principle\"; the Chinese says they realize it, after long.\nG03\t又乘散善門中，經無數劫，是故足可厭離、不可依止。\tAnd riding in the gate of scattered good, they pass through countless kalpas; therefore it is well to turn away from it and not rely on it.\t18 行738–746: śrāvakas of unfixed nature who arouse the great mind and meet the great-vehicle teaching — in the gate of scattered good — can also become buddhas, only it takes a very long time\t⚠ 又 may begin a new case: those of the great vehicle who practise in the gate of scattered good (as in C15), not those of the two vehicles; the teacher reads it of the two vehicles who have turned to the great. [Tr.] 散善, scattered good: good done with a scattered mind, not in samādhi.\nG04\t今真言行人，既破人法二執，雖能正見真實之智，或為無始間隔，未能證於如來一切智智。\tNow the practitioner of mantra has broken both clingings, to self and to dharmas; yet though able to see rightly the wisdom of truth, perhaps being cut off by what is beginningless, one has not yet realized the Tathāgata's wisdom of all wisdoms.\t18 行746–752: broken in view — it must be proved in daily life; from beginningless time karma made in many ways and clinging without limit, so one cannot yet realize the wisdom of all wisdoms\t[Tr.] 一切智智, Skt. sarvajñajñāna, the wisdom of all wisdoms, the Buddha's omniscience.\nG05\t欲求妙道，修持次第從凡入佛位者，即此三摩地者，能達諸佛自性、悟諸佛法身、證法界體性智，成大毘盧遮那佛自性身、受用身、變化身、等流身。\tFor one who seeks the wondrous way and, practising in order, goes from the ordinary into the stage of buddhahood, this samādhi can reach the self-nature of the buddhas, awaken to the Dharma body of the buddhas, realize the wisdom of the nature of the dharma realm, and accomplish the self-nature body, the enjoyment body, the transformation body and the outflowing body of the Buddha Mahāvairocana.\t18 行752–776: you must practise in order — as the Śūraṅgama says, the principle is awakened to at once, but matters are ended in order; the three secrets in accord are the swiftest way; the self-nature body is the Dharma body, the enjoyment body the reward body, the transformation body the manifested body — we have them all, only we do not know how to use them; the outflowing body is the buddha-body shown to save each kind of being\t[Tr.] 自性身, 受用身, 變化身, 等流身: the four bodies of the buddha in the mantra teaching; 等流身, the outflowing body, appearing in the likeness of each kind of being.\nG06\t等流身，為行人未證故，理宜修之。\tAs to the outflowing body: because the practitioner has not yet realized it, it is right to cultivate it.\t18 行774–778: until it is realized, it is right to cultivate — step by step, in order\t⚠ 為 may also mean \"for the sake of\": \"The outflowing body is for practitioners who have not yet realized; it is right to cultivate it\" — the teacher speaks of the outflowing body as shown for beings of every kind (18 行770–776). The first 等流身 may instead close the list of G05 (CBETA repeats it): \"…and the outflowing body. Because the practitioner has not yet realized these, it is right to cultivate them.\"\nG07\t故《大毘盧遮那經》云：悉地從心生。\tSo the Mahāvairocana Sutra says: \"Siddhi is born from the mind.\"\t18 行778–780: siddhi is accomplishment; all accomplishment is only born from the mind\t[Tr.] 悉地, Skt. siddhi, accomplishment; quoted from the Mahāvairocana Sutra (CBETA T0848).\nG08\t如《金剛頂瑜伽經》說：一切義成就菩薩，初坐金剛座，取證無上道，遂蒙諸佛授此心地，然能證果。\tAs the Vajra Peak Yoga Sutra tells: the bodhisattva Sarvārthasiddhi, first seated on the vajra seat to realize the unsurpassed way, received from the buddhas this ground of mind, and so could realize the fruit.\t18 行780–784: whoever has gained the vajra mind sits on a vajra seat, walking, standing, sitting or lying down; realizing the fruit is the vajra mind becoming the vajra body, and then the firm vajra body\t[Tr.] 一切義成就, Sarvārthasiddhi, \"accomplishing all aims\", the name of the Buddha Śākyamuni as a bodhisattva, who appears under this name in the Vajraśekhara (CBETA T0865); the passage is not found there verbatim.\nG09\t凡今之人，若心決定，如教修行，不起于座，三摩地現前，應是成就本尊之身。\tAny person today, if the mind is resolute and one practises as taught, will without rising from one's seat find samādhi appear, and should thereby accomplish the body of the principal deity.\t18 行782–792: in every age it is \"any person today\"; resolute: having seen this treatise, the mind does not waver; without rising from one's seat: only attend to your walking, standing, sitting and lying — practise so in daily life; as taught: in the exoteric, save beings and contemplate emptiness; in the esoteric, contemplate the lotus, the moon disc, the forms of A, the three secrets in accord\t\nG10\t故《大毘盧遮那經》云供養次第法云：若無勢力廣增益住法，但觀菩提心。佛說此中具萬行，滿足清白純淨法也。\tSo the Mahāvairocana Sutra, in its Procedure of Offering, says: \"If one has not the strength to increase and benefit widely, abiding in the Dharma, only contemplate the mind of awakening. The Buddha says that in this the myriad practices are complete, fulfilling the Dharma, pure white and unmixed.\"\t18 行794–802, 816–820: this way costs no money and needs no power, fame or gain; abiding in the Dharma is abiding in the Dharma that is the mind; the three minds of awakening are no different — samādhi weighs contemplation, practice and vows and ultimate meaning weigh principle; the myriad practices come forth, and the mind of the three karmas becomes the mind of the three secrets, pure\t⚠ The Mahāvairocana Sutra (CBETA T0848) reads 廣饒益 and 請白; CBETA's T1665 reads 廣增益 and 清白. The teacher's text reads 漸足清白, \"gradually fulfilling …\", for 滿足.\nG11\t此菩提心，能包藏一切諸佛功德法故。\tFor this mind of awakening can hold within it the Dharma of all the buddhas' virtues.\t18 行818–820: no virtue of the buddhas goes beyond this mind of awakening\t\nG12\t若修證出現，則為一切導師；若歸本則是密嚴國土，不起于座能成一切事。\tWhen it is realized through practice and comes forth, one is a guide for all; when it returns to the source, it is the Land of Secret Adornment, and without rising from one's seat one can accomplish all things.\t18 行818–824: realized and showing in daily life, you are a guide for all in the last age; returning to the source is the Land of Secret Adornment, Vairocana's lotus-treasury world, of which the Western Pure Land is one land, reached in a snap of the fingers; without rising from one's seat is knowing the nature while flowing with things\t[Tr.] 密嚴國土, the Land of Secret Adornment, Vairocana's pure land.\nG13\t讚菩提心曰：\tIn praise of the mind of awakening:\t18 行826: though it is the body of flesh one's parents gave, at the moment of realization one is a guide for all beings, and returning to the source it is the Land of Secret Adornment\t\nG14\t若人求佛慧，　通達菩提心，父母所生身，　速證大覺位。\tWhoever seeks the wisdom of the Buddha and penetrates the mind of awakening, with the body born of father and mother swiftly realizes the stage of great awakening.\t05 行404–412: the wisdom of the Buddha is compassion and wisdom together; to penetrate the mind of awakening is to understand practice and vows, ultimate meaning and samādhi; in the body born of father and mother swiftly realizing great awakening is becoming a buddha in this very body; 18 行826–828: here this scripture comes to its close\t\nG15\t金剛頂瑜伽中發阿耨多羅三藐三菩提心論一卷\tTreatise on Arousing the Mind of Anuttarā Samyaksaṃbodhi within the Yoga of the Vajra Peak, in one fascicle.\t\t\n",
- "method": "# 金剛頂瑜伽中發阿耨多羅三藐三菩提心論 (T1665): how this text was translated\n\n金剛頂瑜伽中發阿耨多羅三藐三菩提心論 *Treatise on Arousing the Mind of Anuttarā Samyaksaṃbodhi within the Yoga of the Vajra Peak*, often called 菩提心論 *the Bodhicitta Treatise*, attributed to 龍樹 Nāgārjuna (so the teacher presents it) and translated into Chinese by 不空 Amoghavajra (705–774), CBETA T1665. Complete: the title, the translator's line, the treatise and its closing verse.\n\nThe general method is on [How these translations are made](../../method/). This page records only what is particular to this text: whose lectures it follows, what it was checked against, and what each check found.\n\nTeacher: 體佛法師, 19 lectures on the treatise (18 and a closing talk). Cross-check: Kenneth R. White, *The Role of Bodhicitta in Buddhist Enlightenment, including a translation into English of Bodhicitta-śāstra, Benkemmitsu-nikyōron, and Sammaya-kaijō* (Edwin Mellen, 2005), is to be read against this draft, never copied; it has not been read yet, and what it shows will be recorded here.\n\n## What each check found\n\n| Test | Lines | Real meaning slips in our draft | Additions / omissions | Where the draft and the published one part |\n|---|---|---|---|---|\n| T1665 independent review (all 137) | 137 | Adversarial reviewer: 19 findings, 5 major. D11–D14 gave the other names (vajra wisdom, wisdom of consecration, lotus wisdom, karma wisdom) to the buddha rather than to the wisdom; corrected. C34's flag glossed 志樂 wrongly; corrected, and the reading of 樂 as aspiration added beside the teacher's \"joy\". 9 minor findings were fixed: C14 (a judgement, not a description), C25 自如 without bringing in \"suchness\", C29's dropped 但, D03's causal 故, E10's dropped 門, F08 瑜伽相應 as one term, G05's name for Mahāvairocana, G10's flag. 5 were kept on the teacher's reading, each with the other reading in its flag or the review file: A01 (the ācārya as Vajrasattva), E02 and E08 (the fifth syllable āṃḥ, where the commentary has āḥ), G01, G03; E06's repetition is the text's own | 3 found: C29 and E10 dropped 但 and 門; restored. G10's flag offered a reading the verse's metre rules out; removed | Blind back-translation: no meaning drift (median overlap with CBETA 1.0); the lowest lines are word choices (扶會, 栰) and the lines already flagged (D27, G06). qwen2.5:7b: 52 issues, none real |\n| T1665 line-by-line AI review (all 137 lines and 12 notes) | 149 | First reviewer (Claude Opus): 20 flags over three rounds, all leading to fixes: the teacher's readings at C02 (fame and gain as the means of livelihood), C09 (must be worn away), D06 (the samādhi like the full moon), D27 (the pure nature never altered), F01 (會 as to grasp), F13 (the fulfilment following from it); D11–D14 grammar; D24 (the sixteen are the bodhisattvas, not the buddhas); G14 (\"this very\" was added); a note on 真言 at C16; the other reading of 為 at G06; the variant flags at D27, E04 and F09 now cite the lines where the variant is read aloud; guide01's excerpt made whole; t09's sense cut back to naming the term, with its Sanskrit | 2 found: G14 added \"this very\"; guide01 left out words of the teacher's; both fixed | Second reviewer (Gemini 3.1 Flash Lite and DeepSeek-V4-Flash, freely available models used in turn): 11 flags. 2 led to fixes: A12 and A13's variant notes now cite the lines. 10 answered in writing: 7 asked the English to follow a character the teacher recites where CBETA differs (C09, C11, C18, C23, E10, F01, H02) — the English follows CBETA and the flag gives his reading; A10's note only identifies the word; A12's 蹔 is a variant form of 暫; G02's plain Chinese is kept with his reading in the flag |\n"
+ "method": "# 金剛頂瑜伽中發阿耨多羅三藐三菩提心論 (T1665): how this text was translated\n\n金剛頂瑜伽中發阿耨多羅三藐三菩提心論 *Treatise on Arousing the Mind of Anuttarā Samyaksaṃbodhi within the Yoga of the Vajra Peak*, often called 菩提心論 *the Bodhicitta Treatise*, attributed to 龍樹 Nāgārjuna (so the teacher presents it) and translated into Chinese by 不空 Amoghavajra (705–774), CBETA T1665. Complete: the title, the translator's line, the treatise and its closing verse.\n\nThe general method is on [How these translations are made](../../method/). This page records only what is particular to this text: whose lectures it follows, what it was checked against, and what each check found.\n\nTeacher: 體佛法師, 19 lectures on the treatise (18 and a closing talk). Cross-check: Kenneth R. White, *The Role of Bodhicitta in Buddhist Enlightenment, including a translation into English of Bodhicitta-śāstra, Benkemmitsu-nikyōron, and Sammaya-kaijō* (Edwin Mellen, 2005), is to be read against this draft, never copied; it has not been read yet, and what it shows will be recorded here.\n\n## What each check found\n\n| Test | Lines | Real meaning slips in our draft | Additions / omissions | Where the draft and the published one part |\n|---|---|---|---|---|\n| T1665 independent review (all 137) | 137 | Adversarial reviewer: 19 findings, 5 major. D11–D14 gave the other names (vajra wisdom, wisdom of consecration, lotus wisdom, karma wisdom) to the buddha rather than to the wisdom; corrected. C34's flag glossed 志樂 wrongly; corrected, and the reading of 樂 as aspiration added beside the teacher's \"joy\". 9 minor findings were fixed: C14 (a judgement, not a description), C25 自如 without bringing in \"suchness\", C29's dropped 但, D03's causal 故, E10's dropped 門, F08 瑜伽相應 as one term, G05's name for Mahāvairocana, G10's flag. 5 were kept on the teacher's reading, each with the other reading in its flag or the review file: A01 (the ācārya as Vajrasattva), E02 and E08 (the fifth syllable āṃḥ, where the commentary has āḥ), G01, G03; E06's repetition is the text's own | 3 found: C29 and E10 dropped 但 and 門; restored. G10's flag offered a reading the verse's metre rules out; removed | Blind back-translation: no meaning drift (median overlap with CBETA 1.0); the lowest lines are word choices (扶會, 栰) and the lines already flagged (D27, G06). qwen2.5:7b: 52 issues, none real |\n| T1665 line-by-line AI review (all 137 lines and 12 notes) | 149 | First reviewer (Claude Opus): 20 flags over three rounds, all leading to fixes: the teacher's readings at C02 (fame and gain as the means of livelihood), C09 (must be worn away), D06 (the samādhi like the full moon), D27 (the pure nature never altered), F01 (會 as to grasp), F13 (the fulfilment following from it); D11–D14 grammar; D24 (the sixteen are the bodhisattvas, not the buddhas); G14 (\"this very\" was added); a note on 真言 at C16; the other reading of 為 at G06; the variant flags at D27, E04 and F09 now cite the lines where the variant is read aloud; guide01's excerpt made whole; t09's sense cut back to naming the term, with its Sanskrit | 2 found: G14 added \"this very\"; guide01 left out words of the teacher's; both fixed | Second reviewer (Gemini 3.1 Flash Lite and DeepSeek-V4-Flash, freely available models used in turn): 11 flags. 2 led to fixes: A12 and A13's variant notes now cite the lines. 10 answered in writing: 7 asked the English to follow a character the teacher recites where CBETA differs (C09, C11, C18, C23, E10, F01, H02) — the English follows CBETA and the flag gives his reading; A10's note only identifies the word; A12's 蹔 is a variant form of 暫; G02's plain Chinese is kept with his reading in the flag |\n| T1665 term notes for technical terms whose English reads as everyday speech (3: 二乘 two vehicles, 妄想 deluded thinking, 煩惱 affliction) | 3 | First reviewer: passed all three. Second reviewer: passed all three | — | — |\n| T1665 Sanskrit added to the term notes (行願 caryā and praṇidhāna, 阿字 a-kāra, 五相成身 pañcākārābhisaṃbodhi, 二乘 dviyāna) | 4 | First reviewer: 1 flag, fixed — the 二乘 excerpt had dropped the pratyekabuddhas from 聲聞緣覺 (03 行296). Second reviewer: passed all. | — | — |\n"
 }
