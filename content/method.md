@@ -13,6 +13,7 @@ Each text has its own page, which names the teacher's lectures it follows, the p
 - [修華嚴奧旨妄盡還源觀 *Contemplation of the Profound Meaning of Huayan* (T1876)](../T1876-wang-jin-huan-yuan-guan/method/)
 - [大方廣圓覺修多羅了義經 *The Sutra of Perfect Awakening* (T0842)](../T0842-yuan-jue-jing/method/)
 - [達磨大師血脉論 *Bodhidharma's Treatise on the Bloodline* (X1218)](../X1218-xue-mai-lun/method/)
+- [金剛頂瑜伽中發阿耨多羅三藐三菩提心論 *Treatise on Arousing the Mind of Anuttarā Samyaksaṃbodhi within the Yoga of the Vajra Peak* (T1665)](../T1665-pu-ti-xin-lun/method/)
 
 ## 1. Who and what does the work
 

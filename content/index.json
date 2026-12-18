@@ -30,6 +30,20 @@
    "n_owner": 0
   },
   {
+   "id": "T1665",
+   "slug": "T1665-pu-ti-xin-lun",
+   "title_en": "Treatise on Arousing the Mind of Anuttarā Samyaksaṃbodhi within the Yoga of the Vajra Peak",
+   "title_zh": "金剛頂瑜伽中發阿耨多羅三藐三菩提心論",
+   "title_pinyin": "Jingangding yuqie zhong fa anouduoluo sanmiao sanputi xin lun",
+   "author_en": "attributed to Nāgārjuna; translated by Amoghavajra (Tang, 705–774)",
+   "teacher_en": "Venerable Tifo (體佛法師), 賢首禪苑",
+   "certified": true,
+   "certified_at": "2026-12-18",
+   "n_segs": 137,
+   "n_certified": 137,
+   "n_owner": 0
+  },
+  {
    "id": "T1876",
    "slug": "T1876-wang-jin-huan-yuan-guan",
    "title_en": "Contemplation of the Profound Meaning of Huayan: Ending Delusion and Returning to the Source",
