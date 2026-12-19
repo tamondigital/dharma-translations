@@ -14,6 +14,7 @@ Each text has its own page, which names the teacher's lectures it follows, the p
 - [大方廣圓覺修多羅了義經 *The Sutra of Perfect Awakening* (T0842)](../T0842-yuan-jue-jing/method/)
 - [達磨大師血脉論 *Bodhidharma's Treatise on the Bloodline* (X1218)](../X1218-xue-mai-lun/method/)
 - [金剛頂瑜伽中發阿耨多羅三藐三菩提心論 *Treatise on Arousing the Mind of Anuttarā Samyaksaṃbodhi within the Yoga of the Vajra Peak* (T1665)](../T1665-pu-ti-xin-lun/method/)
+- [大乘離文字普光明藏經 *The Mahāyāna Sutra of the Treasury of Universal Light Beyond Words* (T0829)](../T0829-li-wen-zi-pu-guang-ming-zang-jing/method/)
 
 ## 1. Who and what does the work
 

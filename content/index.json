@@ -16,6 +16,20 @@
    "n_owner": 1
   },
   {
+   "id": "T0829",
+   "slug": "T0829-li-wen-zi-pu-guang-ming-zang-jing",
+   "title_en": "The Mahāyāna Sutra of the Treasury of Universal Light Beyond Words",
+   "title_zh": "大乘離文字普光明藏經",
+   "title_pinyin": "Dasheng li wenzi puguangming zang jing",
+   "author_en": "translated by Divākara (Tang, 683)",
+   "teacher_en": "Venerable Tifo (體佛法師), 賢首禪苑",
+   "certified": true,
+   "certified_at": "2026-12-19",
+   "n_segs": 101,
+   "n_certified": 101,
+   "n_owner": 0
+  },
+  {
    "id": "T0842",
    "slug": "T0842-yuan-jue-jing",
    "title_en": "The Sutra of Perfect Awakening",
