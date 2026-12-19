@@ -1,12 +1,15 @@
 {
  "id": "T2011",
- "slug": "T2011-zui-shang-sheng-lun",
+ "slug": "T2011-treatise-on-the-supreme-vehicle",
  "title_en": "Treatise on the Supreme Vehicle",
  "title_pinyin": "Zui shangsheng lun",
  "author_en": "attributed to Hongren (602–675)",
  "teacher_en": "Venerable Tifo (體佛法師), 賢首禪苑",
  "known_as_en": "Treatise on the Essentials of Cultivating the Mind (Xiuxin yao lun)",
  "published": "2026-11-29",
+ "former_slugs": [
+  "T2011-zui-shang-sheng-lun"
+ ],
  "title_zh": "最上乘論",
  "lectures": [
   {

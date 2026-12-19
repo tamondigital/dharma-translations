@@ -8,13 +8,13 @@ checks and the known limits. What each check found in a text, and its measured e
 
 Each text has its own page, which names the teacher's lectures it follows, the published translation it was checked against, and what each check found:
 
-- [金剛般若波羅蜜經 *The Diamond Prajñāpāramitā Sutra* (T0235)](../T0235-jin-gang-jing/method/)
-- [最上乘論 *Treatise on the Supreme Vehicle* (T2011)](../T2011-zui-shang-sheng-lun/method/)
-- [修華嚴奧旨妄盡還源觀 *Contemplation of the Profound Meaning of Huayan* (T1876)](../T1876-wang-jin-huan-yuan-guan/method/)
-- [大方廣圓覺修多羅了義經 *The Sutra of Perfect Awakening* (T0842)](../T0842-yuan-jue-jing/method/)
-- [達磨大師血脉論 *Bodhidharma's Treatise on the Bloodline* (X1218)](../X1218-xue-mai-lun/method/)
-- [金剛頂瑜伽中發阿耨多羅三藐三菩提心論 *Treatise on Arousing the Mind of Anuttarā Samyaksaṃbodhi within the Yoga of the Vajra Peak* (T1665)](../T1665-pu-ti-xin-lun/method/)
-- [大乘離文字普光明藏經 *The Mahāyāna Sutra of the Treasury of Universal Light Beyond Words* (T0829)](../T0829-li-wen-zi-pu-guang-ming-zang-jing/method/)
+- [金剛般若波羅蜜經 *The Diamond Prajñāpāramitā Sutra* (T0235)](../T0235-diamond-sutra/method/)
+- [最上乘論 *Treatise on the Supreme Vehicle* (T2011)](../T2011-treatise-on-the-supreme-vehicle/method/)
+- [修華嚴奧旨妄盡還源觀 *Contemplation of the Profound Meaning of Huayan* (T1876)](../T1876-ending-delusion-and-returning-to-the-source/method/)
+- [大方廣圓覺修多羅了義經 *The Sutra of Perfect Awakening* (T0842)](../T0842-sutra-of-perfect-awakening/method/)
+- [達磨大師血脉論 *Bodhidharma's Treatise on the Bloodline* (X1218)](../X1218-bodhidharma-treatise-on-the-bloodline/method/)
+- [金剛頂瑜伽中發阿耨多羅三藐三菩提心論 *Treatise on Arousing the Mind of Anuttarā Samyaksaṃbodhi within the Yoga of the Vajra Peak* (T1665)](../T1665-bodhicitta-treatise/method/)
+- [大乘離文字普光明藏經 *The Mahāyāna Sutra of the Treasury of Universal Light Beyond Words* (T0829)](../T0829-sutra-of-universal-light-beyond-words/method/)
 
 ## 1. Who and what does the work
 

@@ -1,12 +1,15 @@
 {
  "id": "X1218",
- "slug": "X1218-xue-mai-lun",
+ "slug": "X1218-bodhidharma-treatise-on-the-bloodline",
  "title_en": "Bodhidharma's Treatise on the Bloodline",
  "title_pinyin": "Damo dashi xuemai lun",
  "author_en": "attributed to Bodhidharma; preface by Ren Zhe (1153)",
  "teacher_en": "Venerable Tifo (體佛法師), 賢首禪苑",
  "known_as_en": "The Bloodstream Sermon",
  "published": "2026-12-17",
+ "former_slugs": [
+  "X1218-xue-mai-lun"
+ ],
  "title_zh": "達磨大師血脉論",
  "lectures": [
   {

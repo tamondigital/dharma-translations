@@ -20,6 +20,18 @@ function lastmods() {
 }
 const dated = lastmods();
 
+// every former slug of a text (site.config.json `former_slugs`) → a redirect page to its current URL
+function formerSlugs() {
+  const { texts } = JSON.parse(readFileSync(new URL("./site.config.json", import.meta.url), "utf-8"));
+  const r = {};
+  for (const t of Object.values(texts))
+    for (const old of t.former_slugs ?? []) {
+      r[`/${old}/`] = `${BASE}/${t.slug}/`;
+      r[`/${old}/method/`] = `${BASE}/${t.slug}/method/`;
+    }
+  return r;
+}
+
 // GitHub Pages project site at https://tiedy.com/dharma-translations/ (custom domain on the tamondigital.github.io root repo).
 // The repo name is the path: renaming the repo moves every URL.
 export default defineConfig({
@@ -27,6 +39,7 @@ export default defineConfig({
   base: BASE,
   trailingSlash: "always",
   build: { format: "directory" },
+  redirects: formerSlugs(),
   integrations: [sitemap({
     serialize(item) {
       const d = dated.get(item.url);

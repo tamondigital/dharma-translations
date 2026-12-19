@@ -1,12 +1,15 @@
 {
  "id": "T1665",
- "slug": "T1665-pu-ti-xin-lun",
+ "slug": "T1665-bodhicitta-treatise",
  "title_en": "Treatise on Arousing the Mind of Anuttarā Samyaksaṃbodhi within the Yoga of the Vajra Peak",
  "title_pinyin": "Jingangding yuqie zhong fa anouduoluo sanmiao sanputi xin lun",
  "author_en": "attributed to Nāgārjuna; translated by Amoghavajra (Tang, 705–774)",
  "teacher_en": "Venerable Tifo (體佛法師), 賢首禪苑",
  "known_as_en": "The Bodhicitta Treatise (Putixin lun)",
  "published": "2026-12-17",
+ "former_slugs": [
+  "T1665-pu-ti-xin-lun"
+ ],
  "title_zh": "金剛頂瑜伽中發阿耨多羅三藐三菩提心論",
  "lectures": [
   {

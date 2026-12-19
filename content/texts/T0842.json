@@ -1,12 +1,15 @@
 {
  "id": "T0842",
- "slug": "T0842-yuan-jue-jing",
+ "slug": "T0842-sutra-of-perfect-awakening",
  "title_en": "The Sutra of Perfect Awakening",
  "title_pinyin": "Da fangguang yuanjue xiuduoluo liaoyi jing",
  "author_en": "translated by Buddhatrāta (Tang, 618–907)",
  "teacher_en": "Venerable Tifo (體佛法師), 賢首禪苑",
  "known_as_en": "The Sutra of Complete Enlightenment",
  "published": "2026-12-16",
+ "former_slugs": [
+  "T0842-yuan-jue-jing"
+ ],
  "title_zh": "大方廣圓覺修多羅了義經",
  "lectures": [
   {

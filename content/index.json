@@ -3,7 +3,7 @@
  "texts": [
   {
    "id": "T0235",
-   "slug": "T0235-jin-gang-jing",
+   "slug": "T0235-diamond-sutra",
    "title_en": "The Diamond Prajñāpāramitā Sutra",
    "title_zh": "金剛般若波羅蜜經",
    "title_pinyin": "Jingang bore boluomi jing",
@@ -17,7 +17,7 @@
   },
   {
    "id": "T0829",
-   "slug": "T0829-li-wen-zi-pu-guang-ming-zang-jing",
+   "slug": "T0829-sutra-of-universal-light-beyond-words",
    "title_en": "The Mahāyāna Sutra of the Treasury of Universal Light Beyond Words",
    "title_zh": "大乘離文字普光明藏經",
    "title_pinyin": "Dasheng li wenzi puguangming zang jing",
@@ -31,7 +31,7 @@
   },
   {
    "id": "T0842",
-   "slug": "T0842-yuan-jue-jing",
+   "slug": "T0842-sutra-of-perfect-awakening",
    "title_en": "The Sutra of Perfect Awakening",
    "title_zh": "大方廣圓覺修多羅了義經",
    "title_pinyin": "Da fangguang yuanjue xiuduoluo liaoyi jing",
@@ -45,7 +45,7 @@
   },
   {
    "id": "T1665",
-   "slug": "T1665-pu-ti-xin-lun",
+   "slug": "T1665-bodhicitta-treatise",
    "title_en": "Treatise on Arousing the Mind of Anuttarā Samyaksaṃbodhi within the Yoga of the Vajra Peak",
    "title_zh": "金剛頂瑜伽中發阿耨多羅三藐三菩提心論",
    "title_pinyin": "Jingangding yuqie zhong fa anouduoluo sanmiao sanputi xin lun",
@@ -59,7 +59,7 @@
   },
   {
    "id": "T1876",
-   "slug": "T1876-wang-jin-huan-yuan-guan",
+   "slug": "T1876-ending-delusion-and-returning-to-the-source",
    "title_en": "Contemplation of the Profound Meaning of Huayan: Ending Delusion and Returning to the Source",
    "title_zh": "修華嚴奧旨妄盡還源觀",
    "title_pinyin": "Xiu Huayan aozhi wangjin huanyuan guan",
@@ -73,7 +73,7 @@
   },
   {
    "id": "T2011",
-   "slug": "T2011-zui-shang-sheng-lun",
+   "slug": "T2011-treatise-on-the-supreme-vehicle",
    "title_en": "Treatise on the Supreme Vehicle",
    "title_zh": "最上乘論",
    "title_pinyin": "Zui shangsheng lun",
@@ -87,7 +87,7 @@
   },
   {
    "id": "X1218",
-   "slug": "X1218-xue-mai-lun",
+   "slug": "X1218-bodhidharma-treatise-on-the-bloodline",
    "title_en": "Bodhidharma's Treatise on the Bloodline",
    "title_zh": "達磨大師血脉論",
    "title_pinyin": "Damo dashi xuemai lun",
