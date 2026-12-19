@@ -26975,6 +26975,15 @@
   "DeepSeek-V4-Flash",
   "nemotron-3-ultra-550b-a55b"
  ],
+ "reviewers_by_pass": [
+  [
+   "Claude Opus 5.5"
+  ],
+  [
+   "DeepSeek-V4-Flash",
+   "nemotron-3-ultra-550b-a55b"
+  ]
+ ],
  "guide": [
   {
    "id": "guide01",

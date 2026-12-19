@@ -16393,6 +16393,14 @@
   "Claude Opus 5.5",
   "DeepSeek-V4-Flash"
  ],
+ "reviewers_by_pass": [
+  [
+   "Claude Opus 5.5"
+  ],
+  [
+   "DeepSeek-V4-Flash"
+  ]
+ ],
  "guide": [
   {
    "id": "guide01",

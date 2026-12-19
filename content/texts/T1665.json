@@ -17877,6 +17877,15 @@
   "DeepSeek-V4-Flash",
   "gemini-3.1-flash-lite"
  ],
+ "reviewers_by_pass": [
+  [
+   "Claude Opus 5.5"
+  ],
+  [
+   "DeepSeek-V4-Flash",
+   "gemini-3.1-flash-lite"
+  ]
+ ],
  "guide": [
   {
    "id": "guide01",

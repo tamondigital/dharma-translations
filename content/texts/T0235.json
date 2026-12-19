@@ -23142,6 +23142,17 @@
   "nemotron-3-ultra-550b-a55b",
   "ernie-5.5-flash-preview"
  ],
+ "reviewers_by_pass": [
+  [
+   "Claude Opus 5.5"
+  ],
+  [
+   "DeepSeek-V4-Flash",
+   "ernie-5.5-flash-preview",
+   "gpt-5.6-luna",
+   "nemotron-3-ultra-550b-a55b"
+  ]
+ ],
  "guide": [
   {
    "id": "guide01",

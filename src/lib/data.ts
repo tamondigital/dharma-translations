@@ -25,7 +25,7 @@ export interface Section { start: string; en: string; zh: string; segs: Seg[] }
 export interface Lecture { teacher: string; channel: string; playlist: string }
 export interface Text {
   id: string; slug: string; title_en: string; title_zh: string; title_pinyin: string; author_en: string; teacher_en: string;
-  lectures: Lecture[]; certified: boolean; certified_at: string | null; n_segs: number; n_certified: number; n_owner: number; reviewers: string[];
+  lectures: Lecture[]; certified: boolean; certified_at: string | null; n_segs: number; n_certified: number; n_owner: number; reviewers: string[]; reviewers_by_pass?: string[][];
   sections: Section[]; tsv: string; guide: Gloss[]; glossary: Gloss[];
   method?: string;  // the text's own page of the method (markdown, links resolved upstream)
 }

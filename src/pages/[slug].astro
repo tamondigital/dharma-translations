@@ -16,7 +16,8 @@ const teacher = t.teacher_en.split(" (")[0];
 const notesSeries = lec && `${site.notes}/${lec.channel}/${lec.playlist}/`;
 const pageUrl = new URL(url(`${t.slug}/`), Astro.site).href;
 const { known_as_en: knownAs, published } = textConfig(t.id);
-const [firstReviewer, ...otherReviewers] = t.reviewers;
+const [firstPass = [], secondPass = []] = t.reviewers_by_pass ?? [];
+const firstReviewer = firstPass.join(", "), otherReviewers = secondPass;
 const jsonld = { "@context": "https://schema.org", "@graph": [{
   "@type": "CreativeWork", "@id": `${pageUrl}#work`, name: t.title_en,
   alternateName: [knownAs, t.title_zh, t.title_pinyin].filter(Boolean),
