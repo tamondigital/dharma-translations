@@ -4,8 +4,8 @@ import Parts from "../components/Parts.astro";
 import GlossBody from "../components/GlossBody.astro";
 import Words from "../components/Words.astro";
 import ReviewChip from "../components/ReviewChip.astro";
-import { texts, site, url, type Text } from "../lib/data";
-import { ROOT_WEBSITE, workPeople, textImage } from "../lib/seo";
+import { texts, site, url, textConfig, type Text } from "../lib/data";
+import { ROOT_WEBSITE, PUBLISHER, workPeople, textImage, breadcrumbs } from "../lib/seo";
 
 export function getStaticPaths() {
   return texts.map((t) => ({ params: { slug: t.slug }, props: { t } }));
@@ -15,19 +15,24 @@ const lec = t.lectures[0];
 const teacher = t.teacher_en.split(" (")[0];
 const notesSeries = lec && `${site.notes}/${lec.channel}/${lec.playlist}/`;
 const pageUrl = new URL(url(`${t.slug}/`), Astro.site).href;
-const jsonld = {
-  "@context": "https://schema.org", "@type": "CreativeWork", name: t.title_en, alternateName: [t.title_zh, t.title_pinyin],
+const { known_as_en: knownAs, published } = textConfig(t.id);
+const [firstReviewer, ...otherReviewers] = t.reviewers;
+const jsonld = { "@context": "https://schema.org", "@graph": [{
+  "@type": "CreativeWork", "@id": `${pageUrl}#work`, name: t.title_en,
+  alternateName: [knownAs, t.title_zh, t.title_pinyin].filter(Boolean),
   inLanguage: "en", url: pageUrl, isAccessibleForFree: true, license: "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-  translationOfWork: { "@type": "CreativeWork", name: t.title_zh, inLanguage: "zh-Hant", ...workPeople(t.author_en), identifier: `CBETA ${t.id}` },
-  isPartOf: ROOT_WEBSITE,
+  translationOfWork: { "@type": "CreativeWork", name: t.title_zh, inLanguage: "zh-Hant", ...workPeople(t.author_en), identifier: `CBETA ${t.id}`,
+    sameAs: `https://cbetaonline.dila.edu.tw/zh/${t.id}` },
+  isPartOf: ROOT_WEBSITE, publisher: PUBLISHER,
   translator: { "@type": "Organization", name: "Claude (Anthropic), AI-generated under human direction" },
   creativeWorkStatus: "Provisional",
+  ...(published && { datePublished: published }), ...(t.certified_at && { dateModified: t.certified_at }),
   image: new URL(textImage(t).path, Astro.site).href,
-};
-const description = `${t.title_en} (${t.title_zh}, ${t.author_en}, CBETA ${t.id}): an AI translation following ${t.teacher_en}'s lectures, to read on its own or line by line beside the Chinese with the teacher's own words.`;
+}, breadcrumbs([[site.title, new URL(url(""), Astro.site).href], [knownAs ?? t.title_en, pageUrl]])] };
+const description = `${knownAs ? `${knownAs}: ` : ""}${t.title_en} (${t.title_zh}, ${t.author_en}, CBETA ${t.id}): an AI translation following ${t.teacher_en}'s lectures, to read on its own or line by line beside the Chinese with the teacher's own words.`;
 const VIEWS = [["read", "Read", "Read"], ["bilingual", "Side by side", "Bilingual"], ["how", "How it was made", "How"]];
 ---
-<Base title={`${t.title_en} — English translation`} description={description} jsonld={jsonld} image={textImage(t)} type="article" wide>
+<Base title={`${knownAs ?? t.title_en} — English translation, line by line${knownAs ? ` (${t.title_zh})` : ""}`} description={description} jsonld={jsonld} image={textImage(t)} type="article" wide>
   <div class="reader">
   {/* 目次 rail (wide screens); on a narrow screen the same list folds out of the toolbar */}
   <div class="side">
@@ -35,7 +40,7 @@ const VIEWS = [["read", "Read", "Read"], ["bilingual", "Side by side", "Bilingua
       <p class="toc-h">CONTENTS · 目次</p>
       <ol>
         {t.guide.length > 0 && <li><a href="#guide">Before you read</a></li>}
-        {t.sections.map((s) => <li><a href={`#${s.start}`}>{s.en}</a></li>)}
+        {t.sections.map((s) => <li><a href={`#sec-${s.start}`}>{s.en}</a></li>)}
         {t.glossary.length > 0 && <li class="toc-sep"><a href="#glossary">Glossary</a></li>}
       </ol>
     </nav>
@@ -44,14 +49,15 @@ const VIEWS = [["read", "Read", "Read"], ["bilingual", "Side by side", "Bilingua
   <header class="text-head">
     <p class="zh" lang="zh-Hant">{t.title_zh}</p>
     <h1>{t.title_en}</h1>
+    {knownAs && <p class="meta known-as">Also known as <i>{knownAs}</i></p>}
     <p class="meta"><i>{t.title_pinyin}</i> · {t.author_en} · CBETA {t.id} · {t.n_segs} lines</p>
     <p class="meta">Read with the lectures of {t.teacher_en}{notesSeries && <>: <a href={notesSeries} lang="zh-Hant">study notes and transcripts</a> · <a href={`${site.notes}/sutra/${t.id}/`} lang="zh-Hant">every lecture citing this text</a></>}</p>
   </header>
 
   <div class="notice">
-    <p><strong>An AI translation, following {teacher}'s lectures.</strong> The English was made by AI (Anthropic's Claude), choosing between the readings the Chinese allows as {teacher} reads them in his lectures on this text. {t.reviewers.length > 1
-      ? <>Two AI reviewers from different model families, {t.reviewers.join(" and ")}, then checked every line against the Chinese and his own words.</>
-      : <>A second AI review{t.reviewers.length ? <> by {t.reviewers[0]}</> : null} then checked every line against the Chinese and his own words.</>}{t.n_owner > 0 && <> {t.n_owner} of {t.n_segs} lines have also been reviewed by the project owner.</>} It is not an official translation.</p>
+    <p><strong>An AI translation, following {teacher}'s lectures.</strong> The English was made by AI (Anthropic's Claude), choosing between the readings the Chinese allows as {teacher} reads them in his lectures on this text. {otherReviewers.length
+      ? <>Two AI reviews then checked every line against the Chinese and his own words: the first by {firstReviewer}, the second by {otherReviewers.length > 1 ? <>models from other families ({otherReviewers.join(", ")})</> : <>{otherReviewers[0]}, from another model family</>}.</>
+      : <>A second AI review{firstReviewer ? <> by {firstReviewer}</> : null} then checked every line against the Chinese and his own words.</>}{t.n_owner > 0 && <>{" "}{t.n_owner} of {t.n_segs} lines {t.n_owner === 1 ? "has" : "have"} also been reviewed by the project owner.</>} It is not an official translation.</p>
     <p><a href={url("method/")}>How it is made</a>{t.method && <> · <a href={url(`${t.slug}/method/`)}>How this text was translated</a></>} · <a href={url(`files/${t.id}.tsv`)} download>Download (spreadsheet)</a></p>
   </div>
 
@@ -76,7 +82,7 @@ const VIEWS = [["read", "Read", "Read"], ["bilingual", "Side by side", "Bilingua
       <nav class="toc" aria-label="Contents">
         <ol>
           {t.guide.length > 0 && <li><a href="#guide">Before you read</a></li>}
-          {t.sections.map((s) => <li><a href={`#${s.start}`}>{s.en} <span lang="zh-Hant" class="muted">{s.zh}</span></a></li>)}
+          {t.sections.map((s) => <li><a href={`#sec-${s.start}`}>{s.en} <span lang="zh-Hant" class="muted">{s.zh}</span></a></li>)}
           {t.glossary.length > 0 && <li class="toc-sep"><a href="#glossary">Glossary</a></li>}
         </ol>
       </nav>
@@ -88,7 +94,7 @@ const VIEWS = [["read", "Read", "Read"], ["bilingual", "Side by side", "Bilingua
 
   {t.sections.map((s) => (
     <section class="sec">
-      <h2 class="section-head" id={s.start}>{s.en}<span class="zh" lang="zh-Hant">{s.zh}</span></h2>
+      <h2 class="section-head" id={`sec-${s.start}`}>{s.en}<span class="zh" lang="zh-Hant">{s.zh}</span></h2>
       <div class="segs">
       {s.segs.map((g) => (
         <div class="seg" id={g.id}>
@@ -100,7 +106,7 @@ const VIEWS = [["read", "Read", "Read"], ["bilingual", "Side by side", "Bilingua
               <p class="alt-h">{a.label}</p>
               <p class="alt-en">{a.en}</p>
               <p class="alt-note"><Parts parts={a.note_parts} /></p>
-              {a.resolution && <p class="alt-note alt-res">A reviewer objected; the objection was checked against the sources and answered: {a.resolution}</p>}
+              {a.resolution && <p class="alt-note alt-res">A reviewer objected; the objection was checked against the sources and answered: <Parts parts={a.resolution_parts ?? [{ t: a.resolution }]} /></p>}
               <p class="g-rev"><ReviewChip r={a.review} by={a.reviewers} /></p>
             </div>
           ))}
@@ -125,7 +131,7 @@ const VIEWS = [["read", "Read", "Read"], ["bilingual", "Side by side", "Bilingua
                   </div>
                 ))}</dd></>}
               {g.flags && <><dt>Notes</dt><dd class={g.flags.includes("⚠") ? "flag" : undefined}><Parts parts={g.flags_parts} /></dd></>}
-              {g.resolution && <><dt>Review</dt><dd>A reviewer objected; the objection was checked against the sources and answered: {g.resolution}</dd></>}
+              {g.resolution && <><dt>Review</dt><dd>A reviewer objected; the objection was checked against the sources and answered: <Parts parts={g.resolution_parts ?? [{ t: g.resolution }]} /></dd></>}
               {!g.basis && !g.words.length && !g.notes.length && <><dt>Teacher's reading</dt><dd class="muted">None needed: the Chinese allows one reading here.</dd></>}
             </dl>
           </details>

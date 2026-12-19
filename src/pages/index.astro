@@ -1,26 +1,29 @@
 ---
 import Base from "../layouts/Base.astro";
 import { site, index, texts, url } from "../lib/data";
-import { ROOT_WEBSITE } from "../lib/seo";
+import { ROOT_WEBSITE, PUBLISHER } from "../lib/seo";
 const home = new URL(url("/"), Astro.site).href;
-const jsonld = { "@context": "https://schema.org", "@type": "CollectionPage", "@id": home + "#section", name: site.title, url: home, inLanguage: "en", isPartOf: ROOT_WEBSITE };
+const jsonld = { "@context": "https://schema.org", "@type": "CollectionPage", "@id": home + "#section", name: site.title, url: home, inLanguage: "en", isPartOf: ROOT_WEBSITE,
+  publisher: PUBLISHER, hasPart: texts.map((t) => ({ "@id": new URL(url(`${t.slug}/`), Astro.site).href + "#work" })) };
 
 // One real line on the first screen: its Chinese, its English and the note on how that English was reached, which is
 // what this site shows for every line. Pool: short lines with a note, from every published text; the page shows one
 // (the first without scripting, a random one with it) and "Another line" deals the next. No ranking or picking words.
 const byId = new Map(texts.map((t) => [t.id, t]));
-const refText = (r: string) => r.replace(/(\d{2}(?:–\d{2})?) 行/g, "lecture $1, lines ");
+const refText = (r: string) => r.replace(/(\d{2})(–\d{2})? 行/g, (_, a, b) => b ? `lectures ${a}${b}, lines ` : `lecture ${a}, lines `);
 const pool = texts.flatMap((t) => t.sections.flatMap((s) => s.segs
   .filter((g) => g.review !== "draft" && g.basis && g.zh.length >= 6 && g.zh.length <= 48 && g.en.length <= 220)
   .map((g) => {
     const m = g.basis.match(/^([^:]{1,60}):\s*/);
-    return {
-      zh: g.zh, en: g.en, why: m ? g.basis.slice(m[0].length) : g.basis, ref: m ? refText(m[1]) : null,
+    const raw = m ? g.basis.slice(m[0].length) : g.basis;
+    return { raw,
+      zh: g.zh, en: g.en, why: refText(raw), ref: m ? refText(m[1]) : null,
       seg: g.id, text: t.title_en, zhTitle: t.title_zh, href: url(`${t.slug}/#${g.id}`),
     };
   })
   // a note that is only a lecture reference says nothing about the English: leave that line out
-  .filter((l) => l.why.length >= 20 && !/^[\d\s行–,;、]+$/.test(l.why))));
+  .filter((l) => l.raw.length >= 20 && !/^[\d\s行–,;、]+$/.test(l.raw))
+  .map(({ raw, ...l }) => l)));
 const first = pool[0];
 const listed = index.texts.map((t) => ({ ...t, full: byId.get(t.id) }));
 ---
@@ -75,7 +78,7 @@ const listed = index.texts.map((t) => ({ ...t, full: byId.get(t.id) }));
           {t.full && (
             <ol class="tr-parts" aria-label={`Parts of ${t.title_en}`}>
               {t.full.sections.map((s) => (
-                <li><a href={url(`${t.slug}/#${s.start}`)}><span>{s.en}</span><span class="tr-parts-zh" lang="zh-Hant">{s.zh}</span></a></li>
+                <li><a href={url(`${t.slug}/#sec-${s.start}`)}><span>{s.en}</span><span class="tr-parts-zh" lang="zh-Hant">{s.zh}</span></a></li>
               ))}
             </ol>
           )}

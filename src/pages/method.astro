@@ -1,11 +1,14 @@
 ---
 import Base from "../layouts/Base.astro";
 import { marked } from "marked";
-import { methodMd } from "../lib/data";
+import { methodMd, url } from "../lib/data";
+import { ROOT_WEBSITE, PUBLISHER } from "../lib/seo";
 // METHOD.md is mani's published account of the method; scripts/export.py has already resolved its links.
+const jsonld = { "@context": "https://schema.org", "@type": "WebPage", name: "How these translations are made",
+  url: new URL(url("method/"), Astro.site).href, inLanguage: "en", isPartOf: ROOT_WEBSITE, publisher: PUBLISHER };
 const html = marked.parse(methodMd.replace(/^# .*\n/, ""));
 ---
-<Base title="How these translations are made" description="The sources, steps, checks, measured error rate and limits behind every provisional translation on this site.">
+<Base title="How these translations are made" jsonld={jsonld} description="The sources, steps, checks, measured error rate and limits behind every provisional translation on this site.">
   <article class="prose">
     <h1>How these translations are made</h1>
     <Fragment set:html={html} />

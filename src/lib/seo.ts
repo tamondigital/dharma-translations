@@ -20,3 +20,11 @@ export const textImage = (t: { slug: string; title_en: string; title_zh: string 
   existsSync(`${process.cwd()}/public/og/${t.slug}.png`)
     ? { path: url(`og/${t.slug}.png`), alt: `${t.title_en} (${t.title_zh}): provisional English, line by line` }
     : siteImage;
+
+// the site's publisher, one node for all of tiedy.com (defined on the root page)
+export const PUBLISHER = { "@type": "Organization", "@id": "https://tiedy.com/#org", name: "tiedy", url: "https://tiedy.com/" };
+
+export const breadcrumbs = (items: [string, string][]) => ({
+  "@type": "BreadcrumbList",
+  itemListElement: items.map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item })),
+});

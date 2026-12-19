@@ -5,6 +5,8 @@
  "title_pinyin": "Damo dashi xuemai lun",
  "author_en": "attributed to Bodhidharma; preface by Ren Zhe (1153)",
  "teacher_en": "Venerable Tifo (體佛法師), 賢首禪苑",
+ "known_as_en": "The Bloodstream Sermon",
+ "published": "2026-12-17",
  "title_zh": "達磨大師血脉論",
  "lectures": [
   {
@@ -107,6 +109,7 @@
        "t": "[Tr.] 朝奉郎, 通判 and 緋魚袋 are Song official titles and insignia; 建昌軍, Jianchang Commandery, was a Song prefecture-level unit in Jiangxi."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -179,6 +182,11 @@
      "flags_parts": [
       {
        "t": "⚠ The teacher reads 原 as \"originally\"; 原 can also be a verb, \"to trace to the source\": \"Traced to its source, the human mind wholly possesses the buddha-nature.\""
+      }
+     ],
+     "resolution_parts": [
+      {
+       "t": "Reviewer's own reason: English follows the teacher and the ⚠ alternative reading is accurate."
       }
      ],
      "alts": [],
@@ -263,6 +271,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -329,6 +338,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -419,6 +429,7 @@
        "t": "[Tr.] 委信: to entrust oneself to, wholly believe."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -485,6 +496,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -567,6 +579,7 @@
        "t": "[Tr.] 轉: here \"on the contrary, instead\"."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -686,6 +699,7 @@
        "t": "[Tr.] 黃檗《傳心法要》: the record of the Chan master Huangbo Xiyun (d. c. 850), CBETA T2012A."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -779,6 +793,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -874,6 +889,11 @@
      "flags_parts": [
       {
        "t": "[Tr.] 紹興癸酉: 1153. 見獨老人: Ren Zhe's own sobriquet."
+      }
+     ],
+     "resolution_parts": [
+      {
+       "t": "Reviewer's own reason: no flag. 紹興癸酉 is 1153."
       }
      ],
      "alts": [],
@@ -1015,6 +1035,11 @@
        "t": "[Tr.] 三界: the realms of desire, form and formlessness. ⚠ T2009 has 三界興起 (\"the three realms arise\"); this edition has 混起."
       }
      ],
+     "resolution_parts": [
+      {
+       "t": "Reviewer's own reason concludes no flag; the ⚠ records an edition variant, verified against T2009."
+      }
+     ],
      "alts": [],
      "en_parts": [
       {
@@ -1089,6 +1114,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -1212,6 +1238,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -1279,6 +1306,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -1361,6 +1389,7 @@
        "t": "[Tr.] 施為運動: doing and moving — all activity."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -1484,6 +1513,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -1573,6 +1603,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -1647,6 +1678,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -1740,6 +1772,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -1859,6 +1892,21 @@
        "t": "). ⚠ T2009 has 自心是菩提。自心是涅槃 (\"one's own mind is bodhi; one's own mind is nirvāṇa\"); this edition has only the second clause."
       }
      ],
+     "resolution_parts": [
+      {
+       "t": "Both ⚠ notes verified: 法即是心義 is ambiguous as noted, and T2009 does carry 自心是菩提 before 自心是涅槃; the English follows the teacher ("
+      },
+      {
+       "t": "lecture 01, lines "
+      },
+      {
+       "t": "499–507",
+       "href": "https://tiedy.com/dharma-notes/賢首禪苑/達磨血脈論/01/transcript/#L499"
+      },
+      {
+       "t": ")."
+      }
+     ],
      "alts": [],
      "en_parts": [
       {
@@ -1934,6 +1982,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -2004,6 +2053,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -2092,6 +2142,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -2173,6 +2224,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -2283,6 +2335,7 @@
        "t": "⚠ T2009 has 覓佛 (\"a buddha is never found by seeking\"); this edition has 見佛."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -2361,6 +2414,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -2454,6 +2508,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -2561,6 +2616,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -2652,6 +2708,7 @@
        "t": "[Tr.] 佛見: here a notion of a buddha as something out there."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -2788,6 +2845,7 @@
        "t": "[Tr.] 𮞏相: a form of 遞相, \"one after another, in turn\"."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -2909,6 +2967,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -2997,6 +3056,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -3107,6 +3167,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -3196,6 +3257,7 @@
        "t": "⚠ T2009 has 而不識佛."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -3255,6 +3317,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -3358,6 +3421,7 @@
        "t": "[Tr.] 念佛: calling a buddha to mind, including reciting his name."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -3485,6 +3549,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -3575,6 +3640,7 @@
        "t": "⚠ T2009 has 性即是佛 (\"the nature is buddha\")."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -3697,6 +3763,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -3838,6 +3905,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -3965,6 +4033,7 @@
        "t": "[Tr.] 善知識 (kalyāṇamitra, \"good knowing advisor\"): one who guides on the Way."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -4087,6 +4156,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -4176,6 +4246,7 @@
        "t": "[Tr.] 十二部經: the twelve divisions of the Buddha's teaching, i.e. all the scriptures."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -4306,6 +4377,7 @@
        "t": "[Tr.] 善星 Sunakṣatra: a monk who, in the Nirvāṇa Sutra (CBETA T0374), falls alive into Avīci hell."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -4381,6 +4453,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -4468,6 +4541,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -4558,6 +4632,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -4684,6 +4759,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -4763,6 +4839,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -4903,6 +4980,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -4988,6 +5066,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -5066,6 +5145,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -5155,6 +5235,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -5221,6 +5302,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -5296,6 +5378,7 @@
        "t": "[Tr.] 然即 (T2009 然則): here \"yet\", granting what precedes."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -5373,6 +5456,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -5436,6 +5520,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -5517,6 +5602,7 @@
        "t": "⚠ 勝學 can also be read \"the highest learning\". [Tr.] 生而知之: \"knowing it from birth\", a phrase of the Analects."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -5613,6 +5699,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -5715,6 +5802,11 @@
        "t": "), the sense of T2009's 若自明了，不學亦得 (\"if one is clear oneself, one need not study\")."
       }
      ],
+     "resolution_parts": [
+      {
+       "t": "Deliberate: the English follows the teacher's reading, and the ⚠ gives the plain reading and T2009's 若自明了. Following the teacher is the method."
+      }
+     ],
      "alts": [],
      "en_parts": [
       {
@@ -5811,6 +5903,7 @@
        "t": "⚠ T2009 has 謗佛妄法."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -5899,6 +5992,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -6014,6 +6108,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -6106,6 +6201,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -6205,6 +6301,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -6286,6 +6383,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -6360,6 +6458,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -6445,6 +6544,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -6519,6 +6619,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -6600,6 +6701,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -6700,6 +6802,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -6847,6 +6950,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -6914,6 +7018,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -6995,6 +7100,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -7115,6 +7221,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -7230,6 +7337,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -7360,6 +7468,7 @@
        "t": "[Tr.] 外道: \"outside the Way\", teachings other than the Buddha's."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -7445,6 +7554,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -7544,6 +7654,7 @@
        "t": "), as T2009 has it."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -7622,6 +7733,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -7692,6 +7804,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -7812,6 +7925,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -7938,6 +8052,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -8059,6 +8174,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -8224,6 +8340,7 @@
        "t": "⚠ The Chinese is terse; it can also be read \"The buddha is not the buddha; do not take him for a buddha.\""
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -8305,6 +8422,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -8390,6 +8508,7 @@
        "t": "[Tr.] 無記空: \"indeterminate emptiness\", a blank vacancy, neither good nor bad."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -8468,6 +8587,7 @@
        "t": "[Tr.] 緣慮: thought that grasps at its objects."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -8582,6 +8702,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -8679,6 +8800,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -8803,6 +8925,7 @@
        "t": "[Tr.] 無間: Avīci, the hell of uninterrupted suffering."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -8870,6 +8993,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -8973,6 +9097,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -9076,6 +9201,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -9205,6 +9331,7 @@
        "t": "[Tr.] 見在: as 現在, \"present\"."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -9290,6 +9417,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -9382,6 +9510,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -9467,6 +9596,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -9567,6 +9697,7 @@
        "t": "[Tr.] 法身: dharma-body (dharmakāya)."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -9705,6 +9836,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -9850,6 +9982,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -9951,6 +10084,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -10052,6 +10186,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -10166,6 +10301,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -10259,6 +10395,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -10363,6 +10500,7 @@
        "t": "[Tr.] 五蘊: the five aggregates — form, feeling, perception, formations, consciousness. 抅: as 拘, \"to hold, to bind\"."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -10487,6 +10625,7 @@
        "t": ")."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -10565,6 +10704,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -10632,6 +10772,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -10745,6 +10886,11 @@
        "t": "⚠ These words are not found as a quotation in the sutras of CBETA; T2009's text of this treatise has them too."
       }
      ],
+     "resolution_parts": [
+      {
+       "t": "Verified: 欲出還沒 occurs in CBETA only in X1218 and T2009 (this treatise); the claim is checked, not unverified."
+      }
+     ],
      "alts": [],
      "en_parts": [
       {
@@ -10834,6 +10980,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -10909,6 +11056,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -10979,6 +11127,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -11049,6 +11198,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -11163,6 +11313,7 @@
        "t": "⚠ T2009 has 若智慧明了此心，方名法性 (\"Only when wisdom clearly understands this mind is it called the dharma-nature\")."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -11281,6 +11432,7 @@
        "t": "[Tr.] 長生不死: \"long life without death\". 大仙: \"great seer\" (ṛṣi), a title of the Buddha."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -11373,6 +11525,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -11461,6 +11614,11 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": [
+      {
+       "t": "Style only: 'one's own mind' is the fixed rendering of 自心 across the text; no change in meaning."
+      }
+     ],
      "alts": [],
      "en_parts": [
       {
@@ -11546,6 +11704,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -11639,6 +11798,21 @@
       },
       {
        "t": ")."
+      }
+     ],
+     "resolution_parts": [
+      {
+       "t": "The English carries the teacher's "
+      },
+      {
+       "t": "lecture 08, lines "
+      },
+      {
+       "t": "437–441",
+       "href": "https://tiedy.com/dharma-notes/賢首禪苑/達磨血脈論/08/transcript/#L437"
+      },
+      {
+       "t": " as he says it: 雖然有語言 ('wherever there is speech'), 有時候語言文字不能表達真正的涵義 ('words cannot always reach it'), 不管怎麼表達都是自心顯現 ('it is one's own mind')."
       }
      ],
      "alts": [],
@@ -11740,6 +11914,7 @@
        "t": "[Tr.] A line of the Śrīmālā Sutra (CBETA T0353)."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -11818,6 +11993,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -11922,6 +12098,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -12006,6 +12183,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -12088,6 +12266,7 @@
        "t": "[Tr.] 四大: the four elements — earth, water, fire, wind."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -12173,6 +12352,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -12254,6 +12434,7 @@
        "t": "⚠ These words are not found as a quotation in the sutras of CBETA; T2009's text of this treatise has them too."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -12389,6 +12570,7 @@
        "t": "[Tr.] 迦葉: Mahākāśyapa, who smiled when the Buddha held up a flower."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -12489,6 +12671,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -12596,6 +12779,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -12702,6 +12886,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -12827,6 +13012,7 @@
        "t": "[Tr.] The Diamond Sutra (CBETA T0235), in its English on this site. [Tr.] 相 is \"sign\" in the Diamond Sutra's English and \"form\" elsewhere in this text."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -12958,6 +13144,7 @@
        "t": "[Tr.] The Diamond Sutra has 若是經典所在之處，則為有佛, \"wherever this scripture is, there is the Buddha\" (CBETA T0235)."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -13125,6 +13312,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -13219,6 +13407,7 @@
        "t": "[Tr.] 見前: as 現前, \"appear before one\"."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -13324,6 +13513,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -13434,6 +13624,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -13508,6 +13699,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -13575,6 +13767,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -13653,6 +13846,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -13735,6 +13929,7 @@
        "t": "[Tr.] 採括: to heed, take notice of."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -13794,6 +13989,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -13868,6 +14064,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -13969,6 +14166,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -14074,6 +14272,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -14152,6 +14351,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -14259,6 +14459,11 @@
        "t": "⚠ 都無定實 (\"none of them fixed or real\") is not in the Diamond Sutra (CBETA T0235), though the quotation marks here include it. T2009 has here only 都無定實, without 故經云 or the Diamond Sutra line."
       }
      ],
+     "resolution_parts": [
+      {
+       "t": "Reviewer's own reason confirms the ⚠ is accurate."
+      }
+     ],
      "alts": [],
      "en_parts": [
       {
@@ -14355,6 +14560,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -14468,6 +14674,11 @@
        "t": "[Tr.] The Diamond Sutra (CBETA T0235), in its English on this site."
       }
      ],
+     "resolution_parts": [
+      {
+       "t": "The [Tr.] note only names the quoted sutra and that its published English is quoted verbatim, the same form used for C40 and C55; no doctrine."
+      }
+     ],
      "alts": [],
      "en_parts": [
       {
@@ -14553,6 +14764,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -14643,6 +14855,7 @@
        "t": "[Tr.] 波旬: Pāpīyān, \"the Evil One\", a name of Māra. 示見: as 示現, \"to display\"."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -14746,6 +14959,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -14827,6 +15041,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -14897,6 +15112,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -15015,6 +15231,7 @@
        "t": "[Tr.] 禪: Chan (dhyāna), meditation and the school named for it."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -15082,6 +15299,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -15191,6 +15409,7 @@
        "t": "⚠ T2009 runs this on in the same answer (直見本性，名之為禪); this edition marks it as a further saying."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -15265,6 +15484,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -15383,6 +15603,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -15525,6 +15746,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -15669,6 +15891,7 @@
        "t": "); CBETA punctuates after 聖人: \"all words spoken are the sages. Function arises from the mind; …\""
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -15791,6 +16014,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -15884,6 +16108,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -15958,6 +16183,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -16032,6 +16258,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -16095,6 +16322,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -16169,6 +16397,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -16242,6 +16471,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -16308,6 +16538,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -16378,6 +16609,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -16445,6 +16677,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -16515,6 +16748,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -16668,6 +16902,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -16809,6 +17044,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -16901,6 +17137,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -17000,6 +17237,7 @@
        "t": ")."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -17074,6 +17312,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -17152,6 +17391,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -17240,6 +17480,7 @@
        "t": "); the Chinese can also be read of a sage who comes into the world in many forms."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -17318,6 +17559,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -17400,6 +17642,7 @@
        "t": "⚠ 聖成久 is terse; T2009 has 聖成久矣，有大威德 (\"sagehood has long been accomplished; he has great majestic power\")."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -17478,6 +17721,7 @@
        "t": "[Tr.] 神識: the spirit, the conscious mind."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -17552,6 +17796,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -17674,6 +17919,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -17766,6 +18012,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -17858,6 +18105,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -17965,6 +18213,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -18045,6 +18294,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -18140,6 +18390,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -18220,6 +18471,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -18303,6 +18555,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -18395,6 +18648,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -18489,6 +18743,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -18580,6 +18835,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -18675,6 +18931,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -18752,6 +19009,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -18817,6 +19075,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -18854,6 +19113,7 @@
        "t": "Read in the lectures but not expounded; translated from the Chinese alone. [Tr.] 自賺: to cheat oneself."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -18896,6 +19156,7 @@
        "t": "Read in the lectures but not expounded; translated from the Chinese alone."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -18995,6 +19256,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -19106,6 +19368,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -19220,6 +19483,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -19338,6 +19602,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -19430,6 +19695,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -19553,6 +19819,11 @@
        "t": ")."
       }
      ],
+     "resolution_parts": [
+      {
+       "t": "Reviewer's own reason: no issue."
+      }
+     ],
      "alts": [],
      "en_parts": [
       {
@@ -19652,6 +19923,7 @@
        "t": "[Tr.] 軀軀: as 驅驅, \"hurrying about\"."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -19730,6 +20002,7 @@
        "t": "[Tr.] 六時: the six periods of day and night."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -19807,6 +20080,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -19918,6 +20192,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -19992,6 +20267,7 @@
        "t": "[Tr.] 阿耨菩提: anuttarā samyaksaṃbodhi, unsurpassed perfect awakening, in short."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -20066,6 +20342,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -20140,6 +20417,7 @@
        "t": "[Tr.] 二乘: the two vehicles, of the śrāvakas and the pratyekabuddhas."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -20236,6 +20514,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -20365,6 +20644,7 @@
        "t": "[Tr.] 闡提: icchantika, one with no root of faith. ⚠ Not found in these words in the sutras of CBETA; the Nirvāṇa Sutra (CBETA T0374) says that killing an icchantika is not the offence of killing (殺一闡提無有殺罪)."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -20490,6 +20770,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -20619,6 +20900,7 @@
        "t": "); the English gives the words as they stand."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -20694,6 +20976,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -20777,6 +21060,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -20892,6 +21176,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -20991,6 +21276,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -21089,6 +21375,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -21191,6 +21478,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -21261,6 +21549,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -21320,6 +21609,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -21403,6 +21693,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -21492,6 +21783,7 @@
        "t": "[Tr.] 白衣: \"white-robed\", a layperson."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -21599,6 +21891,7 @@
        "t": "[Tr.] 白衣: \"white-robed\", a layperson."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -21697,6 +21990,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -21779,6 +22073,7 @@
        "t": "⚠ T2009 has 不假斷除 (\"there is no need to cut it off\"); this edition has 自爾斷除."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -21871,6 +22166,7 @@
        "t": "⚠ T2009 does not have this line."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -21941,6 +22237,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -22015,6 +22312,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -22092,6 +22390,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -22198,6 +22497,7 @@
        "t": ")."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -22327,6 +22627,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -22460,6 +22761,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -22559,6 +22861,7 @@
        "t": "[Tr.] 旃陀羅: caṇḍāla, in India an outcaste, one who lives by killing."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -22628,6 +22931,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -22730,6 +23034,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -22792,6 +23097,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -22866,6 +23172,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -22965,6 +23272,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -23035,6 +23343,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -23119,6 +23428,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -23216,6 +23526,7 @@
        "t": "[Tr.] 心印: the mind-seal, the mind transmitted as a seal is passed."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -23298,6 +23609,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -23430,6 +23742,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -23558,6 +23871,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -23680,6 +23994,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -23782,6 +24097,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -23871,6 +24187,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -24003,6 +24320,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -24081,6 +24399,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -24162,6 +24481,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -24236,6 +24556,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -24309,6 +24630,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -24375,6 +24697,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -24453,6 +24776,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -24540,6 +24864,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -24607,6 +24932,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -24681,6 +25007,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -24770,6 +25097,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -24844,6 +25172,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -24911,6 +25240,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -24977,6 +25307,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -25047,6 +25378,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -25125,6 +25457,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -25200,6 +25533,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -25270,6 +25604,7 @@
        "t": "⚠ This quotation (to F33) is not found in the sutras of CBETA; T2009's text of this treatise has it too."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -25420,6 +25755,7 @@
        "t": ")."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -25521,6 +25857,7 @@
        "t": "⚠ 言語道斷，心行處滅 is in the Flower-in-Hand Sutra (CBETA T0657), and reversed in T0246; the rest of the quotation (to F36) is not found in the sutras of CBETA, and T2009's text of this treatise has it too."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -25609,6 +25946,7 @@
        "t": "[Tr.] 圓寂: \"perfect stillness\", also a word for nirvāṇa."
       }
      ],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -25683,6 +26021,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -25792,6 +26131,11 @@
        "t": "⚠ Not found in these words in the sutras of CBETA; T2009's text of this treatise has it too."
       }
      ],
+     "resolution_parts": [
+      {
+       "t": "Reviewer's own reason confirms the ⚠ is accurate."
+      }
+     ],
      "alts": [],
      "en_parts": [
       {
@@ -25858,6 +26202,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -25936,6 +26281,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -26017,6 +26363,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -26068,6 +26415,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -26130,6 +26478,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -26211,6 +26560,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -26278,6 +26628,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -26366,6 +26717,21 @@
        "t": ")."
       }
      ],
+     "resolution_parts": [
+      {
+       "t": "待心知 is ambiguous (心 subject or object of 知); the teacher reads it 你要知, 'you must know', with no object ("
+      },
+      {
+       "t": "lecture 18, lines "
+      },
+      {
+       "t": "690–694",
+       "href": "https://tiedy.com/dharma-notes/賢首禪苑/達磨血脈論/18/transcript/#L690"
+      },
+      {
+       "t": "), so the English says 'I must come to know' and the ⚠ gives the plain reading. The first reviewer asked both to remove and to restore 'the mind'; the second's objection contradicts itself."
+      }
+     ],
      "alts": [],
      "en_parts": [
       {
@@ -26436,6 +26802,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -26495,6 +26862,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -26591,6 +26959,7 @@
       }
      ],
      "flags_parts": [],
+     "resolution_parts": null,
      "alts": [],
      "en_parts": [
       {
@@ -26626,6 +26995,21 @@
     "DeepSeek-V4-Flash"
    ],
    "resolution": "Checked against 01 行144–146: every clause called added is in the transcript (佛法叫宇宙真相, 我們有祂的血脈而來, 我們的老祖宗就是…釋迦牟尼佛); 講《血脈論》之前 opens the next sentence and is rightly cut.",
+   "resolution_parts": [
+    {
+     "t": "Checked against "
+    },
+    {
+     "t": "lecture 01, lines "
+    },
+    {
+     "t": "144–146",
+     "href": "https://tiedy.com/dharma-notes/賢首禪苑/達磨血脈論/01/transcript/#L144"
+    },
+    {
+     "t": ": every clause called added is in the transcript (佛法叫宇宙真相, 我們有祂的血脈而來, 我們的老祖宗就是…釋迦牟尼佛); 講《血脈論》之前 opens the next sentence and is rightly cut."
+    }
+   ],
    "words": [
     {
      "lesson": "01",
@@ -26673,6 +27057,7 @@
     "nemotron-3-ultra-550b-a55b"
    ],
    "resolution": null,
+   "resolution_parts": null,
    "words": [],
    "cite_parts": [],
    "flags_parts": [],
@@ -26699,6 +27084,21 @@
     "DeepSeek-V4-Flash"
    ],
    "resolution": "Checked against 01 行236–238: 再上去的血脈 一直傳 ('from further back, passed on and on') and 金色代表無上無上代表實相 are in the transcript; the excerpt stops before the trailing 再傳給. The sense line identifies the Chan term only.",
+   "resolution_parts": [
+    {
+     "t": "Checked against "
+    },
+    {
+     "t": "lecture 01, lines "
+    },
+    {
+     "t": "236–238",
+     "href": "https://tiedy.com/dharma-notes/賢首禪苑/達磨血脈論/01/transcript/#L236"
+    },
+    {
+     "t": ": 再上去的血脈 一直傳 ('from further back, passed on and on') and 金色代表無上無上代表實相 are in the transcript; the excerpt stops before the trailing 再傳給. The sense line identifies the Chan term only."
+    }
+   ],
    "words": [
     {
      "lesson": "01",
@@ -26749,6 +27149,7 @@
     "DeepSeek-V4-Flash"
    ],
    "resolution": null,
+   "resolution_parts": null,
    "words": [
     {
      "lesson": "03",
@@ -26795,6 +27196,7 @@
     "DeepSeek-V4-Flash"
    ],
    "resolution": null,
+   "resolution_parts": null,
    "words": [
     {
      "lesson": "06",
@@ -26845,6 +27247,7 @@
     "DeepSeek-V4-Flash"
    ],
    "resolution": null,
+   "resolution_parts": null,
    "words": [
     {
      "lesson": "07",
@@ -26895,6 +27298,7 @@
     "DeepSeek-V4-Flash"
    ],
    "resolution": null,
+   "resolution_parts": null,
    "words": [
     {
      "lesson": "05",
@@ -26941,6 +27345,7 @@
     "DeepSeek-V4-Flash"
    ],
    "resolution": null,
+   "resolution_parts": null,
    "words": [
     {
      "lesson": "06",
@@ -26991,6 +27396,7 @@
     "DeepSeek-V4-Flash"
    ],
    "resolution": null,
+   "resolution_parts": null,
    "words": [
     {
      "lesson": "10",
@@ -27041,6 +27447,7 @@
     "DeepSeek-V4-Flash"
    ],
    "resolution": null,
+   "resolution_parts": null,
    "words": [
     {
      "lesson": "17",
@@ -27091,6 +27498,7 @@
     "DeepSeek-V4-Flash"
    ],
    "resolution": null,
+   "resolution_parts": null,
    "words": [
     {
      "lesson": "02",
@@ -27195,6 +27603,7 @@
     "DeepSeek-V4-Flash"
    ],
    "resolution": null,
+   "resolution_parts": null,
    "words": [
     {
      "lesson": "05",
@@ -27257,6 +27666,7 @@
     "DeepSeek-V4-Flash"
    ],
    "resolution": null,
+   "resolution_parts": null,
    "words": [
     {
      "lesson": "07",
@@ -27307,6 +27717,7 @@
     "DeepSeek-V4-Flash"
    ],
    "resolution": null,
+   "resolution_parts": null,
    "words": [
     {
      "lesson": "04",
@@ -27361,6 +27772,7 @@
     "DeepSeek-V4-Flash"
    ],
    "resolution": null,
+   "resolution_parts": null,
    "words": [
     {
      "lesson": "03",
@@ -27419,6 +27831,21 @@
     "DeepSeek-V4-Flash"
    ],
    "resolution": "Checked against 03 行258–260: the excerpt gives the four meanings of śīla (本自清淨、本清涼、本安穩、本寂滅 — originally pure, cool, at peace, still), and 佛不持戒 (the buddha does not keep precepts) opens the teacher's line 258. Nothing is omitted or added.",
+   "resolution_parts": [
+    {
+     "t": "Checked against "
+    },
+    {
+     "t": "lecture 03, lines "
+    },
+    {
+     "t": "258–260",
+     "href": "https://tiedy.com/dharma-notes/賢首禪苑/達磨血脈論/03/transcript/#L258"
+    },
+    {
+     "t": ": the excerpt gives the four meanings of śīla (本自清淨、本清涼、本安穩、本寂滅 — originally pure, cool, at peace, still), and 佛不持戒 (the buddha does not keep precepts) opens the teacher's line 258. Nothing is omitted or added."
+    }
+   ],
    "words": [
     {
      "lesson": "03",
@@ -27473,6 +27900,7 @@
     "DeepSeek-V4-Flash"
    ],
    "resolution": null,
+   "resolution_parts": null,
    "words": [
     {
      "lesson": "06",
